@@ -14,3 +14,5 @@ now it is;
 setting of rpc connection betwen gui and node you can reach by clicking file/setting
 
 ....
+
+![](https://kek.gg/i/4pnkPV.png)
