@@ -26,5 +26,8 @@ On d29a0ae2b1df47f03e8424304925c52d8fe39c06 with ./a.out 192.168.1.107 2345 cryp
 
 # Research notes
 
+# Links to other tests:
+[trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
+
 
 
