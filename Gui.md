@@ -14,3 +14,4 @@ now it is;
 setting of rpc connection betwen gui and node you can reach by clicking file/setting
 
  ![node address](C:\C:\Users\nautic\Pictures\node.png)
+ ![](/home/rysiek/Obrazy/1.jpeg?raw=true)
