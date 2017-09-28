@@ -7,12 +7,10 @@ now it is;
 1) quick start dock - to easy and fast create connections
 2) peer list - to manage known peers
 3) debug (under construction) - show full commands of rpc.
-
+![](https://raw.githubusercontent.com/yedinocommunity/pictures/master/main_window.png)
+![](https://raw.githubusercontent.com/yedinocommunity/pictures/master/main_window2.png)
 ....
 
 
 setting of rpc connection betwen gui and node you can reach by clicking file/setting
-
-....
-
-![](https://kek.gg/i/4pnkPV.png)
+![](https://raw.githubusercontent.com/yedinocommunity/pictures/master/dialog.png)
