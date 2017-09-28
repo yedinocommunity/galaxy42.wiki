@@ -8,9 +8,9 @@ now it is;
 2) peer list - to manage known peers
 3) debug (under construction) - show full commands of rpc.
 
-![actual gui](C:\Users\nautic\Pictures\PelneGui.png)
+....
 
 
 setting of rpc connection betwen gui and node you can reach by clicking file/setting
 
- ![node address](C:\C:\Users\nautic\Pictures\node.png)
+....
