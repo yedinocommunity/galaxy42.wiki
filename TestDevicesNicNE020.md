@@ -11,6 +11,23 @@ We guess it is _perhaps_ **E10G81GF2SR** model.
 
 Can't get it to work on Linux yet (**help wanted**).
 
+[Drivers from intel](https://downloadcenter.intel.com/search?keyword=NetEffect)
+
+Linux:
+* lspci - OK
+* ifconfig - OK
+* ethtool - strange? counters work; but shows no port (no FIBER)
+* arp/ping - no (no packets are seen on other side, not even arp query arrive)
+* layer1 - not sure, don't see light (phone camera)
+* ideas:
+** update firmware from Intel
+
+Windows:
+ * windows 7 install (using windows 2012) - fail? .................
+
+
+
+
 ***
 
 # Details
@@ -28,9 +45,6 @@ libcrc32c              16384  1 iw_nes
 e1000e                245760  0
 ptp                    20480  1 e1000e
 ```
-
-[Drivers from intel](https://downloadcenter.intel.com/search?keyword=NetEffect)
-
 # ibaddr
 ibwarn: [6990] umad_init: can't read ABI version from /sys/class/infiniband_mad/abi_version (No such file or directory): is ib_umad module loaded?
 
