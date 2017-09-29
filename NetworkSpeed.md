@@ -1,3 +1,10 @@
+# Goal/TODO
+
+Measure network speed on each step of data processing, using various tools and tiny example programs,
+to know what speed is possible to achieve and what for G42 should aim.
+
+Run test on Linux, Mac, Windows, Linux-ARM (rpi), Linux/Android (phone), ...
+
 # general speeds
 
 ## lo to lo
