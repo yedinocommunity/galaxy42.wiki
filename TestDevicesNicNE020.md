@@ -7,7 +7,9 @@ It reports (lspci) as **NetEffect NE020 10Gb Accelerated Ethernet Adapter (iWARP
 
 Card type is : **NE020 TBIRD 1** (according to firmware updater - TryFirmwareLinux1), also known as **sfp (iris10gig)**.
 
-We guess it is _perhaps_ **E10G81GF2SR** model.
+We guess it is _perhaps_ **E10G81GF2SR** model(?).
+
+Sticker on back: "acriir0740a038"; Text on the main chip "**NE0200000E3**"
 
 Transceiver is  **jxp-01swaa1** [DataSheet](http://elcodis.com/parts/6430900/JXP-01SWAA1.html) (is XFP according to it's vendor... while this NIC vendor Intel claims card is SFP?? hmm).
 
