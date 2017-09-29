@@ -14,4 +14,4 @@ Owners:
 
 |service|IPv6-g42|DNS name|DNS/Link2|
 |-------|--------|--------|---------|
-|Bitcoin (Core, NO2X)|fd42:7ee3:ca49:f2a0:46f2:580a:36ae:4c43 |g.junta.pl|play.supernova.meshnet.pl(TOCHANGE)|
+|Bitcoin (Core, NO2X)|fd42:7ee3:ca49:f2a0:46f2:580a:36ae:4c43 |g.junta.pl|g.btc2.meshnet.pl(TODO)|
