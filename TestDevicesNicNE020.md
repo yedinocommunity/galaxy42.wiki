@@ -7,6 +7,8 @@ It reports (lspci) as **NetEffect NE020 10Gb Accelerated Ethernet Adapter (iWARP
 
 We guess it is _perhaps_ **E10G81GF2SR** model.
 
+Tranciver is  jxp01-swaa1
+
 # Status
 
 Can't get it to work on Linux yet (**help wanted**).
