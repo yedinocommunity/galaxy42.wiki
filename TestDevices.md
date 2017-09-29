@@ -5,6 +5,15 @@ NE020
 jxp-01swaa1
 
 
+```
+lsmod | egrep 'iw_nes|e1000'
+iw_nes                167936  0
+ib_core               208896  2 ib_umad,iw_nes
+libcrc32c              16384  1 iw_nes
+e1000e                245760  0
+ptp                    20480  1 e1000e
+```
+
 
 # ibaddr
 ibwarn: [6990] umad_init: can't read ABI version from /sys/class/infiniband_mad/abi_version (No such file or directory): is ib_umad module loaded?
