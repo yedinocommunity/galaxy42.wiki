@@ -4,6 +4,13 @@ NE020
  modul 
 jxp-01swaa1
 
+
+
+# ibaddr
+ibwarn: [6990] umad_init: can't read ABI version from /sys/class/infiniband_mad/abi_version (No such file or directory): is ib_umad module loaded?
+
+
+
 lspci: 01:00.0 Ethernet controller: NetEffect NE020 10Gb Accelerated Ethernet Adapter (iWARP RNIC) (rev 04)
 
 /sys/class/net/enp1s0f0:
