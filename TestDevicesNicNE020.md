@@ -23,7 +23,8 @@ Linux:
 ** update firmware from Intel
 
 Windows:
- * windows 7 install (using windows 2012) - fail? .................
+ * windows 7 install (using windows 2012 drivers) - fail with code 39 - cannot load driver
+ * windows 7 install (using windows 2008 dirvers) - fail with code 10 - cannot start device
 
 
 
