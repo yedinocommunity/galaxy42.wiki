@@ -8,7 +8,9 @@ We guess it is _perhaps_ **E10G81GF2SR** model.
 
 # Status
 
-Can't get it to work on Linux yet.
+Can't get it to work on Linux yet (**help wanted**).
+
+***
 
 # Details
 
@@ -313,3 +315,5 @@ uevent:IFINDEX=3
 
 Supported by INFIBAND driver? https://cateee.net/lkddb/web-lkddb/INFINIBAND.html
 
+
+***
