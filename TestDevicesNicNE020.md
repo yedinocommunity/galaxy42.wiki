@@ -4,11 +4,12 @@ For our tests, we are using network card **Network Effect NE020**, that is a 10 
 (We use it with a 10 Gbit fiber transceiver module).
 
 It reports (lspci) as **NetEffect NE020 10Gb Accelerated Ethernet Adapter (iWARP RNIC) (rev 04)**.
-Card type is : **NE020 TBIRD 1** (according to firmware updater - TryFirmwareLinux1)
+
+Card type is : **NE020 TBIRD 1** (according to firmware updater - TryFirmwareLinux1).
 
 We guess it is _perhaps_ **E10G81GF2SR** model.
 
-Tranciver is  jxp01-swaa1
+Transceiver is  **jxp01-swaa1** (is XFP according to it's producent... while this NIC producent claims to accept SFP?? hmm).
 
 # Status
 
