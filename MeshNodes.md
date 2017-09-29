@@ -12,5 +12,6 @@ Owners:
 
 # Services
 
-games2016
-fd42:7ee3:ca49:f2a0:46f2:580a:36ae:4c43 
+|service|IPv6-g42|DNS name|DNS/Link2|
+|-------|--------|--------|---------|
+|Bitcoin|fd42:7ee3:ca49:f2a0:46f2:580a:36ae:4c43 |g.junta.pl|play.supernova.meshnet.pl(TOCHANGE)|
