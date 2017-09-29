@@ -5,22 +5,18 @@ to know what speed is possible to achieve and what for G42 should aim.
 
 Run test on Linux/PC, Mac/Intel, Windows/PC, Linux/ARM (rpi), Linux+Android/Phone-ARM,Linux/MIPS ,...
 
+Analyze older research: [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
+
 # general speeds
 
-## lo to lo
+## Lo-Lo
 
-What is data transfer from lo (localhost) to lo?
+What is data transfer from localhost to localhost?
 
-* ..... MB/s (Mb/s) at some good conditions
-tested with program ..... on computer ..... OS ..... by @.....
+* ..... Mbit/s ( ... MB/s) at some good conditions
+tested with program ..... on computer ..... OS ..... by @..... {{ref1}}
 
-* ..... MB/s (Mb/s) at 1000 B TCP packets
-tested with program ..... on computer ..... OS ..... by @.....
-
-* ..... MB/s (Mb/s) at 1000 B UDP packets
-tested with program ..... on computer ..... OS ..... by @.....
-
-* same at 65000 B UDP packets
+* same at 65000 B UDP packets: ....
 
 # reading on wire
 
@@ -33,11 +29,14 @@ On d29a0ae2b1df47f03e8424304925c52d8fe39c06 with ./a.out 192.168.1.107 2345 cryp
 
 * ... up to ~110 MB/s with **3 clients sending** on 3 ports, and listening on 3 ports, ./a.out 192.168.1.107 2345 crypto=0 wire_buf=8 wire_sock=3 wire_ios=3 wire_ios_thr=4 tuntap_weld=2 tuntap_sock=1 tuntap_ios=-1 tuntap_ios_thr=2 tuntap_weld_sleep=1 tuntap_block mt_strand mport
 
+# Links to other tests:
+[trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
+
 
 # Research notes
 
-# Links to other tests:
-[trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
+{{ref1}}
+
 
 
 
