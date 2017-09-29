@@ -27,7 +27,14 @@ Windows:
  * windows 7 install (using windows 2008 dirvers) - fail with code 10 - cannot start device
 
 
+***
 
+# fileinfo
+
+**neteffect_firmware_PXE_3_23.zip**
+from https://downloadcenter.intel.com/downloads/eula/18645/NetEffect-Ethernet-Server-Cluster-Adapters-EEPROM-Firmware-Updates?httpDown=https%3A%2F%2Fdownloadmirror.intel.com%2F18645%2Feng%2Fneteffect_firmware_PXE_3_23.zip
+sha512: 
+e8f5978103b139040a9cfed5b1af1af73024094b921b3750fa0e5b2d61af3e93bf0e696952650b583d3d626b97d9d7d156dfabd33248c57a465c2159b3fae308  
 
 ***
 
