@@ -3,7 +3,7 @@
 Measure network speed on each step of data processing, using various tools and tiny example programs,
 to know what speed is possible to achieve and what for G42 should aim.
 
-Run test on Linux/PC, Mac/Intel, Windows/PC, Linux/ARM (rpi), Linux+Android/Phone-ARM, ...
+Run test on Linux/PC, Mac/Intel, Windows/PC, Linux/ARM (rpi), Linux+Android/Phone-ARM,Linux/MIPS ,...
 
 # general speeds
 
