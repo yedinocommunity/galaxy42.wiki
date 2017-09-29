@@ -20,7 +20,6 @@ NE020
  modul 
 jxp-01swaa1
 
-
 ```
 lsmod | egrep 'iw_nes|e1000'
 iw_nes                167936  0
@@ -30,6 +29,7 @@ e1000e                245760  0
 ptp                    20480  1 e1000e
 ```
 
+[Drivers from intel](https://downloadcenter.intel.com/search?keyword=NetEffect)
 
 # ibaddr
 ibwarn: [6990] umad_init: can't read ABI version from /sys/class/infiniband_mad/abi_version (No such file or directory): is ib_umad module loaded?
