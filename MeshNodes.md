@@ -12,6 +12,6 @@ Owners:
 
 # Services
 
-|service|Proto|IPv6-g42|DNS name|DNS/Link2|
-|-------|-----|--------|--------|---------|
-|Bitcoin (Core, NO2X)|def. TCP:8333|fd42:7ee3:ca49:f2a0:46f2:580a:36ae:4c43 |g.junta.pl|g.btc2.meshnet.pl (TODO)|
+|service|Proto|DNS name|DNS Alt|IPv6-g42|
+|-------|-----|--------|-------|--------|
+|Bitcoin (Core, NO2X)|def. TCP:8333|g.btc2.meshnet.pl (TODO)|g.junta.pl|fd42:7ee3:ca49:f2a0:46f2:580a:36ae:4c43|
