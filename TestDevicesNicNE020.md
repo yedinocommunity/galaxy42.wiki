@@ -9,7 +9,7 @@ Card type is : **NE020 TBIRD 1** (according to firmware updater - TryFirmwareLin
 
 We guess it is _perhaps_ **E10G81GF2SR** model.
 
-Transceiver is  **jxp01-swaa1** (is XFP according to it's vendor... while this NIC vendor Intel claims card is SFP?? hmm).
+Transceiver is  **jxp-01swaa1** [DataSheet](http://elcodis.com/parts/6430900/JXP-01SWAA1.html) (is XFP according to it's vendor... while this NIC vendor Intel claims card is SFP?? hmm).
 
 # Status
 
