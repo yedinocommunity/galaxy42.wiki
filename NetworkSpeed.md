@@ -13,10 +13,11 @@ Analyze older research: [trivial tests](https://github.com/rfree-d/antinet/tree/
 
 What is data transfer from localhost to localhost?
 
-* ..... Mbit/s ( ... MB/s) at some good conditions
-tested with program ..... on computer ..... OS ..... by @..... {{ref1}}
+TCP using iperf
+* 44000 Mbit/s ( 5500 MB/s) at some good conditions
+tested with program iperf (iperf -s // first to run server, iperf -c localhost // on other termonal to run client) on [[CompWolf]]-v1 OS debian9 by @..... {{ref1}}
 
-* same at 65000 B UDP packets: ....
+* 65000 B UDP packets using python script: ....
 
 # reading on wire
 
