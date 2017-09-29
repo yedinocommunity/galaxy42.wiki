@@ -22,12 +22,113 @@ Linux:
 * arp/ping - no (no packets are seen on other side, not even arp query arrive)
 * layer1 - not sure, don't see light (phone camera)
 * ideas:
-** update firmware from Intel
+** update firmware from Intel ... failed, this SFP is not supported? See below TryFirmwareLinux1
 
 Windows:
  * windows 7 install (using windows 2012 drivers) - fail with code 39 - cannot load driver
  * windows 7 install (using windows 2008 dirvers) - fail with code 10 - cannot start device
 
+***
+
+# TryFirmwareLinux1
+
+Update failed.
+
+```nes_ee.sh -i```
+shown info:
+
+```
+root@wolf:~/nic_ne020/neteffect_firmware_PXE_3_23# bash nes_ee.sh -i 
+x:1
+1:-i
+2:
+3:
+01:00.0 Ethernet controller: NetEffect NE020 10Gb Accelerated Ethernet Adapter (iWARP RNIC) (rev 04)
+Card type is : NE020 TBIRD 1
+00: 78 16 00 01 07 00 10 00 04 00 00 02 10 00 80 00
+NetEffect card in PCI-e
+nes_mac_type=0100
+nes_mach_type=64
+nes_ee_prog=nesEeprom64
+nes_card_typ=2
+nes_card_type=02
+nes_num_ports=1
+Driver is loaded.
+NE020 TBIRD 02 is compatible with eeprom.
+nes_ee_compatible=1
+
+
+currname=EE641-18-0203.hex
+ EEprom file name conventions   
+ 
+EE641-07-0203.hex
+EE641-23-0203.hex
+EE645-66-0203.hex
+  ^^^ ^^  
+  ||| ||  
+  ||| ++-- port type-[phy type]
+  ||| ++--------- 07-[1]cx4(dover10gig) *
+  ||| ++--------- 09-[5]hp(puma1gig)
+  ||| ++--------- 09-[6]hp(puma10gig)
+  ||| ++--------- 12-[2]cat5(quatro1gig)
+  ||| ++--------- 18-[3]sfp(iris10gig)
+  ||| ++--------- 20-[4]sfp+(argus10gig)
+  ||| ++--------- 22-[7]ibmBCH(gladius10gig)
+  ||| ++--------- 23-[8]sfp+(argus10gigRevD) *
+  ||| ++--------- 66-[9]cisco(conchkey10gig) *
+  |||                                                   
+  ||+------number ports:1-1 port, 5-2 ports, 9-4 ports  
+  ||                                                    
+  |+-------clock speed:4-333 MHz, 6-375 MHz             
+  |                                                     
+  +--------always 6                                     
+ 
+Information on card is :
+------------------------
+fw_ver=2_22
+ee_ver=2_03
+no_port=1
+port_0=3
+port_1=3
+port_2=0
+port_3=0
+mem_free=0
+pxe=0x0
+```
+
+and failure on update with
+```bash nes_ee.sh -a```
+is:
+
+```
+# bash nes_ee.sh -a  
+x:1
+1:-a
+2:
+3:
+01:00.0 Ethernet controller: NetEffect NE020 10Gb Accelerated Ethernet Adapter (iWARP RNIC) (rev 04)
+Card type is : NE020 TBIRD 1
+00: 78 16 00 01 07 00 10 00 04 00 00 02 10 00 80 00
+NetEffect card in PCI-e
+nes_mac_type=0100
+nes_mach_type=64
+nes_ee_prog=nesEeprom64
+nes_card_typ=2
+nes_card_type=02
+nes_num_ports=1
+Driver is loaded.
+NE020 TBIRD 02 is compatible with eeprom.
+nes_ee_compatible=1
+
+
+currname=EE641-18-0203.hex
+Original eeprom version on card is:
+Eeprom revision: 2.03
+
+ls: nie ma dostępu do 'EE641-18-02*.hex': Nie ma takiego pliku ani katalogu
+eeprom file : 
+EEprom file not found. () Exiting
+```
 
 ***
 
