@@ -2,6 +2,6 @@
 
 # Contact Meshnet
 
-[[irc.meshnet.pl]] user <fervi>
+[[irc.meshnet.pl]] user fervi
 
 Other...
