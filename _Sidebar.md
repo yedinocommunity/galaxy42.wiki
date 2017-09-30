@@ -1,29 +1,29 @@
 [[Home]]
 
-Research:
-* [[NetworkSpeed]]
+Research:  
+[[NetworkSpeed]]
 
-Development:
-* [[GUI]]
+Development:  
+[[GUI]]
 
-Network admins:
-* [[MeshNodes]]
+Network admins  
+[[MeshNodes]]
 
-Please help:
-* [[Help]]
-* [[NetworkSpeed]] - needs 🏗️Help🏗️
+Please help  
+[[Help]]  
+[[NetworkSpeed]] 🏗️Help🏗️  
 
 ***
 
 Use/search emojis icons:
 
-* 🏗️ - help needed
-* 📓 - testing/lab needed
+🏗️ - help needed  
+📓 - testing/lab needed
 
-* 🥇 - best result (in our program)
-* 🥈 - best result
+🥇 - best result (in our program)  
+🥈 - best result
 
-* 🚫 - warning (e.g. in test results)
-* 🚩 - interesting (e.g. in test results)
+🚫 - warning (e.g. in test results)  
+🚩 - interesting (e.g. in test results)
 
-* 📚 - high quality resource
+📚 - high quality resource
