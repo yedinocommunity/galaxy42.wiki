@@ -13,12 +13,12 @@ Analyze older research: [trivial tests](https://github.com/rfree-d/antinet/tree/
 
 What is data transfer from localhost to localhost?
 
-|Gbit/s | GB/s|prot| packet|device |program  |task   |config           |computer           |notes|                      
-|-------|-----|-------|-------|-------|---------|-------|-----------------|-------------------|-----|
-|44.000  |5.500 |TCP | ?     | lo    |iperf    |iperf  | default         |[[CompWolf]]-v1    |     |
-|27.900  |3.400 |TCP | ?     | lo    |iperf    |iperf  | default         |[[CompDragon]]-v1  |     |
-|27.900  |3.400 |TCP | ?     | lo    |iperf    |iperf  | default         |[[CompDragon]]-v1  |     |
-|230.000 |28.750|UDP |65000  | lo    |iperf    |iperf  |-u -c localhost -b 9000M -l 65000 -P 32|[[CompDragon]]-v1|{{ref2}},below|
+|Gbit/s  | GB/s |prot|packet|device|program/task|CPU|config           |computer           |notes|                      
+|--------|------|----|------|------|------------|---|-----------------|-------------------|-----|
+|44.000  |5.500 |TCP | ?    |lo    |iperf       |mini| default         |[[CompWolf]]-v1    |     |
+|27.900  |3.400 |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
+|27.900  |3.400 |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
+|230.000 |28.750|UDP |65000 |lo    |iperf       |FULL|-u -b 9000M -l 65000 -P 32|[[CompDragon]]-v1|{{ref2}}; below; CPU is limit|
 
 Notes for fast iperf (many threads):
 * run test few times, restarting also server, sometimes result could be lower, or often it does not show the [SUM] total speed line. And run server with many threads and large buffer.
