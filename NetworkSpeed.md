@@ -11,6 +11,19 @@ Analyze older research: [trivial tests](https://github.com/rfree-d/antinet/tree/
 
 ## Lo-Lo
 
+🏗️Help🏗️ wanted: run 📓test📓 on your computer; -or- find 🥇best🥇 speed using any tool (find method that gives +5% better results then current method compared on same hardware).
+
+Current best speeds:
+
+| |Category|Best speed Gbit/s| GB/s|who|how|
+|-|--------|-----------------|-----|---|---|
+|🥇|UDP send, in 65000 B packets, on Linux PC|230.000 |28.750|[[UserRfree]]|iperf, see {{ref2}}|
+| |UDP send, in 1500 B packets| ? | ? |[[UserRfree]]| |
+| |UDP send, in 100 B packets| ? | ? |[[UserRfree]]| |
+
+Not verified results (add your results here)
+* 📓 ...
+
 What is data transfer from localhost to localhost?
 
 |Gbit/s  | GB/s |prot|packet|device|program/task|CPU|config           |computer           |notes|                      
