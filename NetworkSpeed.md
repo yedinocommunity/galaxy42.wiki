@@ -11,29 +11,29 @@ Analyze older research: [trivial tests](https://github.com/rfree-d/antinet/tree/
 
 ## Lo-Lo
 
-🏗️Help🏗️ wanted: run 📓test📓 on your computer; -or- find 🥇best🥇 speed using any tool (find method that gives +5% better results then current method compared on same hardware).
+🏗️Help🏗️ wanted: run 📓test📓 on your computer; -or- find 🥈best🥈 speed using any tool (find method that gives +5% better results then current method compared on same hardware).
 
 Current best speeds:
 
-| |Category|Best speed Gbit/s| GB/s|who|how|
+| |Category|Best speed Mbit/s| MB/s|who|how|
 |-|--------|-----------------|-----|---|---|
-|🥈|UDP send, in 65000 B packets, on Linux PC|230.000 |28.750|[[UserRfree]]|iperf, see {{ref2}}|
-|🥈|UDP send, in 1500 B packets| 0.808 | 0.100 |[[UserRfree]]|iperf, see {{ref3}}|
-|🥈|UDP send, in 100 B packets| 0.067 | 0.008 |[[UserRfree]]|iperf, see {{ref4}} |
+|🥈|UDP send, in 65000 B packets, on Linux PC|230,000 |28,750|[[UserRfree]]|iperf, see {{ref2}}|
+|🥈|UDP send, in 1500 B packets| 808 | 100 |[[UserRfree]]|iperf, see {{ref3}}|
+|🥈|UDP send, in 100 B packets| 067 | 008 |[[UserRfree]]|iperf, see {{ref4}} |
 
 Not verified results (add your results here)
 * 📓 ...
 
 What is data transfer from localhost to localhost?
 
-|Gbit/s  | GB/s |prot|packet|device|program/task|CPU|config           |computer           |notes|                      
+|Mbit/s  | MB/s |prot|packet|device|program/task|CPU|config           |computer           |notes|                      
 |--------|------|----|------|------|------------|---|-----------------|-------------------|-----|
-|44.000  |5.500 |TCP | ?    |lo    |iperf       |mini| default         |[[CompWolf]]-v1    |     |
-|27.900  |3.400 |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
-|27.900  |3.400 |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
-|230.000 |28.750|UDP |65000 |lo    |iperf       |FULL|-u -b 9000M -l 65000 -P 32|[[CompDragon]]-v1|{{ref2}}; below; CPU is limit|
-|0.808 |0.100|UDP |1500 |lo    |iperf       |FULL|-u -b 9000M  -l 1500 -P 16|[[CompDragon]]-v1|{{ref3}}; below; unknown limit, context-switch?|
-|0.067 |0.008|UDP |100 |lo    |iperf       |FULL|-u -b 9000M  -l 100 -P 4|[[CompDragon]]-v1|{{ref4}}; below; unknown limit, context-switch?|
+|44,000  |5,500 |TCP | ?    |lo    |iperf       |mini| default         |[[CompWolf]]-v1    |     |
+|27,900  |3,400 |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
+|27,900  |3,400 |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
+|230,000 |28,750|UDP |65000 |lo    |iperf       |FULL|-u -b 9000M -l 65000 -P 32|[[CompDragon]]-v1|{{ref2}}; below; CPU is limit|
+|808 |100|UDP |1500 |lo    |iperf       |FULL|-u -b 9000M  -l 1500 -P 16|[[CompDragon]]-v1|{{ref3}}; below; unknown limit, context-switch?|
+|067 |8|UDP |100 |lo    |iperf       |FULL|-u -b 9000M  -l 100 -P 4|[[CompDragon]]-v1|{{ref4}}; below; unknown limit, context-switch?|
 
 
 
