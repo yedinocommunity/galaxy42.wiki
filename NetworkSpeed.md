@@ -18,7 +18,7 @@ Current best speeds:
 | |Category|Best speed Gbit/s| GB/s|who|how|
 |-|--------|-----------------|-----|---|---|
 |🥇|UDP send, in 65000 B packets, on Linux PC|230.000 |28.750|[[UserRfree]]|iperf, see {{ref2}}|
-|🥇|UDP send, in 1500 B packets| 808 | 100 |[[UserRfree]]|iperf, see {{ref3}}|
+|🥇|UDP send, in 1500 B packets| 0.808 | 0.100 |[[UserRfree]]|iperf, see {{ref3}}|
 | |UDP send, in 100 B packets| ? | ? |[[UserRfree]]| |
 
 Not verified results (add your results here)
@@ -32,7 +32,7 @@ What is data transfer from localhost to localhost?
 |27.900  |3.400 |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
 |27.900  |3.400 |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
 |230.000 |28.750|UDP |65000 |lo    |iperf       |FULL|-u -b 9000M -l 65000 -P 32|[[CompDragon]]-v1|{{ref2}}; below; CPU is limit|
-|TODO-0.808 |0.100|UDP |1500 |lo    |iperf       |FULL|-u -b 9000M  -l 1500 -P 16|[[CompDragon]]-v1|{{ref3}}; below; unknown limit, context-switch?|
+|0.808 |0.100|UDP |1500 |lo    |iperf       |FULL|-u -b 9000M  -l 1500 -P 16|[[CompDragon]]-v1|{{ref3}}; below; unknown limit, context-switch?|
 
 
 Notes for fast iperf (many threads):
