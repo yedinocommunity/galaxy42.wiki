@@ -18,7 +18,7 @@ Current best speeds:
 | |Category|Best speed Gbit/s| GB/s|who|how|
 |-|--------|-----------------|-----|---|---|
 |🥇|UDP send, in 65000 B packets, on Linux PC|230.000 |28.750|[[UserRfree]]|iperf, see {{ref2}}|
-| |UDP send, in 1500 B packets| ? | ? |[[UserRfree]]| |
+|🥇|UDP send, in 1500 B packets| 808 | 100 |[[UserRfree]]|iperf, see {{ref3}}|
 | |UDP send, in 100 B packets| ? | ? |[[UserRfree]]| |
 
 Not verified results (add your results here)
@@ -32,6 +32,8 @@ What is data transfer from localhost to localhost?
 |27.900  |3.400 |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
 |27.900  |3.400 |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
 |230.000 |28.750|UDP |65000 |lo    |iperf       |FULL|-u -b 9000M -l 65000 -P 32|[[CompDragon]]-v1|{{ref2}}; below; CPU is limit|
+|TODO-0.808 |0.100|UDP |1500 |lo    |iperf       |FULL|-u -b 9000M  -l 1500 -P 16|[[CompDragon]]-v1|{{ref3}}; below; unknown limit, context-switch?|
+
 
 Notes for fast iperf (many threads):
 * run test few times, restarting also server, sometimes result could be lower, or often it does not show the [SUM] total speed line. And run server with many threads and large buffer.
@@ -89,4 +91,25 @@ UDP buffer size:  208 KByte (default)
 [344] WARNING: did not receive ack of last datagram after 10 tries.
 2.02user 51.35system 0:12.54elapsed 425%CPU (0avgtext+0avgdata 6148maxresident)k
 0inputs+0outputs (0major+1168minor)pagefaults 0swaps
+```
+
+### {{ref3}}
+
+WARNING: read speed from "glances" or other "top", because iperf client never finishes and never shows SUM summary in this test (was better in {{ref2}} for some reason).
+
+```
+(console2)
+iperf -u -s -l 65000 -P 32 
+
+(console1)
+/usr/bin/time iperf -t 8  -u -c localhost -b 9000M  -l 1500 -P 16
+...
+[917] local 127.0.0.1 port 46559 connected with 127.0.0.1 port 5001
+[904] local 127.0.0.1 port 51505 connected with 127.0.0.1 port 5001
+^C[ ID] Interval       Transfer     Bandwidth
+[911]  0.0- 7.4 sec  46.4 MBytes  52.5 Mbits/sec 🚫warning this reading is wrong, just 1 thread🚫
+[911] Sent 32673 datagrams
+...
+
+read results from "glances".
 ```
