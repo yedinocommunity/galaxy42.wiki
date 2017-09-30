@@ -13,11 +13,15 @@ Analyze older research: [trivial tests](https://github.com/rfree-d/antinet/tree/
 
 What is data transfer from localhost to localhost?
 
-|Mbit/s | MB/s| proto | packet|device |program  |task   |config           |computer           |notes|                      
+|Gbit/s | GB/s|prot| packet|device |program  |task   |config           |computer           |notes|                      
 |-------|-----|-------|-------|-------|---------|-------|-----------------|-------------------|-----|
-|44000  |5500 |TCP    | ?     | lo    |iperf    |iperf  | default         |[[CompWolf]]-v1    |     |
-|27900  |3400 |TCP    | ?     | lo    |iperf    |iperf  | default         |[[CompDragon]]-v1  |     |
-|       |     |       |       |       |         |       |                 |                   |     |
+|44.000  |5.500 |TCP | ?     | lo    |iperf    |iperf  | default         |[[CompWolf]]-v1    |     |
+|27.900  |3.400 |TCP | ?     | lo    |iperf    |iperf  | default         |[[CompDragon]]-v1  |     |
+|27.900  |3.400 |TCP | ?     | lo    |iperf    |iperf  | default         |[[CompDragon]]-v1  |     |
+|230.000 |28.750|UDP |65000  | lo    |iperf    |iperf  |-u -c localhost -b 9000M -l 65000 -P 32|[[CompDragon]]-v1|{{ref2}},below|
+
+Notes for fast iperf (many threads):
+* run test few times, restarting also server, sometimes result could be lower, or often it does not show the [SUM] total speed line. And run server with many threads and large buffer.
 
 
 TCP using iperf
@@ -44,8 +48,32 @@ On d29a0ae2b1df47f03e8424304925c52d8fe39c06 with ./a.out 192.168.1.107 2345 cryp
 
 # Research notes
 
-{{ref1}}
+### {{ref1}}
+...
 
+### {{ref2}}
 
+```
+(console2)
+/usr/bin/time iperf -u -s -l 65000 -P 256
 
-
+(console1)
+/usr/bin/time iperf -t 10  -u -c localhost -b 9000M -l 65000 -P 32
+------------------------------------------------------------
+Client connecting to localhost, UDP port 5001
+Sending 65000 byte datagrams
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[344] local 127.0.0.1 port 42376 connected with 127.0.0.1 port 5001
+[314] local 127.0.0.1 port 53436 connected with 127.0.0.1 port 5001
+...
+[342]  0.0-10.0 sec  8.12 GBytes  6.98 Gbits/sec
+[342] Sent 134838 datagrams
+🚩[SUM]🚩  0.0-10.0 sec   268 GBytes   🚩230🚩 Gbits/sec
+[316] WARNING: did not receive ack of last datagram after 10 tries.
+[255] WARNING: did not receive ack of last datagram after 10 tries.
+...
+[344] WARNING: did not receive ack of last datagram after 10 tries.
+2.02user 51.35system 0:12.54elapsed 425%CPU (0avgtext+0avgdata 6148maxresident)k
+0inputs+0outputs (0major+1168minor)pagefaults 0swaps
+```
