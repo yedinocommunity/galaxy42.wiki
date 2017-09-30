@@ -12,3 +12,18 @@ Network admins:
 Please help:
 * [[Help]]
 * [[NetworkSpeed]] - needs 🏗️Help🏗️
+
+***
+
+Use/search emojis icons:
+
+* 🏗️ - help needed
+* 📓 - testing/lab needed
+
+* 🥇 - best result (in our program)
+* 🥈 - best result
+
+* 🚫 - warning (e.g. in test results)
+* 🚩 - interesting (e.g. in test results)
+
+* 📚 - high quality resource
