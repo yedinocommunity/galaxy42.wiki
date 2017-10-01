@@ -27,14 +27,14 @@ Not verified results (add your results here)
 
 What is data transfer from localhost to localhost?
 
-|Mbit/s  |prot|packet|device|program/task|CPU|config           |computer           |notes|                      
-|--------|----|------|------|------------|---|-----------------|-------------------|-----|
-|44,000  |TCP | ?    |lo    |iperf       |mini| default         |[[CompWolf]]-v1    |     |
-|27,900  |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
-|27,900  |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
-|230,000 |UDP |65000 |lo    |iperf       |FULL|-u -b 9000M -l 65000 -P 32|[[CompDragon]]-v1|{{ref2}}; below; CPU is limit|
-|270,000; 109,000|UDP |65000 |lo    |iperf       |FULL|-u -b 9000M -l 65000 -P 32|[[CompWDeb9]]-v1|glances say 270GBit; iperf say 109 GBit{{ref5}}|
-|808|UDP |1500 |lo    |iperf       |FULL|-u -b 9000M  -l 1500 -P 16|[[CompDragon]]-v1|{{ref3}}; below; unknown limit, context-switch?|
+|Mbit/s  |prot|packet|device|task  |CPU|config           |computer           |notes|                      
+|--------|----|------|------|------|---|-----------------|-------------------|-----|
+|44,000  |TCP | ?    |lo    |iperf |mini| default         |[[CompWolf]]-v1    |     |
+|27,900  |TCP | ?    |lo    |iperf |mini| default         |[[CompDragon]]-v1  |     |
+|27,900  |TCP | ?    |lo    |iperf |mini| default         |[[CompDragon]]-v1  |     |
+|230,000 |UDP |65000 |lo    |iperf |FULL|-u -b 9000M -l 65000 -P 32|[[CompDragon]]-v1|{{ref2}}; below; CPU is limit|
+|270,000; 109,000|UDP |65000 |lo    |iperf  |FULL|-u -b 9000M -l 65000 -P 32|[[CompWDeb9]]-v1|glances say 270GBit; iperf say 109 GBit{{ref5}}|
+|808|UDP |1500 |lo    |iperf   |FULL|-u -b 9000M  -l 1500 -P 16|[[CompDragon]]-v1|{{ref3}}; below; unknown limit, context-switch?|
 |67|UDP |100 |lo    |iperf       |FULL|-u -b 9000M  -l 100 -P 4|[[CompDragon]]-v1|{{ref4}}; below; unknown limit, context-switch?|
 
 
