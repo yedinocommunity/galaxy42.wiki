@@ -1,10 +1,10 @@
-Welcome to the galaxy42/yedino community wiki!
+Welcome - to the galaxy42/yedino **research** community wiki!
 
-This is **NOT official** for end-users. Regular users should just download the program from official sources.
+Unofficial - this is **NOT official**, run by open community. Regular users should instead use resources from official https://github.com/yedino/galaxy42 only.
 
-This Wiki here is **for developers and research**. Do not run code from here (on main computer/user).
+**See the sidebar for list of topics** - especially consider helping us develop it [[Help]].
 
-**See the sidebar for list of topics.**
+***
 
 All code here can be totally unsafe, untested, have bugs and exploits!
 This Wiki can be edited by wider community, so mistakes etc can happen!
