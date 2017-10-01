@@ -32,6 +32,7 @@ What is data transfer from localhost to localhost?
 |27,900  |3,400 |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
 |27,900  |3,400 |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
 |230,000 |28,750|UDP |65000 |lo    |iperf       |FULL|-u -b 9000M -l 65000 -P 32|[[CompDragon]]-v1|{{ref2}}; below; CPU is limit|
+|270,000/109,000|33,750/13,625|UDP |65000 |lo    |iperf       |FULL|-u -b 9000M -l 65000 -P 32|[[CompWDeb9]]-v1|glances say 270GBit, iperf say 109 GBit{{ref5}}|
 |808 |100|UDP |1500 |lo    |iperf       |FULL|-u -b 9000M  -l 1500 -P 16|[[CompDragon]]-v1|{{ref3}}; below; unknown limit, context-switch?|
 |67 |8|UDP |100 |lo    |iperf       |FULL|-u -b 9000M  -l 100 -P 4|[[CompDragon]]-v1|{{ref4}}; below; unknown limit, context-switch?|
 
@@ -122,4 +123,23 @@ read results from "glances".
 ```
 iperf -u -s -l 65000 -P 32 
 iperf -t 8  -u -c localhost -b 9000M  -l 100 -P 4
+```
+
+## {{ref5}}
+
+Glances shows lo 207 Gbit:
+```
+lo         🚩269Gb🚩  269Gb 
+```
+
+while iperf says around 109 Gbit or sometimes totally other number (in other tests like ref3, ref4 etc iperf was not showing the SUM line. perhaps a bug in Debian8?)  
+iperf server said:
+```
+[SUM]  0.0-30.1 sec   439 GBytes   🚫125 Gbits/sec🚫   0.922 ms 3373860/10619957 (32%)
+[SUM] 0.00-30.06 sec  88 datagrams received out-of-order
+```
+iperf client for same test said:
+```
+[SUM]  0.0-30.1 sec  53.3 GBytes  🚫15.2 Gbits/sec🚫
+[SUM] Sent 879727 datagrams
 ```
