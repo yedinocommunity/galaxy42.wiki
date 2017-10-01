@@ -19,7 +19,7 @@ Current best speeds:
 |-|--------|-----------------|-----|---|---|
 |🥈|UDP send, in 65000 B packets, on Linux PC|230,000 |28,750|[[UserRfree]]|iperf, see {{ref2}}|
 |🥈|UDP send, in 1500 B packets| 808 | 100 |[[UserRfree]]|iperf, see {{ref3}}|
-|🥈|UDP send, in 100 B packets| 067 | 008 |[[UserRfree]]|iperf, see {{ref4}} |
+|🥈|UDP send, in 100 B packets| 67 | 8 |[[UserRfree]]|iperf, see {{ref4}} |
 
 Not verified results (add your results here)
 * 📓 ...
@@ -33,7 +33,7 @@ What is data transfer from localhost to localhost?
 |27,900  |3,400 |TCP | ?    |lo    |iperf       |mini| default         |[[CompDragon]]-v1  |     |
 |230,000 |28,750|UDP |65000 |lo    |iperf       |FULL|-u -b 9000M -l 65000 -P 32|[[CompDragon]]-v1|{{ref2}}; below; CPU is limit|
 |808 |100|UDP |1500 |lo    |iperf       |FULL|-u -b 9000M  -l 1500 -P 16|[[CompDragon]]-v1|{{ref3}}; below; unknown limit, context-switch?|
-|067 |8|UDP |100 |lo    |iperf       |FULL|-u -b 9000M  -l 100 -P 4|[[CompDragon]]-v1|{{ref4}}; below; unknown limit, context-switch?|
+|67 |8|UDP |100 |lo    |iperf       |FULL|-u -b 9000M  -l 100 -P 4|[[CompDragon]]-v1|{{ref4}}; below; unknown limit, context-switch?|
 
 
 
