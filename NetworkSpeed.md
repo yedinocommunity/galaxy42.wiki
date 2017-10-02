@@ -3,11 +3,53 @@
 Measure network speed on each step of data processing, using various tools and tiny example programs,
 to know what speed is possible to achieve and what for G42 should aim.
 
-Run test on Linux/PC, Mac/Intel, Windows/PC, Linux/ARM (rpi), Linux+Android/Phone-ARM,Linux/MIPS ,...
+Run test on Linux/PC, Mac/Intel, Windows/PC, Linux/ARM (rpi), Linux+Android/Phone-ARM, Linux/MIPS.
 
-Analyze older research: [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
+See research: [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
 
-# general speeds
+# Conclusion
+
+Speed of End2End transfer should be ..... MB/s for optimal, and .... MB/s for normal (UDP-1500, TCP-1MB) data.  
+Speed for routing of packets in network should be ..... MB/s for jumbo, and ..... MB/s for normal wires.
+
+## Conclusion details
+
+Max speed of sending local UDP data, from TUN to Wire, encrypt+auth, on 6-core Intel (like [[Dragon|CompDragon]]),
+is: ..... Mb/s UDP-65K, ..... Mb/s UDP-1500, ..... Mb/s UDP-100, ..... Mb/s TCP-10K, ..... Mb/s TCP-1MB
+
+Max speed of receiving UDP data, from Wire, verify+verify+decrypt, on 6-core Intel (like [[Dragon|CompDragon]]),
+is: ..... Mb/s UDP-65K, ..... Mb/s UDP-1500, ..... Mb/s UDP-100, ..... Mb/s TCP-10K, ..... Mb/s TCP-1MB
+
+Max speed of routing data, from Wire to another Wire, with verify+auth in middle, on 6-core Intel (like [[Dragon|CompDragon]]),
+is: ..... Mb/s UDP-9K, MB/s UDP-1500 (**other speeds?** for node2node then for weld operations?).
+
+Detailed steps and their speed on computer like [[Dragon|CompDragon]]
+
+|step                 |UDP-65K     |UDP-1500    |UDP-100     |TCP-10K|TCP-1MB|
+|---------------------|------------|------------|------------|-------|-------|
+|lo send (iperf)    |230,000     |808         |67          |       |       |
+|lo send + use bytes|     |         |          |       |       |
+|lo send + [[cryptoEA|GlossaryShortCrypto]]|     |         |          |       |       |
+|TUN send + use bytes|     |         |          |       |       |
+|TUN send + cryptoEA|     |         |          |       |       |
+|TUN send + cryptoEAA|     |         |          |       |       |
+|TUN send + cryptoEAA + wire lo|     |         |          |       |       |
+|TUN send + cryptoEAA + wire 1Gbit NIC|     |         |          |       |       |
+|TUN send + cryptoEAA + wire 10Gbit NIC|     |         |          |       |       |
+|lo wire recv|     |         |          |       |       |
+|lo wire recv + cryptoV|     |         |          |       |       |
+|lo wire recv + cryptoVA + wire lo |     |         |          |       |       |
+|lo wire recv + cryptoVA + wire 1Gbit NIC |     |         |          |       |       |
+|lo wire recv + cryptoVA + wire 10Gbit NIC |     |         |          |       |       |
+|lo wire recv + cryptoVVD|     |         |          |       |       |
+|lo wire recv + cryptoVVD + write TUN|     |         |          |       |       |
+|1Gbit NIC wire recv + cryptoVVD + write TUN|     |         |          |       |       |
+|10Gbit NIC wire recv + cryptoVVD + write TUN|     |         |          |       |       |
+
+UDP-65K are UDP packets of 65000 Byte, analogous UDP-1500 for 1500 Byte.  
+TCO-10K are TCP stream writes with 10,000 Byte duffer, and TCP-1MB writes of 1,000,000 Bytes.
+
+# speed testing
 
 ## Lo-Lo
 
@@ -15,11 +57,11 @@ Analyze older research: [trivial tests](https://github.com/rfree-d/antinet/tree/
 
 Current best speeds:
 
-| |Category|Mbit/s|who|how|
-|-|--------|------|---|---|
-|🥈|UDP send, 65000 B packets, Linux PC|230,000|[[UserRfree]]|iperf, see {{ref2}}|
-|🥈|UDP send, 1500 B packets, Linux PC|808|[[UserRfree]]|iperf, see {{ref3}}|
-|🥈|UDP send, 100 B packets, Linux PC|67|[[UserRfree]]|iperf, see {{ref4}} |
+| |TestNr|Category|Mbit/s|who|how|
+|-|------|--------|------|---|---|
+|🥈|{{ref2}}|UDP send, 65000 B packets, Linux PC|230,000|[[UserRfree]]|iperf|
+|🥈|{{ref3}}|UDP send, 1500 B packets, Linux PC|808|[[UserRfree]]|iperf|
+|🥈|{{ref4}}|UDP send, 100 B packets, Linux PC|67|[[UserRfree]]|iperf|
 
 
 Not verified results (add your results here)
