@@ -9,8 +9,10 @@ See research: [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastne
 
 # Conclusion
 
-Speed of End2End transfer should be ..... MB/s for optimal, and .... MB/s for normal (UDP-1500, TCP-1MB) data.  
-Speed for routing of packets in network should be ..... MB/s for jumbo, and ..... MB/s for normal wires.
+Speed of End2End transfer should be ..... Mb/s for optimal, and .... Mb/s for normal (UDP-1500, TCP-1MB) data.  
+Speed for routing of packets in network should be ..... Mb/s for jumbo, and ..... Mb/s for normal wires.
+
+This is currently **NOT yet** implemented.
 
 ## Conclusion details
 
@@ -59,9 +61,9 @@ Current best speeds:
 
 | |TestNr|Category|Mbit/s|who|how|
 |-|------|--------|------|---|---|
-|🥈|{{ref2}}|UDP send, 65000 B packets, Linux PC|230,000|[[UserRfree]]|iperf|
-|🥈|{{ref3}}|UDP send, 1500 B packets, Linux PC|808|[[UserRfree]]|iperf|
-|🥈|{{ref4}}|UDP send, 100 B packets, Linux PC|67|[[UserRfree]]|iperf|
+|🥈|{{ref2}}|UDP send, 65000 B packets, Linux PC|230,000|[[rfree|UserRfree]]|iperf|
+|🥈|{{ref3}}|UDP send, 1500 B packets, Linux PC|808|[[rfree|UserRfree]]|iperf|
+|🥈|{{ref4}}|UDP send, 100 B packets, Linux PC|67|[[rfree|UserRfree]]|iperf|
 
 
 Not verified results (add your results here)
@@ -69,15 +71,15 @@ Not verified results (add your results here)
 
 What is data transfer from localhost to localhost?
 
-|Mbit/s  |prot|packet|device|task  |CPU|config           |computer           |notes|                      
-|--------|----|------|------|------|---|-----------------|-------------------|-----|
-|44,000  |TCP | ?    |lo    |iperf |mini| default         |[[CompWolf]]-v1    |     |
-|27,900  |TCP | ?    |lo    |iperf |mini| default         |[[CompDragon]]-v1  |     |
-|27,900  |TCP | ?    |lo    |iperf |mini| default         |[[CompDragon]]-v1  |     |
-|230,000 |UDP |65000 |lo    |iperf |FULL|-u -b 9000M -l 65000 -P 32|[[CompDragon]]-v1|{{ref2}}; below; CPU is limit|
-|270,000; 109,000|UDP |65000 |lo    |iperf  |FULL|-u -b 9000M -l 65000 -P 32|[[CompWDeb9]]-v1|glances say 270GBit; iperf say 109 GBit{{ref5}}|
-|808|UDP |1500 |lo    |iperf   |FULL|-u -b 9000M  -l 1500 -P 16|[[CompDragon]]-v1|{{ref3}}; below; unknown limit, context-switch?|
-|67|UDP |100 |lo    |iperf       |FULL|-u -b 9000M  -l 100 -P 4|[[CompDragon]]-v1|{{ref4}}; below; unknown limit, context-switch?|
+|Test    |Mbit/s  |prot|packet|device|task  |CPU|config           |computer           |notes|                      
+|--------|--------|----|------|------|------|---|-----------------|-------------------|-----|
+|        |44,000  |TCP | ?    |lo    |iperf |mini| default         |[[Wolf|CompWolf]]-v1    |     |
+|        |27,900  |TCP | ?    |lo    |iperf |mini| default         |[[Dragon|CompDragon]]-v1  |     |
+|        |27,900  |TCP | ?    |lo    |iperf |mini| default         |[[Dragon|CompDragon]]-v1  |     |
+|{{ref2}}|230,000 |UDP |65000 |lo    |iperf |FULL|-u -b 9000M -l 65000 -P 32|[[Dragon|CompDragon]]-v1||
+|{{ref5}}|270,000; 109,000|UDP |65000 |lo    |iperf  |FULL|-u -b 9000M -l 65000 -P 32|[[WDeb9|CompWDeb9]]-v1|glances say 270GBit; iperf say 109 GBit|
+|{{ref3}}|808|UDP |1500 |lo    |iperf   |FULL|-u -b 9000M  -l 1500 -P 16|[[Dragon|CompDragon]]-v1||
+|{{ref4}}|67|UDP |100 |lo    |iperf       |FULL|-u -b 9000M  -l 100 -P 4|[[Dragon|CompDragon]]-v1||
 
 
 
