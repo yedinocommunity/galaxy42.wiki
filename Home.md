@@ -1,6 +1,8 @@
 **Welcome** - to the galaxy42/yedino **research** community **wiki**!
 
-**Unofficial** - this is **NOT official**, run by open community. Regular users please instead go to: https://github.com/yedino/galaxy42 .
+**Unofficial** - this is run by open source community (NOT officially endorsed by Yedino). Regular users please instead use official version only: https://github.com/yedino/galaxy42 .
+
+***
 
 **See the sidebar for list of topics** - especially consider helping us develop it 🏗️[[Help]]🏗️.
 
