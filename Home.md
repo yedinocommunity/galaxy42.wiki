@@ -6,7 +6,7 @@
 
 # Why Yedino (Galaxy42)
 
-**This is in development, not ready (besides basic meshnet/vpn over udp) as od 2017-09**
+**This is in development, not ready (besides basic meshnet/vpn over udp) as of 2017-09** see https://github.com/yedino/galaxy42/tree/dev for progress info.
 
 Use cases:
 
