@@ -156,6 +156,15 @@ Protocol: UDP
 |5000       |452   |364 773 |
 |10000      |634   |449 902 |
 |65000      |741   |520 098 |
+### Sending udp packets from 2 threads, tun read 2 thread asynchronous (ioservice.run() called 2 times)
+|Packet size|MB/s  |Pakets/s|
+|-----------|------|--------|
+|500        |86    |165 648 |
+|1000       |166   |166 535 |
+|2000       |215   |214 620 |
+|5000       |373   |301 172 |
+|10000      |459   |325 797 |
+|65000      |639   |448 804 |
 
 # Links to other tests:
 [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
