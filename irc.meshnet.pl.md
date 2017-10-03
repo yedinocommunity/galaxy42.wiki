@@ -1,6 +1,11 @@
 IRC irc.meshnet.pl
 
-Connect to either:
+Connect IRC client to server: icann.irc.meshnet.pl - or c.irc... or h.irc... or tor (see below details)
+
+Join channels:
+#cjdns-pl #antinet #antinet-dev ; #offtopic #freedom
+
+Details - connect to either:
 
 Port number/protocol:
 
