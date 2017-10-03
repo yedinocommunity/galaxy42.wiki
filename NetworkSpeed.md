@@ -110,7 +110,9 @@ Test parameters:
 MTU = 1500
 Protocol: UDP
 ## Windows
-
+### Sending udp packets from 2 threads, tun read 1 thread synchronous
+|Packet size|MB/s  |Pakets/s|
+|-----------|------|--------|
 
 # Links to other tests:
 [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
