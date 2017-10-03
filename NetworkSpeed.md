@@ -113,6 +113,12 @@ Protocol: UDP
 ### Sending udp packets from 2 threads, tun read 1 thread synchronous
 |Packet size|MB/s  |Pakets/s|
 |-----------|------|--------|
+|500        |103   |197 376 |
+|1000       |200   |200 769 |
+|2000       |202   |201 856 |
+|5000       |242   |195 277 |
+|10000      |286   |203 291 |
+|65000      |276   |193 949 |
 
 # Links to other tests:
 [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
