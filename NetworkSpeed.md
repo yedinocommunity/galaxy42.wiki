@@ -82,6 +82,13 @@ What is data transfer from localhost to localhost?
 |{{ref4}}|67|UDP |100 |lo    |iperf       |FULL|-u -b 9000M  -l 100 -P 4|[[Dragon|CompDragon]]-v1||
 
 
+### Tests: lo-lo iperf vs our C-socket and python code, by Mikurys
+
+This tests conclusion: our C-socket micro program is as fast as iperf for lo-lo; Python is around -40% slower then C speed. Iperf was slower for small packets, as it does more work (some kind of ACK/sequence). Our C/Python program loaded 1 full core as it has no bw limiting/congestion.
+
+(Table shows it a bit slower, but for iperf data we written max transfer from few 30sec test, and for C it was long time run and avg. from it).
+
+
 |Mbit/s  |prot|packet|device|task  |config           |computer           |notes|                      
 |--------|----|------|------|------|-----------------|-------------------|-----|
 |54,000 |UDP |65000 |lo    |iperf |-u -b 55G -l 65k -t 30|[[Wolf|CompWolf]]-v1||
