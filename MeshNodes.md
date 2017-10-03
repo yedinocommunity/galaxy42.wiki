@@ -11,4 +11,4 @@
 |service|Proto|DNS name|DNS Alt|Notes|IPv6-g42|
 |-------|-----|--------|-------|-----|--------|
 |Bitcoin (Core, NO2X)|def. TCP:8333|g.btc2.meshnet.pl (TODO)|g.junta.pl||fd42:7ee3:ca49:f2a0:46f2:580a:36ae:4c43|
-|Webchat Rocketchat|https TCP:443|https://g.chat.meshnet.pl|https://g.junta.pl|[[Contact]] search junta.pl| 
+|Webchat Rocketchat|https TCP:443|https://g.chat.meshnet.pl (TODO)|https://g.junta.pl|[[Contact]] search junta.pl| 
