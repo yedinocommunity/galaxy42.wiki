@@ -8,6 +8,7 @@ Our [[CompMac1]] - is MacBook Pro 3.1 ; Core2Duo ; ram 4 GB ;
 
 http://apple.wikia.com/wiki/List_of_Mac_OS_versions
 
+|Version|Name|
 |-----|--------------|
 |10.10| Yosemite|
 |10.11| El Captain|
