@@ -90,9 +90,9 @@ What is data transfer from localhost to localhost?
 |31,244 |UDP |65000 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]] |--size 65000|[[Wolf|CompWolf]]-v1||
 |2,310|UDP |1500 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]]   |--size 1500|[[Wolf|CompWolf]]-v1||
 |147|UDP |100 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]]       |--size 100|[[Wolf|CompWolf]]-v1||
-|51,123 |UDP |65000 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests]] |127.0.0.1 9000 ipv4 65000|[[Wolf|CompWolf]]-v1||
-|4,145|UDP |1500 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests]]   |127.0.0.1 9000 ipv4 1500|[[Wolf|CompWolf]]-v1||
-|284|UDP |100 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests]]       |127.0.0.1 9000 ipv4 100|[[Wolf|CompWolf]]-v1||
+|51,123 |UDP |65000 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]] |127.0.0.1 9000 ipv4 65000|[[Wolf|CompWolf]]-v1||
+|4,145|UDP |1500 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]   |127.0.0.1 9000 ipv4 1500|[[Wolf|CompWolf]]-v1||
+|284|UDP |100 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]       |127.0.0.1 9000 ipv4 100|[[Wolf|CompWolf]]-v1||
 
 Notes for fast iperf (many threads):
 * run test few times, restarting also server, sometimes result could be lower, or often it does not show the [SUM] total speed line. And run server with many threads and large buffer.
