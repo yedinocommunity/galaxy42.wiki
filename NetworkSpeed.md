@@ -105,6 +105,13 @@ On d29a0ae2b1df47f03e8424304925c52d8fe39c06 with ./a.out 192.168.1.107 2345 cryp
 
 * ... up to ~110 MB/s with **3 clients sending** on 3 ports, and listening on 3 ports, ./a.out 192.168.1.107 2345 crypto=0 wire_buf=8 wire_sock=3 wire_ios=3 wire_ios_thr=4 tuntap_weld=2 tuntap_sock=1 tuntap_ios=-1 tuntap_ios_thr=2 tuntap_weld_sleep=1 tuntap_block mt_strand mport
 
+# Reading from TUNTAP
+Test parameters:
+MTU = 1500
+Protocol: UDP
+## Windows
+
+
 # Links to other tests:
 [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
 
