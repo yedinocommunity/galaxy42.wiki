@@ -6,6 +6,8 @@
 
 # Why Yedino (Galaxy42)
 
+**This is in development, not ready (besides basic meshnet/vpn over udp) as od 2017-09**
+
 Use cases:
 
 * connect to other nodes using local WiFi, and access in-network services over Yedino even if you don't have "Internet"
