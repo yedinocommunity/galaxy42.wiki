@@ -14,6 +14,7 @@ Realtek RTL8169/8110 Family PCI Gigabit Ethernet NIC
 Realtek RTL8111/8168 PCI Express Gigabit Ethernet controller
 ```
 
+lstopo
 ```
 Machine (12GB)
   Socket L#0
