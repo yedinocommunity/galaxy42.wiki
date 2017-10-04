@@ -91,8 +91,8 @@ This tests conclusion: our C-socket micro program is as fast as iperf for lo-lo;
 
 |Mbit/s  |prot|packet|device|task  |config           |computer           |notes|                      
 |--------|----|------|------|------|-----------------|-------------------|-----|
-|54,000 |UDP |65000 |lo    |iperf |-u -b 55G -l 65k -t 30|[[Wolf|CompWolf]]-v1||
-|1,100|UDP |1500 |lo    |iperf   |-u -b 1.1G  -l 1.5k -t 30|[[Wolf|CompWolf]]-v1||
+|54,000 |UDP |65000 |lo    |iperf |-u -b 55G -l 65000 -t 30|[[Wolf|CompWolf]]-v1||
+|1,100|UDP |1500 |lo    |iperf   |-u -b 1.1G  -l 1500 -t 30|[[Wolf|CompWolf]]-v1||
 |70|UDP |100 |lo    |iperf       |-u -b 70M  -l 100 -t 30|[[Wolf|CompWolf]]-v1||
 |31,244 |UDP |65000 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]] |--size 65000|[[Wolf|CompWolf]]-v1||
 |2,310|UDP |1500 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]]   |--size 1500|[[Wolf|CompWolf]]-v1||
