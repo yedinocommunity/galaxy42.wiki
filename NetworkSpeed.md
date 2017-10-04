@@ -100,6 +100,9 @@ This tests conclusion: our C-socket micro program is as fast as iperf for lo-lo;
 |51,123 |UDP |65000 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]] |127.0.0.1 9000 ipv4 65000|[[Wolf|CompWolf]]-v1||
 |4,145|UDP |1500 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]   |127.0.0.1 9000 ipv4 1500|[[Wolf|CompWolf]]-v1||
 |284|UDP |100 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]       |127.0.0.1 9000 ipv4 100|[[Wolf|CompWolf]]-v1||
+|60,759 |UDP |65000 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/bcc9b025afe8af5303193e0e381d6e7ea6f77fb2/asio_udp_cli]] |127.0.0.1 9000 1000000 sdf 65000 -1|[[Wolf|CompWolf]]-v1|client and server run with nice -n -18 taskset -c|
+|3,253|UDP |1500 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/bcc9b025afe8af5303193e0e381d6e7ea6f77fb2/asio_udp_cli]]   |127.0.0.1 9000 1000000 sdf 1500 -1|[[Wolf|CompWolf]]-v1|client and server run with nice -n -18 taskset -c|
+|225|UDP |100 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/bcc9b025afe8af5303193e0e381d6e7ea6f77fb2/asio_udp_cli]]       |127.0.0.1 9000 1000000 sdf 100 -1|[[Wolf|CompWolf]]-v1|client and server run with nice -n -18 taskset -c|
 
 Notes for fast iperf (many threads):
 * run test few times, restarting also server, sometimes result could be lower, or often it does not show the [SUM] total speed line. And run server with many threads and large buffer.
