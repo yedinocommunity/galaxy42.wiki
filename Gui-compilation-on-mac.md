@@ -1,5 +1,9 @@
 There had been some problem while compilation/ installation gui on MacOs so i decide to write few words abaut that
 
+summary:
+ you need: xcode ,homebrew ,qt(>5.5), qtcreator(optional), nlohman json, libsodium, a lot of patience(or luck)
+
+
 If you wont compile yout own version of galaxy gui you need:
 
 1) XCode 
