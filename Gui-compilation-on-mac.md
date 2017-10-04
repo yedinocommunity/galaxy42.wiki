@@ -12,9 +12,9 @@ Note:
 Note:
  after installation of xcode make sure that:
 in xcode in: preferences->locations->CommandLineTools is set 
-(if it is not the error : Project ERROR: Could not resolve SDK Path for 'macosx')
+(if it is not the error : Project ERROR: Could not resolve SDK Path for 'macosx' will appere)
 just set it.
-will apper
+
 
 2) installation homebrew:
 use command in terminal:
