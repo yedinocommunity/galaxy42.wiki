@@ -81,6 +81,36 @@ What is data transfer from localhost to localhost?
 |{{ref3}}|808|UDP |1500 |lo    |iperf   |FULL|-u -b 9000M  -l 1500 -P 16|[[Dragon|CompDragon]]-v1||
 |{{ref4}}|67|UDP |100 |lo    |iperf       |FULL|-u -b 9000M  -l 100 -P 4|[[Dragon|CompDragon]]-v1||
 
+### Tests: lo-lo C-socket vs Netmodel (as now/instead blocking/with O3)
+
+* All on [[CompDragon]]-v1
+* **lo use** means load of loopback card as read e.g. from glances program
+
+```
+asio_send_N_receive_1_block.py
+
+int CORE_NUM=8
+
+loop RECV_NUM {
+CORE_RECV={4}
+CORE_SEND={0,1,2,3, - ,5,6,7}
+
+foreach CORE_SEND taskset -c **2** ./asio_send_block 127.0.0.1 9000  999999  foo 1500 -1 
+
+taskset -c **4** ./asio_receive_block 9000
+take last line
+
+kill all process
+
+}
+
+```
+
+
+|    |Send program|Recv program      |**Recv Mb/s**|lo use Mb/s|Notes|
+|----|------------|------------------|-------------|-----------|-----|
+|    |run ×1      |asio_receive_block|
+
 
 ### Tests: lo-lo iperf vs our C-socket and python code, by Mikurys
 
