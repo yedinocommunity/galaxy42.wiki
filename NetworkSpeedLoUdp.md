@@ -4,32 +4,13 @@ This tests - part of [[NetworkSpeed]] - aim to find optimal speed of: **localhos
 # Tests: lo-lo C-socket vs Netmodel (as now/instead blocking/with O3)
 
 * All on [[CompDragon]]-v1
-* **lo use** means load of loopback card as read e.g. from glances program
+* **lo use** is load of  loopback card - **glance** program
 
-```
-asio_send_N_receive_1_block.py
+Total 6 HW threads
 
-int CORE_NUM=8
-
-loop RECV_NUM {
-CORE_RECV={4}
-CORE_SEND={0,1,2,3, - ,5,6,7}
-
-foreach CORE_SEND taskset -c **2** ./asio_send_block 127.0.0.1 9000  999999  foo 1500 -1 
-
-taskset -c **4** ./asio_receive_block 9000
-take last line
-
-kill all process
-
-}
-
-```
-
-
-|    |Send program|Recv program      |**Recv Mb/s**|lo use Mb/s|Notes|
-|----|------------|------------------|-------------|-----------|-----|
-|    |run ×1      |asio_receive_block|
+|    |Cnt Idle|Cnt Recv |Cnt Send    |Pckt   |**Recv Mb/s**|lo use Mb/s|Notes|
+|----|--------|---------|------------|-------|-------------|-----------|-----|
+|    |1       |0        |4 (rest)    |1500 B |5900         |8500     | |
 
 
 
