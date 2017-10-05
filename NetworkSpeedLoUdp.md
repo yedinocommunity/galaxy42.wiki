@@ -5,12 +5,18 @@ This tests - part of [[NetworkSpeed]] - aim to find optimal speed of: **localhos
 
 * All on [[CompDragon]]-v1
 * **lo use** is load of  loopback card - **glance** program
+* recv and send programs are `nice -n -18`
+* recv is **src-tools/netutils/asio_receive_block** e.g. 6cc00d356df1dd1e2dd9338001b64022aae308f4
+* send is **src-tools/netutils/asio_send_block** (same commit)
 
 Total 6 HW threads
 
 |    |Cnt Idle|Cnt Recv |Cnt Send    |Pckt   |**Recv Mb/s**|lo use Mb/s|Notes|
 |----|--------|---------|------------|-------|-------------|-----------|-----|
-|    |0       |1        |5 (rest)    |1500 B |5900         |8500     | |
+|    |0       |1        |5 (rest)    |1500 B |5900         |8500       |Any layout|
+|    |1 core-5 |1 core-0 |4 (rest)    |1500 B |6200        |7100       ||
+|    |1 core-4 |1 core-5 |4 (rest)    |1500 B |6500        |7100       ||
+
 
 
 
