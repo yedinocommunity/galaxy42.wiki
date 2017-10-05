@@ -81,68 +81,6 @@ What is data transfer from localhost to localhost?
 |{{ref3}}|808|UDP |1500 |lo    |iperf   |FULL|-u -b 9000M  -l 1500 -P 16|[[Dragon|CompDragon]]-v1||
 |{{ref4}}|67|UDP |100 |lo    |iperf       |FULL|-u -b 9000M  -l 100 -P 4|[[Dragon|CompDragon]]-v1||
 
-### Tests: lo-lo C-socket vs Netmodel (as now/instead blocking/with O3)
-
-* All on [[CompDragon]]-v1
-* **lo use** means load of loopback card as read e.g. from glances program
-
-```
-asio_send_N_receive_1_block.py
-
-int CORE_NUM=8
-
-loop RECV_NUM {
-CORE_RECV={4}
-CORE_SEND={0,1,2,3, - ,5,6,7}
-
-foreach CORE_SEND taskset -c **2** ./asio_send_block 127.0.0.1 9000  999999  foo 1500 -1 
-
-taskset -c **4** ./asio_receive_block 9000
-take last line
-
-kill all process
-
-}
-
-```
-
-
-|    |Send program|Recv program      |**Recv Mb/s**|lo use Mb/s|Notes|
-|----|------------|------------------|-------------|-----------|-----|
-|    |run ×1      |asio_receive_block|
-
-
-### Tests: lo-lo iperf vs our C-socket and python code, by Mikurys
-
-This tests conclusion: our C-socket micro program is as fast as iperf for lo-lo; Python is around -40% slower then C speed. Iperf was slower for small packets, as it does more work (some kind of ACK/sequence). Our C/Python program loaded 1 full core as it has no bw limiting/congestion.
-
-(Table shows it a bit slower, but for iperf data we written max transfer from few 30sec test, and for C it was long time run and avg. from it).
-
-
-|Mbit/s  |prot|packet|device|task  |config           |computer           |notes|                      
-|--------|----|------|------|------|-----------------|-------------------|-----|
-|54,000 |UDP |65000 |lo    |iperf |-u -b 55G -l 65000 -t 30|[[Wolf|CompWolf]]-v1||
-|1,100|UDP |1500 |lo    |iperf   |-u -b 1.1G  -l 1500 -t 30|[[Wolf|CompWolf]]-v1||
-|70|UDP |100 |lo    |iperf       |-u -b 70M  -l 100 -t 30|[[Wolf|CompWolf]]-v1||
-|31,244 |UDP |65000 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]] |--size 65000|[[Wolf|CompWolf]]-v1||
-|2,310|UDP |1500 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]]   |--size 1500|[[Wolf|CompWolf]]-v1||
-|147|UDP |100 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]]       |--size 100|[[Wolf|CompWolf]]-v1||
-|53,606 |UDP |65000 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]] |127.0.0.1 9000 ipv4 65000|[[Wolf|CompWolf]]-v1||
-|4,346|UDP |1500 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]   |127.0.0.1 9000 ipv4 1500|[[Wolf|CompWolf]]-v1||
-|297|UDP |100 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]       |127.0.0.1 9000 ipv4 100|[[Wolf|CompWolf]]-v1||
-|60,759 |UDP |65000 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/bcc9b025afe8af5303193e0e381d6e7ea6f77fb2/asio_udp_cli]] |127.0.0.1 9000 1000000 sdf 65000 -1|[[Wolf|CompWolf]]-v1|client and server run with nice -n -18 taskset -c|
-|3,253|UDP |1500 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/bcc9b025afe8af5303193e0e381d6e7ea6f77fb2/asio_udp_cli]]   |127.0.0.1 9000 1000000 sdf 1500 -1|[[Wolf|CompWolf]]-v1|client and server run with nice -n -18 taskset -c|
-|225|UDP |100 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/bcc9b025afe8af5303193e0e381d6e7ea6f77fb2/asio_udp_cli]]       |127.0.0.1 9000 1000000 sdf 100 -1|[[Wolf|CompWolf]]-v1|client and server run with nice -n -18 taskset -c|
-|1,483 |UDP |65000 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]] |--size 65000|[[TXpi|CompTXpi]]-v1||
-|332|UDP |1500 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]]   |--size 1500|[[TXpi|CompTXpi]]-v1||
-|24|UDP |100 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]]       |--size 100|[[TXpi|CompTXpi]]-v1||
-|3,674 |UDP |65000 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]] |127.0.0.1 9000 ipv4 65000|[[TXpi|CompTXpi]]-v1||
-|588|UDP |1500 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]   |127.0.0.1 9000 ipv4 1500|[[TXpi|CompTXpi]]-v1||
-|39|UDP |100 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]       |127.0.0.1 9000 ipv4 100|[[TXpi|CompTXpi]]-v1||
-|3,854 |UDP |65000 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/1a2b4e6d85e70dfb3e163f7f764a961f2a8ac2a2/asio_udp_cli]] |127.0.0.1 9000 1000000 sdf 65000 -1|[[TXpi|CompTXpi]]-v1|client and server run with nice -n -18 taskset -c|
-|567|UDP |1500 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/1a2b4e6d85e70dfb3e163f7f764a961f2a8ac2a2/asio_udp_cli]]   |127.0.0.1 9000 1000000 sdf 1500 -1|[[TXpi|CompTXpi]]-v1|client and server run with nice -n -18 taskset -c|
-|38|UDP |100 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/1a2b4e6d85e70dfb3e163f7f764a961f2a8ac2a2/asio_udp_cli]]       |127.0.0.1 9000 1000000 sdf 100 -1|[[TXpi|CompTXpi]]-v1|client and server run with nice -n -18 taskset -c|
-
 Notes for fast iperf (many threads):
 * run test few times, restarting also server, sometimes result could be lower, or often it does not show the [SUM] total speed line. And run server with many threads and large buffer.
 
