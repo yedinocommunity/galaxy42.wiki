@@ -97,15 +97,18 @@ This tests conclusion: our C-socket micro program is as fast as iperf for lo-lo;
 |31,244 |UDP |65000 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]] |--size 65000|[[Wolf|CompWolf]]-v1||
 |2,310|UDP |1500 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]]   |--size 1500|[[Wolf|CompWolf]]-v1||
 |147|UDP |100 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]]       |--size 100|[[Wolf|CompWolf]]-v1||
-|51,123 |UDP |65000 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]] |127.0.0.1 9000 ipv4 65000|[[Wolf|CompWolf]]-v1||
-|4,145|UDP |1500 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]   |127.0.0.1 9000 ipv4 1500|[[Wolf|CompWolf]]-v1||
-|284|UDP |100 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]       |127.0.0.1 9000 ipv4 100|[[Wolf|CompWolf]]-v1||
+|53,606 |UDP |65000 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]] |127.0.0.1 9000 ipv4 65000|[[Wolf|CompWolf]]-v1||
+|4,346|UDP |1500 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]   |127.0.0.1 9000 ipv4 1500|[[Wolf|CompWolf]]-v1||
+|297|UDP |100 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]       |127.0.0.1 9000 ipv4 100|[[Wolf|CompWolf]]-v1||
 |60,759 |UDP |65000 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/bcc9b025afe8af5303193e0e381d6e7ea6f77fb2/asio_udp_cli]] |127.0.0.1 9000 1000000 sdf 65000 -1|[[Wolf|CompWolf]]-v1|client and server run with nice -n -18 taskset -c|
 |3,253|UDP |1500 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/bcc9b025afe8af5303193e0e381d6e7ea6f77fb2/asio_udp_cli]]   |127.0.0.1 9000 1000000 sdf 1500 -1|[[Wolf|CompWolf]]-v1|client and server run with nice -n -18 taskset -c|
 |225|UDP |100 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/bcc9b025afe8af5303193e0e381d6e7ea6f77fb2/asio_udp_cli]]       |127.0.0.1 9000 1000000 sdf 100 -1|[[Wolf|CompWolf]]-v1|client and server run with nice -n -18 taskset -c|
 |1,483 |UDP |65000 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]] |--size 65000|[[TXpi|CompTXpi]]-v1||
 |332|UDP |1500 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]]   |--size 1500|[[TXpi|CompTXpi]]-v1||
 |24|UDP |100 |lo    |[[python script|https://github.com/mikurys/udp_lo_test/tree/ec15068f6183f8a143525d0647c5342025045674]]       |--size 100|[[TXpi|CompTXpi]]-v1||
+|3,674 |UDP |65000 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]] |127.0.0.1 9000 ipv4 65000|[[TXpi|CompTXpi]]-v1||
+|588|UDP |1500 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]   |127.0.0.1 9000 ipv4 1500|[[TXpi|CompTXpi]]-v1||
+|39|UDP |100 |lo    |[[c code|https://github.com/rfree-d/antinet/tree/7082c4f2ba8aa19cff46bdecfac0b23026b93f95/doc_and_drafts/net_trivial_tests]]       |127.0.0.1 9000 ipv4 100|[[TXpi|CompTXpi]]-v1||
 |3,854 |UDP |65000 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/1a2b4e6d85e70dfb3e163f7f764a961f2a8ac2a2/asio_udp_cli]] |127.0.0.1 9000 1000000 sdf 65000 -1|[[TXpi|CompTXpi]]-v1|client and server run with nice -n -18 taskset -c|
 |567|UDP |1500 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/1a2b4e6d85e70dfb3e163f7f764a961f2a8ac2a2/asio_udp_cli]]   |127.0.0.1 9000 1000000 sdf 1500 -1|[[TXpi|CompTXpi]]-v1|client and server run with nice -n -18 taskset -c|
 |38|UDP |100 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/1a2b4e6d85e70dfb3e163f7f764a961f2a8ac2a2/asio_udp_cli]]       |127.0.0.1 9000 1000000 sdf 100 -1|[[TXpi|CompTXpi]]-v1|client and server run with nice -n -18 taskset -c|
