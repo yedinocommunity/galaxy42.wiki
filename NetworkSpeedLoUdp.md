@@ -17,7 +17,7 @@ Total 6 HW threads
 |    |0       |any 1    |×5          |5900         |8500       |Any layout|
 |    |core-5  |core-0   |×4          |6200        |7100       ||
 |    |core-4  |core-5   |×4          |6500        |7100       ||
-|    |?  |?   |×4       |6500        |7100        |Other layouts with idle=2? 🏗️ @Mikurys?|
+|    |...  |?   |×4       |...           |?           |Other layouts with idle=2? 🏗️ @Mikurys?|
 |    |core-3,4|core-5   |×3          |5000        |4800       ||
 
 
