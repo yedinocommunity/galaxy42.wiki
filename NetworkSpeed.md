@@ -103,6 +103,9 @@ This tests conclusion: our C-socket micro program is as fast as iperf for lo-lo;
 |60,759 |UDP |65000 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/bcc9b025afe8af5303193e0e381d6e7ea6f77fb2/asio_udp_cli]] |127.0.0.1 9000 1000000 sdf 65000 -1|[[Wolf|CompWolf]]-v1|client and server run with nice -n -18 taskset -c|
 |3,253|UDP |1500 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/bcc9b025afe8af5303193e0e381d6e7ea6f77fb2/asio_udp_cli]]   |127.0.0.1 9000 1000000 sdf 1500 -1|[[Wolf|CompWolf]]-v1|client and server run with nice -n -18 taskset -c|
 |225|UDP |100 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/bcc9b025afe8af5303193e0e381d6e7ea6f77fb2/asio_udp_cli]]       |127.0.0.1 9000 1000000 sdf 100 -1|[[Wolf|CompWolf]]-v1|client and server run with nice -n -18 taskset -c|
+|3,854 |UDP |65000 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/1a2b4e6d85e70dfb3e163f7f764a961f2a8ac2a2/asio_udp_cli]] |127.0.0.1 9000 1000000 sdf 65000 -1|[[TXpi|CompTXpi]]-v1|client and server run with nice -n -18 taskset -c|
+|567|UDP |1500 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/1a2b4e6d85e70dfb3e163f7f764a961f2a8ac2a2/asio_udp_cli]]   |127.0.0.1 9000 1000000 sdf 1500 -1|[[TXpi|CompTXpi]]-v1|client and server run with nice -n -18 taskset -c|
+|38|UDP |100 |lo    |[[boost asio|https://github.com/mikurys/cppfuns/tree/1a2b4e6d85e70dfb3e163f7f764a961f2a8ac2a2/asio_udp_cli]]       |127.0.0.1 9000 1000000 sdf 100 -1|[[TXpi|CompTXpi]]-v1|client and server run with nice -n -18 taskset -c|
 
 Notes for fast iperf (many threads):
 * run test few times, restarting also server, sometimes result could be lower, or often it does not show the [SUM] total speed line. And run server with many threads and large buffer.
