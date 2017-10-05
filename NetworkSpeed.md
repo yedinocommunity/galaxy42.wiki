@@ -5,7 +5,9 @@ to know what speed is possible to achieve and what for G42 should aim.
 
 Run test on Linux/PC, Mac/Intel, Windows/PC, Linux/ARM (rpi), Linux+Android/Phone-ARM, Linux/MIPS.
 
-See research: [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
+See old research: [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
+
+See: [[NetworkSpeedLoUdp]]
 
 # Conclusion
 
