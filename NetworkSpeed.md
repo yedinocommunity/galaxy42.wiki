@@ -32,7 +32,7 @@ Detailed steps and their speed on computer like [[Dragon|CompDragon]]
 |step                 |UDP-65K     |UDP-1500    |UDP-100     |TCP-10K|TCP-1MB|Notes
 |---------------------|------------|------------|------------|-------|-------|---------|
 |lo send + ACK? (iperf)    | (230,000)     | (808)         | (67)          |       |       | |
-|lo asio_send_block | 39,000 - 50,000 | 5,700 - 6,800   | ?          |       |       | [[NetworkSpeedLoUdp]] |
+|lo asio_send_block | 39,000 - 50,000 | 5,700 - 6,800   | 430 - 490          |       |       | [[NetworkSpeedLoUdp]] |
 |lo send + use bytes|     |         |          |       |       | |
 |lo send + [[cryptoEA|GlossaryShortCrypto]]|     |         |          |       |       | |
 |TUN send + use bytes|     |         |          |       |       | |
