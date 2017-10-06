@@ -59,7 +59,7 @@ Summary across platforms
 
 |    |Comp                    |Platform      |**Recv Mb/s**|Notes|
 |----|------------------------|--------------|-------------|-----|
-| 🥇 |[[Dragon|CompDragon]]   |Linux 86_64   | 430         |     |
+| 🥇 |[[Dragon|CompDragon]]   |Linux 86_64   | 490         |     |
 
 
 On [[Dragon|CompDragon]]-v1 - total 6 HW threads
