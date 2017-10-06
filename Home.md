@@ -6,7 +6,7 @@ See below how to help us, or see why use/develop Yedino.
 
 # If you want to help us:
 
-1) Join us on webchat rocketchat https://chat.meshnet.pl/channel/yedino (🚧🚧🚧 or https://junta.pl/channel/yedino until 1st URL works), you can add
+1) Join us on webchat rocketchat https://chat.meshnet.pl/channel/yedino (🚧SSL is for junta.pl), you can add
 [g.](https://chat.meshnet.pl/channel/yedino)
 or
 [y.](https://chat.meshnet.pl/channel/yedino)
