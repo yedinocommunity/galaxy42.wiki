@@ -8,7 +8,7 @@ This tests - part of [[NetworkSpeed]] - aim to find optimal speed of: **localhos
 * send is **src-tools/netutils/asio_send_block** (same commit)
 * data is 1500 B UDP
 
-Notation: 📟4 = one core, number #4 ; 📌×4 = 4 cores, each is pinned to some given CPU ; 🎲×4 = 4 times running a thread, that is NOT pinned down so kernel schedules it as it wants possibly moving between cores.
+**Notation:** 📟4 = one core, number #4 ; 📌×4 = 4 cores, each is pinned to some given CPU ; 🎲×4 = 4 times running a thread, that is NOT pinned down so kernel schedules it as it wants possibly moving between cores.
 
 Braces {...} marks groups (by port), {c1}{c2,c3} {c5}{c6} means that first {group} is core1 sending to core5, and second {group} is core2 and core3 sending both into core6.
 
