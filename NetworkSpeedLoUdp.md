@@ -8,7 +8,7 @@ This tests - part of [[NetworkSpeed]] - aim to find optimal speed of: **localhos
 * send is **src-tools/netutils/asio_send_block** (same commit)
 * data is 1500 B UDP
 
-Notation: 📟#4 = one core, number #4 ; 📌×4 = 4 cores, each is pinned to some given CPU ; 🎲×4 = 4 times running a thread, that is NOT pinned down so kernel schedules it as it wants possibly moving between cores.
+Notation: 📟4 = one core, number #4 ; 📌×4 = 4 cores, each is pinned to some given CPU ; 🎲×4 = 4 times running a thread, that is NOT pinned down so kernel schedules it as it wants possibly moving between cores.
 
 Braces {...} marks groups (by port), {c1}{c2,c3} {c5}{c6} means that first {group} is core1 sending to core5, and second {group} is core2 and core3 sending both into core6.
 
@@ -25,16 +25,17 @@ On [[Dragon|CompDragon]]-v1 - total 6 HW threads
 |    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|lo use Mb/s|Notes|
 |----|--------|---------|------------|-------------|-----------|-----|
 |    |0       |1 📌       |5 📌📌📌📌📌        |5,900         |8,500       |Any layout|
-|    |📟#5  |📟#0   |4 📌📌📌📌          |6,200        |7,100       ||
-| +  |📟#4  |📟#5   |4 📌📌📌📌         |6,500        |7,100       ||
+|    |📟5  |📟0   |4 📌📌📌📌          |6,200        |7,100       ||
+| +  |📟4  |📟5   |4 📌📌📌📌         |6,500        |7,100       ||
 |    |...  |?   |×4       |...           |?           |Other layouts with idle=2? 🏗️ @Mikurys?|
-|    |📟#4 📟#3|📟#5   |3 📌📌📌          |5,000        |4,800       ||
-|    |📟#4 📟#3 📟#2|📟#5   |2 📌📌          |3,700        |3,500       ||
-|    |📟#4 📟#3 📟#2 📟#1|📟#5  |1 📌              |2,300        |2,200       ||
+|    |📟4 📟3|📟5   |3 📌📌📌          |5,000        |4,800       ||
+|    |📟4 📟3 📟2|📟5   |2 📌📌          |3,700        |3,500       ||
+|    |📟4 📟3 📟2 📟1|📟5  |1 📌              |2,300        |2,200       ||
 | 🥇 |0           |{📟0}<br/> {📟1}<br/> | {📟2,📟3}<br/> {📟4,📟5}<br/>  |6,800 (2×3400)|?       |2 pairs: c2,c3->c0 and c4,c5->c1|
 |    |📌📌         |{📟0}<br/> {📟1}<br/> | {📟3} {📟5}  |4,200 (2×2100)|?       |2 pairs|
 |    |0           |{📟0}<br/> {📟1}<br/> {📟2}<br/> | {📟3}<br/> {📟4}<br/> {📟5}<br/>  |5,000 sum|?       |3 pairs 1-to-1; Speed 1700+2600+700|
 |    |📌📌         |{📟0}<br/> {📟1}<br/> | {📟3}<br/> {📟4}<br/>  |5,600 (2000+3600)|?       |2 pairs 1-to-1|
+
 
 On [[CompWDeb9|WDeb9]]-v1 - total 4 HW threads - VM
 
