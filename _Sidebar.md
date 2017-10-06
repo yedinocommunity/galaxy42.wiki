@@ -28,3 +28,8 @@ Use/search emojis icons:
 🚩 - interesting (e.g. in test results)
 
 📚 - high quality resource
+
+🚧 - todo
+🚨 - warning
+
+***
