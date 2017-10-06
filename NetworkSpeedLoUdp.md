@@ -54,6 +54,23 @@ On [[CompWDeb9|WDeb9]]-v1 - total 4 HW threads - VM
 
 
 
+## 100 UDP
+Summary across platforms
+
+|    |Comp                    |Platform      |**Recv Mb/s**|Notes|
+|----|------------------------|--------------|-------------|-----|
+| 🥇 |[[Dragon|CompDragon]]   |Linux 86_64   | 430         |     |
+
+
+On [[Dragon|CompDragon]]-v1 - total 6 HW threads
+
+|    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|Notes|
+|----|--------|---------|------------|-------------|-----|
+|    |0       |1 📌     |5 📌📌📌📌📌 | 430         |    |
+| 🥇 |0       |{📟0}<br/> {📟1}<br/> | {📟2,📟3}<br/> {📟4,📟5}<br/>  |490 (2×245)|?       |2 pairs: c2,c3->c0 and c4,c5->c1|
+
+
+
 ## 65000 UDP
 Summary across platforms
 
