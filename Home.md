@@ -2,6 +2,27 @@
 
 **Unofficial** - this is run by open source community (NOT officially endorsed by Yedino). Regular users please instead use official version only: https://github.com/yedino/galaxy42 .
 
+See below how to help us, or see why use/develop Yedino.
+
+# If you want to help us:
+
+1) Join us on webchat rocketchat https://chat.meshnet.pl/channel/yedino (🚧🚧🚧 or https://junta.pl/channel/yedino until 1st URL works), you can add
+[g.](https://chat.meshnet.pl/channel/yedino)
+or
+[y.](https://chat.meshnet.pl/channel/yedino)
+in front to connect over Galaxy42 (Yedino). Or see [[Contact]] (also IRC is an option).
+
+2) **Optional:** To **view/edit this Wiki better** - install custom CSS font from here: https://userstyles.org/styles/97661/wide-my-github?utm_campaign=stylish_stylepage to
+make the **GitHub.com wider** (could require installing Firefox addon, or some browsers just allow adding custom CSS? **Security** review CSS before applying).
+
+3) See the **sidebar for list of topics**
+
+4) See in sidebar **topics we need help with** - marked as 🏗️[[Help]]🏗️.
+
+To **edit wiki**, first **you should create** some materials, code, research,
+contact us to merge it (open a PR?).  
+If we send github organization invite, then: check email or check https://github.com/yedinocommunity on top there will be box saying you're invited, accept it.
+
 ***
 
 # Why Yedino (Galaxy42)
@@ -30,24 +51,8 @@ Comparing to Cjdns: more user friendly and integrated optional GUI, multi-thread
 
 Comparing to OpenVPN: it's a meshnet, not just VPN. And payment/tokens, and GUI.
 
-# If you want to help us:
+If you're a regular user, instead follow development of project's **official versions**: https://github.com/yedino/galaxy42/ (please note project is in pre-alpha as of 2017-10)
 
-1) Join us on webchat rocketchat https://chat.meshnet.pl/channel/yedino (🚧🚧🚧 or https://junta.pl/channel/yedino until 1st URL works), you can add
-[g.](https://chat.meshnet.pl/channel/yedino)
-or
-[y.](https://chat.meshnet.pl/channel/yedino)
-in front to connect over Galaxy42 (Yedino). Or see [[Contact]] (also IRC is an option).
-
-2) **Optional:** To **view/edit this Wiki better** - install custom CSS font from here: https://userstyles.org/styles/97661/wide-my-github?utm_campaign=stylish_stylepage to
-make the **GitHub.com wider** (could require installing Firefox addon, or some browsers just allow adding custom CSS? **Security** review CSS before applying).
-
-3) See the **sidebar for list of topics**
-
-4) See in sidebar **topics we need help with** - marked as 🏗️[[Help]]🏗️.
-
-To **edit wiki**, first **you should create** some materials, code, research,
-contact us to merge it (open a PR?).  
-If we send github organization invite, then: check email or check https://github.com/yedinocommunity on top there will be box saying you're invited, accept it.
 
 ***
 
