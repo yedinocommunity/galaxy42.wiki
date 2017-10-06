@@ -12,10 +12,11 @@ Across platforms, for 1 receiving thread
 
 |    |Idle|Recv|Send|Comp                    |Platform      |**Recv Mb/s**|Notes|
 |----|----|----|----|------------------------|--------------|-------------|-----|
-|    |×1  |×1  |rest|[[CompDragon|Dragon]]   |Linux 86_64   |6,200        |Any layout|
+|    |×1  |×1  |rest|[[Dragon|CompDragon]]   |Linux 86_64   |6,500        |Exact layout|
+|    |×0  |×1  |rest|[[WDeb9|CompWDeb9]]     |Linux 86_64   |11,000       |Any layout|
 
 
-On [[CompDragon|Dragon]]-v1 - total 6 HW threads
+On [[Dragon|CompDragon]]-v1 - total 6 HW threads
 
 |    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|lo use Mb/s|Notes|
 |----|--------|---------|------------|-------------|-----------|-----|
