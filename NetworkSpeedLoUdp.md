@@ -8,7 +8,9 @@ This tests - part of [[NetworkSpeed]] - aim to find optimal speed of: **localhos
 * send is **src-tools/netutils/asio_send_block** (same commit)
 * data is 1500 B UDP
 
-Across platforms, for 1 receiving thread
+Notation: c4 means "core 4". {...} marks groups (by port), {c1}{c2,c3} {c5}{c6} means that first {group} is core1 sending to core5, and second {group} is core2 and core3 sending both into core6.
+
+Summary across platforms
 
 |    |Idle|Recv|Send|Comp                    |Platform      |**Recv Mb/s**|Notes|
 |----|----|----|----|------------------------|--------------|-------------|-----|
@@ -37,6 +39,7 @@ On [[CompWDeb9|WDeb9]]-v1 - total 4 HW threads - VM
 |    |core-2  |core-0   |×2          |9,500        |9,700      | |
 |    |core-0  |core-1   |×2          |9,500        |9,700      | |
 |    |×2      |×1       |×1          |5,200        |5,200      | |
+|    |×0      |{c0}{c1} |{c2}{c3}    |7,400 sum    |?      |Two pairs|
 
 
 
