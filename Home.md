@@ -32,12 +32,22 @@ Comparing to OpenVPN: it's a meshnet, not just VPN. And payment/tokens, and GUI.
 
 # If you want to help us:
 
-**See the sidebar for list of topics** - especially consider helping us develop it 🏗️[[Help]]🏗️.
+1) Join us on webchat rocketchat https://chat.meshnet.pl/channel/yedino (🚧🚧🚧 or https://junta.pl/channel/yedino until 1st URL works), you can add
+[g.](https://chat.meshnet.pl/channel/yedino)
+or
+[y.](https://chat.meshnet.pl/channel/yedino)
+in front to connect over Galaxy42 (Yedino). Or see [[Contact]] (also IRC is an option).
 
-To **join wiki**, first **you create** some materials, code, research,
-then make any Issue/PR here on https://github.com/yedinocommunity/galaxy42/ describing it,
-or get in [[Contact]] with us.  
-Then we send github organization invite, check email or check https://github.com/yedinocommunity on top there will be box saying you're invited, accept it.
+2) **Optional:** To **view/edit this Wiki better** - install custom CSS font from here: https://userstyles.org/styles/97661/wide-my-github?utm_campaign=stylish_stylepage to
+make the **GitHub.com wider** (could require installing Firefox addon, or some browsers just allow adding custom CSS? **Security** review CSS before applying).
+
+3) See the **sidebar for list of topics**
+
+4) See in sidebar **topics we need help with** - marked as 🏗️[[Help]]🏗️.
+
+To **edit wiki**, first **you should create** some materials, code, research,
+contact us to merge it (open a PR?).  
+If we send github organization invite, then: check email or check https://github.com/yedinocommunity on top there will be box saying you're invited, accept it.
 
 ***
 
