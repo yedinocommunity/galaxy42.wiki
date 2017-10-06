@@ -12,8 +12,8 @@ or
 [y.](https://chat.meshnet.pl/channel/yedino)
 in front to connect over Galaxy42 (Yedino). Or see [[Contact]] (also IRC is an option).
 
-2) **Optional:** To **view/edit this Wiki better** - install custom CSS font from here: https://userstyles.org/styles/97661/wide-my-github?utm_campaign=stylish_stylepage to
-make the **GitHub.com wider** (could require installing Firefox addon, or some browsers just allow adding custom CSS? **Security** review CSS before applying).
+2) **Optional:** To **view/edit this Wiki better** - install **custom CSS** style from here: https://userstyles.org/styles/97661/wide-my-github?utm_campaign=stylish_stylepage to
+make the **GitHub.com page wider** (could require installing Firefox addon, or some browsers just allow adding custom CSS? **Security** review CSS before applying).
 
 3) See the **sidebar for list of topics**
 
