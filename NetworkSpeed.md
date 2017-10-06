@@ -29,26 +29,27 @@ is: ..... Mb/s UDP-9K, MB/s UDP-1500 (**other speeds?** for node2node then for w
 
 Detailed steps and their speed on computer like [[Dragon|CompDragon]]
 
-|step                 |UDP-65K     |UDP-1500    |UDP-100     |TCP-10K|TCP-1MB|
-|---------------------|------------|------------|------------|-------|-------|
-|lo send (iperf)    |230,000     |808         |67          |       |       |
-|lo send + use bytes|     |         |          |       |       |
-|lo send + [[cryptoEA|GlossaryShortCrypto]]|     |         |          |       |       |
-|TUN send + use bytes|     |         |          |       |       |
-|TUN send + cryptoEA|     |         |          |       |       |
-|TUN send + cryptoEAA|     |         |          |       |       |
-|TUN send + cryptoEAA + wire lo|     |         |          |       |       |
-|TUN send + cryptoEAA + wire 1Gbit NIC|     |         |          |       |       |
-|TUN send + cryptoEAA + wire 10Gbit NIC|     |         |          |       |       |
-|lo wire recv|     |         |          |       |       |
-|lo wire recv + cryptoV|     |         |          |       |       |
-|lo wire recv + cryptoVA + wire lo |     |         |          |       |       |
-|lo wire recv + cryptoVA + wire 1Gbit NIC |     |         |          |       |       |
-|lo wire recv + cryptoVA + wire 10Gbit NIC |     |         |          |       |       |
-|lo wire recv + cryptoVVD|     |         |          |       |       |
-|lo wire recv + cryptoVVD + write TUN|     |         |          |       |       |
-|1Gbit NIC wire recv + cryptoVVD + write TUN|     |         |          |       |       |
-|10Gbit NIC wire recv + cryptoVVD + write TUN|     |         |          |       |       |
+|step                 |UDP-65K     |UDP-1500    |UDP-100     |TCP-10K|TCP-1MB|Notes
+|---------------------|------------|------------|------------|-------|-------|---------|
+|lo send + ACK? (iperf)    | (230,000)     | (808)         | (67)          |       |       | |
+|lo asio_send_block | ?     | 5,700 - 6,800   | ?          |       |       | [[NetworkSpeedLoUdp]] |
+|lo send + use bytes|     |         |          |       |       | |
+|lo send + [[cryptoEA|GlossaryShortCrypto]]|     |         |          |       |       | |
+|TUN send + use bytes|     |         |          |       |       | |
+|TUN send + cryptoEA|     |         |          |       |       | |
+|TUN send + cryptoEAA|     |         |          |       |       | |
+|TUN send + cryptoEAA + wire lo|     |         |          |       |       | |
+|TUN send + cryptoEAA + wire 1Gbit NIC|     |         |          |       |       | |
+|TUN send + cryptoEAA + wire 10Gbit NIC|     |         |          |       |       | |
+|lo wire recv|     |         |          |       |       | |
+|lo wire recv + cryptoV|     |         |          |       |       | |
+|lo wire recv + cryptoVA + wire lo |     |         |          |       |       | |
+|lo wire recv + cryptoVA + wire 1Gbit NIC |     |         |          |       |       | |
+|lo wire recv + cryptoVA + wire 10Gbit NIC |     |         |          |       |       | |
+|lo wire recv + cryptoVVD|     |         |          |       |       | |
+|lo wire recv + cryptoVVD + write TUN|     |         |          |       |       | |
+|1Gbit NIC wire recv + cryptoVVD + write TUN|     |         |          |       |       | |
+|10Gbit NIC wire recv + cryptoVVD + write TUN|     |         |          |       |       | |
 
 UDP-65K are UDP packets of 65000 Byte, analogous UDP-1500 for 1500 Byte.  
 TCO-10K are TCP stream writes with 10,000 Byte duffer, and TCP-1MB writes of 1,000,000 Bytes.
