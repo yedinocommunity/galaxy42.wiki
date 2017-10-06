@@ -22,13 +22,17 @@ On [[Dragon|CompDragon]]-v1 - total 6 HW threads
 
 |    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|lo use Mb/s|Notes|
 |----|--------|---------|------------|-------------|-----------|-----|
-|    |0       |any 1    |×5          |5900         |8500       |Any layout|
-|    |core-5  |core-0   |×4          |6200        |7100       ||
-| 🥇   |core-4  |core-5   |×4          |6500        |7100       ||
+|    |0       |any 1    |×5          |5,900         |8,500       |Any layout|
+|    |core-5  |core-0   |×4          |6,200        |7,100       ||
+| 🥇   |core-4  |core-5   |×4          |6,500        |7,100       ||
 |    |...  |?   |×4       |...           |?           |Other layouts with idle=2? 🏗️ @Mikurys?|
-|    |core-3,4|core-5   |×3          |5000        |4800       ||
-|    |core-3,4,2|core-5   |×2          |3700        |3500       ||
-|    |core-3,4,2,1|core-5  |×1          |2300        |2200       ||
+|    |core-3,4|core-5   |×3          |5,000        |4,800       ||
+|    |core-3,4,2|core-5   |×2          |3,700        |3,500       ||
+|    |core-3,4,2,1|core-5  |×1              |2,300        |2,200       ||
+|    |0           |{c0}{c1}|{c2,c3}{c4,c5}  |6,800 (2×3400)|?       |2 pairs: c2,c3->c0 and c4,c5->c1|
+|    |2           |{c0}{c1}|{c3}{c5}  |4,200 (2×2100)|?       |2 pairs|
+|    |0           |{c0}{c1}{c2}|{c3}{c4}{c5}  |5,000 sum|?       |3 pairs 1-to-1; Speed 1700+2600+700|
+|    |2           |{c0}{c1}|{c3}{c4}  |5,600 (2000+3600)|?       |2 pairs 1-to-1|
 
 On [[CompWDeb9|WDeb9]]-v1 - total 4 HW threads - VM
 
@@ -40,6 +44,7 @@ On [[CompWDeb9|WDeb9]]-v1 - total 4 HW threads - VM
 |    |core-0  |core-1   |×2          |9,500        |9,700      | |
 |    |×2      |×1       |×1          |5,200        |5,200      | |
 |    |×0      |{c0}{c1} |{c2}{c3}    |7,400 sum    |?      |Two pairs|
+
 
 
 
