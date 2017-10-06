@@ -14,8 +14,8 @@ Summary across platforms
 
 |    |Idle|Recv|Send|Comp                    |Platform      |**Recv Mb/s**|Notes|
 |----|----|----|----|------------------------|--------------|-------------|-----|
-|    |×1  |×1  |rest|[[Dragon|CompDragon]]   |Linux 86_64   |6,500        |Exact layout|
-|    |×0  |×1  |rest|[[WDeb9|CompWDeb9]]     |Linux 86_64   |11,000       |Any layout|
+|    |×0  |×3  |rest|[[Dragon|CompDragon]]   |Linux 86_64   |6,800        |3 pairs (1-to-1 pinned)|
+|    |×0  |×1  |rest|[[WDeb9|CompWDeb9]]     |Linux 86_64   |11,000       |Any layout of pinned|
 
 
 On [[Dragon|CompDragon]]-v1 - total 6 HW threads
@@ -24,12 +24,12 @@ On [[Dragon|CompDragon]]-v1 - total 6 HW threads
 |----|--------|---------|------------|-------------|-----------|-----|
 |    |0       |any 1    |×5          |5,900         |8,500       |Any layout|
 |    |core-5  |core-0   |×4          |6,200        |7,100       ||
-| 🥇   |core-4  |core-5   |×4          |6,500        |7,100       ||
+| +  |core-4  |core-5   |×4          |6,500        |7,100       ||
 |    |...  |?   |×4       |...           |?           |Other layouts with idle=2? 🏗️ @Mikurys?|
 |    |core-3,4|core-5   |×3          |5,000        |4,800       ||
 |    |core-3,4,2|core-5   |×2          |3,700        |3,500       ||
 |    |core-3,4,2,1|core-5  |×1              |2,300        |2,200       ||
-|    |0           |{c0}{c1}|{c2,c3}{c4,c5}  |6,800 (2×3400)|?       |2 pairs: c2,c3->c0 and c4,c5->c1|
+| 🥇 |0           |{c0}{c1}|{c2,c3}{c4,c5}  |6,800 (2×3400)|?       |2 pairs: c2,c3->c0 and c4,c5->c1|
 |    |2           |{c0}{c1}|{c3}{c5}  |4,200 (2×2100)|?       |2 pairs|
 |    |0           |{c0}{c1}{c2}|{c3}{c4}{c5}  |5,000 sum|?       |3 pairs 1-to-1; Speed 1700+2600+700|
 |    |2           |{c0}{c1}|{c3}{c4}  |5,600 (2000+3600)|?       |2 pairs 1-to-1|
