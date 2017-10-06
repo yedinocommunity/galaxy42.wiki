@@ -29,7 +29,7 @@ Use/search emojis icons:
 
 📚 - high quality resource
 
-🚧 - todo
-🚨 - warning
+🚧 - todo  
+🚨 - warning  
 
 ***
