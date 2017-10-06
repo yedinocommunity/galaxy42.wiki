@@ -14,7 +14,7 @@ Summary across platforms
 
 |    |Idle|Recv|Send|Comp                    |Platform      |**Recv Mb/s**|Notes|
 |----|----|----|----|------------------------|--------------|-------------|-----|
-|    |×0  |×3  |rest|[[Dragon|CompDragon]]   |Linux 86_64   |6,800        |3 pairs (1-to-1 pinned)|
+|    |×0  |×3  |rest|[[Dragon|CompDragon]]   |Linux 86_64   |6,800        |2 pairs: c2,c3->c0 and c4,c5->c1|
 |    |×0  |×1  |rest|[[WDeb9|CompWDeb9]]     |Linux 86_64   |11,000       |Any layout of pinned|
 
 
