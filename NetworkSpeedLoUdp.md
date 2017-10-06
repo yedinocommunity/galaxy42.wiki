@@ -14,10 +14,10 @@ Braces {...} marks groups (by port), {c1}{c2,c3} {c5}{c6} means that first {grou
 
 Summary across platforms
 
-|    |Idle|Recv|Send|Comp                    |Platform      |**Recv Mb/s**|Notes|
-|----|----|----|----|------------------------|--------------|-------------|-----|
-|todo|×0  |||[[Dragon|CompDragon]]   |Linux 86_64   |6,800        |...|
-|    |×0  |📌×1|🎲×3|[[WDeb9|CompWDeb9]]     |Linux 86_64   |11,000       |Any layout of pinned|
+|    |Comp                    |Platform      |**Recv Mb/s**|Notes|
+|----|------------------------|--------------|-------------|-----|
+|    |[[Dragon|CompDragon]]   |Linux 86_64   |6,800        |     |
+|    |[[WDeb9|CompWDeb9]]     |Linux 86_64   |11,000       |     |
 
 
 On [[Dragon|CompDragon]]-v1 - total 6 HW threads
