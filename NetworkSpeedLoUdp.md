@@ -1,16 +1,21 @@
 This tests - part of [[NetworkSpeed]] - aim to find optimal speed of: **localhost UDP transfer** on given platforms.
 
-
 # Tests: lo-lo C-socket vs Netmodel (as now/instead blocking/with O3)
 
-* All on [[CompDragon]]-v1
 * **lo use** is load of  loopback card - **glance** program
 * recv and send programs are `nice -n -18`
 * recv is **src-tools/netutils/asio_receive_block** e.g. 6cc00d356df1dd1e2dd9338001b64022aae308f4
 * send is **src-tools/netutils/asio_send_block** (same commit)
 * data is 1500 B UDP
 
-Total 6 HW threads
+Across platforms, for 1 receiving thread
+
+|    |Idle|Recv|Send|Comp                    |Platform      |**Recv Mb/s**|Notes|
+|----|----|----|----|------------------------|--------------|-------------|-----|
+|    |×1  |×1  |rest|[[CompDragon|Dragon]]   |Linux 86_64   |6,200        |Any layout|
+
+
+On [[CompDragon|Dragon]]-v1 - total 6 HW threads
 
 |    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|lo use Mb/s|Notes|
 |----|--------|---------|------------|-------------|-----------|-----|
@@ -21,6 +26,16 @@ Total 6 HW threads
 |    |core-3,4|core-5   |×3          |5000        |4800       ||
 |    |core-3,4,2|core-5   |×2          |3700        |3500       ||
 |    |core-3,4,2,1|core-5  |×1          |2300        |2200       ||
+
+On [[CompWDeb9|WDeb9]]-v1 - total 4 HW threads - VM
+
+|    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|lo use Mb/s|Notes|
+|----|--------|---------|------------|-------------|-----------|-----|
+| 🥇  |×0      |core-0   |×3          |11,000       |13,000     |same on all layouts|
+|    |core-1  |core-0   |×2          |9,500        |9,700      | |
+|    |core-2  |core-0   |×2          |9,500        |9,700      | |
+|    |core-0  |core-1   |×2          |9,500        |9,700      | |
+|    |×2      |×1       |×1          |5,200        |5,200      | |
 
 
 
