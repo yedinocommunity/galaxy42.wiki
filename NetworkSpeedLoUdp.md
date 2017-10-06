@@ -2,15 +2,17 @@ This tests - part of [[NetworkSpeed]] - aim to find optimal speed of: **localhos
 
 # Tests: lo-lo C-socket vs Netmodel (as now/instead blocking/with O3)
 
-* **lo use** is load of  loopback card - **glance** program
 * recv and send programs are `nice -n -18`
 * recv is **src-tools/netutils/asio_receive_block** e.g. 6cc00d356df1dd1e2dd9338001b64022aae308f4
 * send is **src-tools/netutils/asio_send_block** (same commit)
-* data is 1500 B UDP
+* data is **1500 B UDP**
+* **lo use** is load of  loopback card - **glance** program (but ignored for some tests, not important)
 
 **Notation:** 📟4 = one core, number #4 ; 📌×4 = 4 cores, each is pinned to some given CPU ; 🎲×4 = 4 times running a thread, that is NOT pinned down so kernel schedules it as it wants possibly moving between cores.
 
 Braces {...} marks groups (by port), {c1}{c2,c3} {c5}{c6} means that first {group} is core1 sending to core5, and second {group} is core2 and core3 sending both into core6.
+
+## 1500 UDP
 
 Summary across platforms
 
@@ -52,6 +54,20 @@ On [[CompWDeb9|WDeb9]]-v1 - total 4 HW threads - VM
 
 
 
+## 65000 UDP
+Summary across platforms
+
+|    |Comp                    |Platform      |**Recv Mb/s**|Notes|
+|----|------------------------|--------------|-------------|-----|
+| 🥇 |[[Dragon|CompDragon]]   |Linux 86_64   | 50,000      |     |
+
+
+On [[Dragon|CompDragon]]-v1 - total 6 HW threads
+
+|    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|Notes|
+|----|--------|---------|------------|-------------|-----|
+|    |0       |1 📌     |5 📌📌📌📌📌 |39,600        |    |
+| 🥇 |0       |{📟0}<br/> {📟1}<br/> | {📟2,📟3}<br/> {📟4,📟5}<br/>  |50,000 (2×25,000)|?       |2 pairs: c2,c3->c0 and c4,c5->c1|
 
 
 
