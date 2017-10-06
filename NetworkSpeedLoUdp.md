@@ -35,6 +35,7 @@ On [[Dragon|CompDragon]]-v1 - total 6 HW threads
 |    |📌📌         |{📟0}<br/> {📟1}<br/> | {📟3} {📟5}  |4,200 (2×2100)|?       |2 pairs|
 |    |0           |{📟0}<br/> {📟1}<br/> {📟2}<br/> | {📟3}<br/> {📟4}<br/> {📟5}<br/>  |5,000 sum|?       |3 pairs 1-to-1; Speed 1700+2600+700|
 |    |📌📌         |{📟0}<br/> {📟1}<br/> | {📟3}<br/> {📟4}<br/>  |5,600 (2000+3600)|?       |2 pairs 1-to-1|
+|    |0       |1×🎲 | 5×🎲   |5,7000|?       ||
 
 
 On [[CompWDeb9|WDeb9]]-v1 - total 4 HW threads - VM
