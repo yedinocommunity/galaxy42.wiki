@@ -1,5 +1,7 @@
 # Services in Galaxy42/Yedino public network
 
+Once you started up your Yedino/Galaxy42 program, you can use this services. They are over IPv6 in Yedino subnet (e.g. fd42...)
+
 |service|Proto|DNS name|DNS Alt|Notes|IPv6-g42|
 |-------|-----|--------|-------|-----|--------|
 |Bitcoin (Core, NO2X)|def. TCP:8333|g.btc2.meshnet.pl (TODO)|g.junta.pl||fd42:7ee3:ca49:f2a0:46f2:580a:36ae:4c43|
