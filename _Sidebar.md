@@ -7,8 +7,9 @@ Research:
 Development:  
 [[GUI]]
 
-Network admins  
-[[MeshNodes]]
+Yedino Users:
+[[YedinoServices]] - use this services
+[[YedinoPeers]] - peer to this
 
 Please help  
 [[Help]]  
