@@ -1,6 +1,7 @@
 # Shared mutex speed test
 ### Code
-`// clang++-4.0 -o main main.cpp -O3 -std=c++14 -lboost_system -lboost_thread -lpthread && ./main
+```cpp
+// clang++-4.0 -o main main.cpp -O3 -std=c++14 -lboost_system -lboost_thread -lpthread && ./main
 
 #include <mutex>
 #include <shared_mutex>
@@ -70,4 +71,5 @@ int main() {
 		st_mtx.unlock_shared();
 
 	});
-}`
+}
+```
