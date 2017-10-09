@@ -74,8 +74,10 @@ int main() {
 }
 ```
 ### Results
-| Object type   | Operation       | Time  |
-| ------------- |-----------------| ------|
-| std::mutex              | lock() + unlock |   |
-| boost::shared_mutex     |                |    |
-| std::shared_timed_mutex |               |     |
+| Object type             | Operation                       | Time  |
+| ----------------------- | ------------------------------- | ----- |
+| std::mutex              | lock() + unlock()               | 296   |
+| std::shared_timed_mutex | lock() + unlock()               | 447   |
+| boost::shared_mutex     | lock() + unlock()               | 1556  |
+| std::shared_timed_mutex | lock_shared() + unlock_shared() | 491   |
+| boost::shared_mutex     | lock_shared() + unlock_shared() | 1587  |
