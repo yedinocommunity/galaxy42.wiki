@@ -74,8 +74,8 @@ int main() {
 }
 ```
 ### Results
-| Object type   | Operation     | Time  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Object type   | Operation       | Time  |
+| ------------- |-----------------| ------|
+| std::mutex              | lock() + unlock |   |
+| boost::shared_mutex     |                |    |
+| std::shared_timed_mutex |               |     |
