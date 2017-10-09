@@ -3,7 +3,7 @@ This tests - part of [[NetworkSpeed]] - aim to find optimal speed of: **localhos
 # Tests: lo-lo C-socket vs Netmodel (as now/instead blocking/with O3)
 
 * recv and send programs are `nice -n -18`
-* recv is **src-tools/netutils/asio_receive_block** e.g. 6cc00d356df1dd1e2dd9338001b64022aae308f4
+* recv is **src-tools/netutils/asio_receive_block** e.g. 6cc00d356df1dd1e2dd9338001b64022aae308f4 and 0661457227666dcbb08dbc4939d821b5796c6e04
 * send is **src-tools/netutils/asio_send_block** (same commit)
 * data is **1500 B UDP**
 * **lo use** is load of  loopback card - **glance** program (but ignored for some tests, not important)
