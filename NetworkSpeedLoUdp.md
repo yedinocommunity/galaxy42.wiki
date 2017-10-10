@@ -53,6 +53,18 @@ On [[CompWDeb9|WDeb9]]-v1 - total 4 HW threads - VM
 |    |0      |{📟0}{📟1} |{📟2}{📟3}    |7,400 sum    |?      |Two pairs|
 
 
+On [[Wolf|CompWolf]]-v1
+
+|    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|netmodel recv Mb/s|Notes|
+|----|--------|---------|------------|-------------|-----------|-----|
+| 🥇  |0      |📟0      |3 📌📌📌    |6,553       |6,283     |same on all layouts|
+|    |📟1      |📟0      |2 📌📌      |5,479        |6,223      | |
+|    |📟2      |📟0      |2 📌📌      |        |4,975      | |
+|    |📟0      |📟1      |2 📌📌      |        |6,443      | |
+|    |📌📌     |📌       |📌          |        |3,695      | |
+|    |0      |{📟0}{📟1} |{📟2}{📟3}    |sum    |3,880      |Two pairs|
+|    |0      |{📟0}{📟2} |{📟1}{📟3}    | sum    |4,794      |Two pairs|
+
 
 ## 100 UDP
 Summary across platforms
