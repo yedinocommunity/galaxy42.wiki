@@ -24,15 +24,15 @@ Summary across platforms
 
 On [[Dragon|CompDragon]]-v1 - total 6 HW threads
 
-|    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|lo use Mb/s|Notes|
+|    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|...netmodel|Notes|
 |----|--------|---------|------------|-------------|-----------|-----|
-|    |0       |1 📌       |5 📌📌📌📌📌        |5,900         |8,500       |Any layout|
-|    |📟5  |📟0   |4 📌📌📌📌          |6,200        |7,100       ||
-| +  |📟4  |📟5   |4 📌📌📌📌         |6,500        |7,100       ||
+|    |0       |1 📌       |5 📌📌📌📌📌        |5,900         |?       |Any layout|
+|    |📟5  |📟0   |4 📌📌📌📌          |6,200        |?       ||
+| +  |📟4  |📟5   |4 📌📌📌📌         |6,500        |?       ||
 |    |...  |?   |×4       |...           |?           |Other layouts with idle=2? 🏗️ @Mikurys?|
-|    |📟4 📟3|📟5   |3 📌📌📌          |5,000        |4,800       ||
-|    |📟4 📟3 📟2|📟5   |2 📌📌          |3,700        |3,500       ||
-|    |📟4 📟3 📟2 📟1|📟5  |1 📌              |2,300        |2,200       ||
+|    |📟4 📟3|📟5   |3 📌📌📌          |5,000        |?       ||
+|    |📟4 📟3 📟2|📟5   |2 📌📌          |3,700        |?       ||
+|    |📟4 📟3 📟2 📟1|📟5  |1 📌              |2,300        |?       ||
 | 🥇 |0           |{📟0}<br/> {📟1}<br/> | {📟2,📟3}<br/> {📟4,📟5}<br/>  |6,800 (2×3400)|?       |2 pairs: c2,c3->c0 and c4,c5->c1|
 |    |📌📌         |{📟0}<br/> {📟1}<br/> | {📟3} {📟5}  |4,200 (2×2100)|?       |2 pairs|
 |    |0           |{📟0}<br/> {📟1}<br/> {📟2}<br/> | {📟3}<br/> {📟4}<br/> {📟5}<br/>  |5,000 sum|?       |3 pairs 1-to-1; Speed 1700+2600+700|
@@ -43,19 +43,19 @@ On [[Dragon|CompDragon]]-v1 - total 6 HW threads
 
 On [[CompWDeb9|WDeb9]]-v1 - total 4 HW threads - VM
 
-|    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|lo use Mb/s|Notes|
+|    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|...netmodel|Notes|
 |----|--------|---------|------------|-------------|-----------|-----|
-| 🥇  |0      |📟0      |3 📌📌📌    |11,000       |13,000     |same on all layouts|
-|    |📟1      |📟0      |2 📌📌      |9,500        |9,700      | |
-|    |📟2      |📟0      |2 📌📌      |9,500        |9,700      | |
-|    |📟0      |📟1      |2 📌📌      |9,500        |9,700      | |
-|    |📌📌     |📌       |📌          |5,200        |5,200      | |
+| 🥇  |0      |📟0      |3 📌📌📌    |11,000       |?     |same on all layouts; glances lo = 13,000|
+|    |📟1      |📟0      |2 📌📌      |9,500        |?      |glances lo = 9,700|
+|    |📟2      |📟0      |2 📌📌      |9,500        |?      | |
+|    |📟0      |📟1      |2 📌📌      |9,500        |?      | |
+|    |📌📌     |📌       |📌          |5,200        |?      |glances lo = 5,200 |
 |    |0      |{📟0}{📟1} |{📟2}{📟3}    |7,400 sum    |?      |Two pairs|
 
 
 On [[Wolf|CompWolf]]-v1
 
-|    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|netmodel recv Mb/s|Notes|
+|    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|...netmodel|Notes|
 |----|--------|---------|------------|-------------|-----------|-----|
 | 🥇  |0      |📟0      |3 📌📌📌    |6,553       |6,283     |same on all layouts|
 |    |📟1      |📟0      |2 📌📌      |5,479        |6,223      | |
