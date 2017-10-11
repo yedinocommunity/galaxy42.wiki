@@ -47,7 +47,7 @@ On [[Dragon|CompDragon]]-v1 - total 6 HW threads
 |    |1×🎲    |1×🎲 | 4×🎲🎲🎲🎲   |6,300|?       ||
 
 
-On [[CompWDeb9|WDeb9]]-v1 - total 4 HW threads - VM
+On [[WDeb9|CompWDeb9]]-v1 - total 4 HW threads - VM
 
 |    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|...netmodel|Notes|
 |----|--------|---------|------------|-------------|-----------|-----|
@@ -55,7 +55,8 @@ On [[CompWDeb9|WDeb9]]-v1 - total 4 HW threads - VM
 |    |📟1      |📟0      |2 📌📌      |9,500        |?      |glances lo = 9,700|
 |    |📟2      |📟0      |2 📌📌      |9,500        |?      | |
 |    |📟0      |📟1      |2 📌📌      |9,500        |?      | |
-|    |📌📌     |📌       |📌          |5,200        |?      |glances lo = 5,200 |
+|    |📌📌     |📌       |📌          |5,200        |5,500|glances lo = 5,200 |
+|    |📌📌     |{📌📌}   |📌          |N/A          |5,000|Two threads receive on same socket|
 |    |0      |{📟0}{📟1} |{📟2}{📟3}    |7,400 sum    |?      |Two pairs|
 
 
