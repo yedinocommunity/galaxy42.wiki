@@ -8,7 +8,13 @@ This tests - part of [[NetworkSpeed]] - aim to find optimal speed of: **localhos
 * data is **1500 B UDP**
 * **lo use** is load of  loopback card - **glance** program (but ignored for some tests, not important)
 
-**Notation:** 📟4 = one core, number #4 ; 📌×4 = 4 cores, each is pinned to some given CPU ; 🎲×4 = 4 times running a thread, that is NOT pinned down so kernel schedules it as it wants possibly moving between cores.
+**Notation:**
+* 1 object = 1 thread
+* 🎲🎲🎲 = 3 threads, not pinned
+* 📌📌📌 = 3 threads, each **pinned to some core** that was free
+* 📟4 = thread on given core, core number #4
+
+ores, each is pinned to some given CPU ; 🎲×4 = 4 times running a thread, that is NOT pinned down so kernel schedules it as it wants possibly moving between cores.
 
 Braces {...} marks groups (by port), {c1}{c2,c3} {c5}{c6} means that first {group} is core1 sending to core5, and second {group} is core2 and core3 sending both into core6.
 
@@ -37,8 +43,8 @@ On [[Dragon|CompDragon]]-v1 - total 6 HW threads
 |    |📌📌         |{📟0}<br/> {📟1}<br/> | {📟3} {📟5}  |4,200 (2×2100)|?       |2 pairs|
 |    |0           |{📟0}<br/> {📟1}<br/> {📟2}<br/> | {📟3}<br/> {📟4}<br/> {📟5}<br/>  |5,000 sum|?       |3 pairs 1-to-1; Speed 1700+2600+700|
 |    |📌📌         |{📟0}<br/> {📟1}<br/> | {📟3}<br/> {📟4}<br/>  |5,600 (2000+3600)|?       |2 pairs 1-to-1|
-|    |0       |1×🎲 | 5×🎲   |5,700|?       ||
-|    |1×🎲    |1×🎲 | 4×🎲   |6,300|?       ||
+|    |0       |1×🎲 | 5×🎲🎲🎲🎲🎲   |5,700|?       ||
+|    |1×🎲    |1×🎲 | 4×🎲🎲🎲🎲   |6,300|?       ||
 
 
 On [[CompWDeb9|WDeb9]]-v1 - total 4 HW threads - VM
