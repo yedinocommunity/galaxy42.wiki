@@ -53,6 +53,7 @@ On [[WDeb9|CompWDeb9]]-v1 - total 4 HW threads - VM
 |----|--------|---------|------------|-------------|-----------|-----|
 | 🥇  |0      |📟0      |3 📌📌📌    |11,000       |4,800 🛑  ||
 |     |0      |{📟0📟1} | 📌📌   | N/A            | 5,100  |TODO: match in async code|
+|     |0      |{📟0📟1} | 📌📌   | N/A            | 5,700  |with increased: wire_buf=512|
 |     |0      | ?      | ?   |             | ?  |TODO: match in async code|
 |    |📟1      |📟0      |2 📌📌      |9,500        |?      |glances lo = 9,700|
 |    |📟2      |📟0      |2 📌📌      |9,500        |?      | |
