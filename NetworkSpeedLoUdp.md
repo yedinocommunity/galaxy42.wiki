@@ -51,7 +51,8 @@ On [[WDeb9|CompWDeb9]]-v1 - total 4 HW threads - VM
 
 |    |Cnt Idle|Cnt Recv |Cnt Send    |**Recv Mb/s**|...netmodel|Notes|
 |----|--------|---------|------------|-------------|-----------|-----|
-| 🥇  |0      |📟0      |3 📌📌📌    |11,000       |?     |same on all layouts; glances lo = 13,000|
+| 🥇  |0      |📟0      |3 📌📌📌    |11,000       |4,700 🛑  ||
+|     |0      | ?      | ?   |             | ?  |TODO: match in async code|
 |    |📟1      |📟0      |2 📌📌      |9,500        |?      |glances lo = 9,700|
 |    |📟2      |📟0      |2 📌📌      |9,500        |?      | |
 |    |📟0      |📟1      |2 📌📌      |9,500        |?      | |
