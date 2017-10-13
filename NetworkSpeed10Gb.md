@@ -16,15 +16,15 @@ NetModel = our netmodel in src-tools/netmodel/netmodel.cpp , run as tunserver.el
 |Test  |Send                                         |Recv                |Recv Mb/s|
 |------|---------------------------------------------|--------------------|---------|
 |test1 |[[CompWolf]] 1 × 9000m-UDP AsioRBlock         |[[CompDragon]] NetMod 1×🎲 |5,900    |
-|test1 |[[CompWolf]] 1 × 9000m-UDP AsioRBlock         |[[CompDragon]] NetMod 6×🎲 |5,900    |
-|test1 |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 1×🎲 |9,600    |
-|test1 |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] AsioRAsync 1×🎲 |9,600    |
-|test1 |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] AsioRAsync 2×🎲 |9,600    |
-|test1 |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] AsioRAsync 5×🎲 |9,600    |
-|test1 |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 2×🎲 |8,200 (why slower when MT?!)    |
-|test1 |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 3×🎲 |6,990 (why slower when MT?!)    |
-|test1 |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 4×🎲 |6,400 (why slower when MT?!)    |
-|test1 |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 6×🎲 |6,400 (why slower when MT?!)    |
+| |[[CompWolf]] 1 × 9000m-UDP AsioRBlock         |[[CompDragon]] NetMod 6×🎲 |5,900    |
+| |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 1×🎲 |9,600    |
+| |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] AsioRAsync 1×🎲 |9,600    |
+| |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] AsioRAsync 2×🎲 |9,600    |
+| |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] AsioRAsync 5×🎲 |9,600    |
+| |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 2×🎲 |8,200 (why slower when MT?!)    |
+| |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 3×🎲 |6,990 (why slower when MT?!)    |
+| |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 4×🎲 |6,400 (why slower when MT?!)    |
+| |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 6×🎲 |6,400 (why slower when MT?!)    |
 
 
 {{test1}}
