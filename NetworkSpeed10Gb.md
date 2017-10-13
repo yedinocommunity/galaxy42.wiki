@@ -4,7 +4,7 @@ Using TestNetwork10gNet1 (pair of 10 Gbit direct fiber, times ×2 sockets in eac
 
 9000m UDP = 8972 UDP datagram
 
-Using git rev 833f276af1b0890748daea5945a6d5e4dc92c807
+Using git rev d4cb641e979f589ada2a9c2563d4e370d4e5cd4f
 
 AsioRecvBlock = our src-tools/netutils/asio_send_block - asio, blocking, single-thread minimal program
 
