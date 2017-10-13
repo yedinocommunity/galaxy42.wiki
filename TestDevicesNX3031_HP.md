@@ -2,6 +2,10 @@ Dual (2) sockets, card is **NetXen** model **NX3031** (brand is HP, **NC522SFP**
 
 Summary: the card works well, even from **Debian 8**, no driver install needed (default system drivers).
 
+* so far, card achieves max 10 Gbit/s in SUM, that is if you send through both sockets at once, the speed spreads across them and is NOT reaching twice as one module, stays as 1 module.
+* small problem, on [[CompWolf]] tested in [[TestNetwork10gNet1]] on IP .114 (so module PHYAD: 0) was turning itself off during sending, two times (was de-configuring IP address) - but after a while it fixed itself (bad default kernel/driver params for timer?) - `perf: interrupt took too long (3190 > 3187), lowering kernel.perf_event_max_sample_rate to 62500` . No such problem on [[CompDragon]]
+
+
 ```
 01:00.0 Ethernet controller: NetXen Incorporated NX3031 Multifunction 1/10-Gigabit Server Adapter (rev 42)
         Subsystem: Hewlett-Packard Company NC522SFP Dual Port 10GbE Server Adapter
