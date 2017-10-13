@@ -9,7 +9,7 @@ Dual (2) sockets, card is NX3031 (brand is HP), both sockets have module by Inte
 Obtained 2017.10.13
 
 ## cooling
-**needs external cooling** - in Dragon
+**needs external cooling** - in [[CompDragon]]
 ```
 [  673.891309] eth2: Device temperature 93 degrees C exceeds operating range. Immediate action needed.
 [  673.947368] eth3: Device temperature 93 degrees C exceeds operating range. Immediate action needed.
