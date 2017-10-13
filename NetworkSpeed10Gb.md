@@ -6,11 +6,22 @@ Using TestNetwork10gNet1 (pair of 10 Gbit direct fiber, times ×2 sockets in eac
 
 Using git rev 833f276af1b0890748daea5945a6d5e4dc92c807
 
+AsioRecvBlock = our src-tools/netutils/asio_send_block - asio, blocking, single-thread minimal program
 
-|Test  |Send                         |Recv                |Recv Mb/s|
-|------|-----------------------------|--------------------|---------|
-|test1 |[[CompWolf]] 1 × 9000m UDP   |[[CompDragon]] 1×🎲 |5,900    |
-|test1 |[[CompWolf]] 1 × 9000m UDP   |[[CompDragon]] 6×🎲 |5,900    |
+AsioRecvAsync = our src-tools/netutils/asio_receive_async - asio, async, multi-thread (multi IO) minimal program
+
+NetModel = our netmodel in src-tools/netmodel/netmodel.cpp , run as tunserver.elf --mode-bench ... (or use ./menu to pick some template, or see this wiki below tests examples)
+
+
+|Test  |Send                                         |Recv                |Recv Mb/s|
+|------|---------------------------------------------|--------------------|---------|
+|test1 |[[Wolf|CompWolf]] 1 × 9000m-UDP AsioBlock    |[[Dragon|CompDragon]] NetMod 1×🎲 |5,900    |
+|test1 |[[Wolf|CompWolf]] 1 × 9000m-UDP AsioBlock    |[[Dragon|CompDragon]] NetMod 6×🎲 |5,900    |
+|test1 |[[Wolf|CompWolf]] 2 × 9000m-UDP AsioBlock    |[[Dragon|CompDragon]] NetMod 1×🎲 |9,600    |
+|test1 |[[Wolf|CompWolf]] 2 × 9000m-UDP AsioBlock    |[[Dragon|CompDragon]] NetMod 2×🎲 |8,200 (why slower when MT?!)    |
+|test1 |[[Wolf|CompWolf]] 2 × 9000m-UDP AsioBlock    |[[Dragon|CompDragon]] NetMod 3×🎲 |6,990 (why slower when MT?!)    |
+|test1 |[[Wolf|CompWolf]] 2 × 9000m-UDP AsioBlock    |[[Dragon|CompDragon]] NetMod 4×🎲 |6,400 (why slower when MT?!)    |
+|test1 |[[Wolf|CompWolf]] 2 × 9000m-UDP AsioBlock    |[[Dragon|CompDragon]] NetMod 6×🎲 |6,400 (why slower when MT?!)    |
 
 
 {{test1}}
