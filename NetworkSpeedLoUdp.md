@@ -24,7 +24,7 @@ Summary across platforms
 
 |    |Comp                    |Platform      |**Recv Mb/s**|Notes|
 |----|------------------------|--------------|-------------|-----|
-|    |[[Dragon|CompDragon]]   |Linux 86_64   |6,800        |     |
+|    |[Dragon](CompDragon)   |Linux 86_64   |6,800        |     |
 |    |[[WDeb9|CompWDeb9]]     |Linux 86_64   |11,000       |     |
 
 
