@@ -1,25 +1,20 @@
+Dual (2) sockets, card is **NetXen** model **NX3031** (brand is HP, **NC522SFP**), both sockets have module by Intel (model: 🚧...?) rated at 10 Gbit/sec (entire card is rated at 20 Gbit/s)
 
-Dual (2) sockets, card is NX3031 (brand is HP), both sockets have module by Intel rated at 10 Gbit/sec.
+Summary: the card works well, even from **Debian 8**, no driver install needed (default system drivers).
 
+```
 01:00.0 Ethernet controller: NetXen Incorporated NX3031 Multifunction 1/10-Gigabit Server Adapter (rev 42)
+        Subsystem: Hewlett-Packard Company NC522SFP Dual Port 10GbE Server Adapter
 01:00.1 Ethernet controller: NetXen Incorporated NX3031 Multifunction 1/10-Gigabit Server Adapter (rev 42)
+        Subsystem: Hewlett-Packard Company NC522SFP Dual Port 10GbE Server Adapter
+```
 
 # log
 
 Obtained 2017.10.13
 
-## cooling
-**needs external cooling** - in [[CompDragon]]
-```
-[  673.891309] eth2: Device temperature 93 degrees C exceeds operating range. Immediate action needed.
-[  673.947368] eth3: Device temperature 93 degrees C exceeds operating range. Immediate action needed.
-[  874.475180] eth2: Device temperature 100 degrees C exceeds maximum allowed. Hardware has been shut down.
-[  874.543239] eth3: Device temperature 100 degrees C exceeds maximum allowed. Hardware has been shut down.
-```
 
-
-
-## lspci (in Dragon)
+# lspci (in Dragon)
 
 ```
 01:00.0 Ethernet controller: NetXen Incorporated NX3031 Multifunction 1/10-Gigabit Server Adapter (rev 42)
@@ -50,5 +45,56 @@ Obtained 2017.10.13
         Kernel driver in use: netxen_nic
 ```
 
+# ethtool
+
+```
+root@dragon:~# ethtool eth3
+Settings for eth3:
+        Supported ports: [ TP FIBRE ]
+        Supported link modes:   10000baseT/Full 
+        Supported pause frame use: No
+        Supports auto-negotiation: No
+        Advertised link modes:  10000baseT/Full 
+        Advertised pause frame use: No
+        Advertised auto-negotiation: No
+        Speed: 10000Mb/s
+        Duplex: Full
+        Port: FIBRE
+        PHYAD: 1
+        Transceiver: external
+        Auto-negotiation: off
+        Supports Wake-on: g
+        Wake-on: g
+        Link detected: yes
+root@dragon:~# ethtool eth2
+Settings for eth2:
+        Supported ports: [ TP FIBRE ]
+        Supported link modes:   10000baseT/Full 
+        Supported pause frame use: No
+        Supports auto-negotiation: No
+        Advertised link modes:  10000baseT/Full 
+        Advertised pause frame use: No
+        Advertised auto-negotiation: No
+        Speed: 10000Mb/s
+        Duplex: Full
+        Port: FIBRE
+        PHYAD: 0
+        Transceiver: external
+        Auto-negotiation: off
+        Supports Wake-on: g
+        Wake-on: g
+        Link detected: yes
+```
 
 
+
+# misc
+
+## cooling
+**needs external cooling** - in [[CompDragon]]
+```
+[  673.891309] eth2: Device temperature 93 degrees C exceeds operating range. Immediate action needed.
+[  673.947368] eth3: Device temperature 93 degrees C exceeds operating range. Immediate action needed.
+[  874.475180] eth2: Device temperature 100 degrees C exceeds maximum allowed. Hardware has been shut down.
+[  874.543239] eth3: Device temperature 100 degrees C exceeds maximum allowed. Hardware has been shut down.
+```
