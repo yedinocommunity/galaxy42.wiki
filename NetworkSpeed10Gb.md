@@ -1,0 +1,35 @@
+
+MTU 9000 on cards
+Using TestNetwork10gNet1 (pair of 10 Gbit direct fiber, times ×2 sockets in each computer).
+
+9000m UDP = 8972 UDP datagram
+
+Using git rev 833f276af1b0890748daea5945a6d5e4dc92c807
+
+
+|Test  |Send                         |Recv                |Recv Mb/s|
+|------|-----------------------------|--------------------|---------|
+|test1 |[[CompWolf]] 1 × 9000m UDP   |[[CompDragon]] 1×🎲 |5,900    |
+|test1 |[[CompWolf]] 1 × 9000m UDP   |[[CompDragon]] 6×🎲 |5,900    |
+
+
+{{test1}}
+
+```
+
+Dragon:
+
+galaxy42/build(asiotest)
+$ make ; C=0 ; nice -n -18 ./tunserver.elf --mode-bench 192.168.1.107 2121 crypto=$C wire_buf=8 wire_sock=1 wire_ios=1 wire_ios_thr=1 tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_strand mport
+
+...
+
+Loop. Wire: RECV={avg=5796.32 (now=5804) bestAvg=   0 Mb/s 0.0808627 Mp/s}; Tuntap: start=0  fullBuf=0 ; Welds: [18000 RESE]
+Loop. Wire: RECV={avg=5797.66 (now=5801.93) bestAvg=   0 Mb/s 0.0808338 Mp/s}; Tuntap: start=0  fullBuf=0 ; Welds: [18000 RESE]
+
+Wolf:
+
+sudo nice -n -18 taskset -c 1 ./asio_send_block 192.168.113.16 9000  999000    foo   8972       -1
+
+```
+
