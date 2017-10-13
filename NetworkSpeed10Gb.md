@@ -1,5 +1,5 @@
 Testing MTU 9000 on LAN cards;
-Using TestNetwork10gNet1 (pair of 10 Gbit direct fiber, times ×2 sockets in each computer).
+Using setup [[TestNetwork10gNet1]] (pair of 10 Gbit direct fiber, times ×2 sockets in each computer).
 
 # Results
 
@@ -8,6 +8,7 @@ NetModel (with fixes) can use entire 9400 Mbit/s (asio async minimal 9600 Mbit/s
 * use -O3 (around 5% ?)
 * use mutex, not strand (at least for this type of workflow)
 * fixed bug (in crypto, for other tests) with crypto packet size
+* TODO: why AsioRAsync is a bit faster (is it.. confirm...............) 🏗️🏗️
 
 # Data
 
