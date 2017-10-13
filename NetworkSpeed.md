@@ -9,6 +9,8 @@ See old research: [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fa
 
 See: [[NetworkSpeedLoUdp]]
 
+See: [[NetworkSpeed10Gb]]
+
 # Conclusion
 
 Speed of End2End transfer should be ..... Mb/s for optimal, and .... Mb/s for normal (UDP-1500, TCP-1MB) data.  
