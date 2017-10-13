@@ -11,11 +11,18 @@ Cables (lc-lc 50/125, multimode), (orange)
 Computers
 
 * Computer [[CompDragon]] has [[TestDevicesNX3031_HP]]
-* cable "2" is eth3 (`netxen_nic: eth3 NIC Link is up`) - PHYAD: 1 (`ethtool eth3`)
+* * **192.168.113.16**/24 on cable "2" is eth3, PHYAD: 1
 
 * Computer [[CompWolf]] has [[TestDevicesNX3031_HP]]
-* cable "2" is enp1s0f1  - PHYAD: 1
-* cable "1" is enp1s0f0  - PHYAD: 0
+* * **192.168.113.32**/24 on cable "2" is enp1s0f1, PHYAD: 1
+* * cable "1" is enp1s0f0  - PHYAD: 0
+
+Commands
+
+```
+ip address add 192.168.113.16 dev eth3
+ip route add 192.168.113.0/24 dev eth3
+```
 
 
 
