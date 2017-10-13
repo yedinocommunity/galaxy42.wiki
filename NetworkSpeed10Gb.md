@@ -1,10 +1,20 @@
-
-MTU 9000 on cards
+Testing MTU 9000 on LAN cards;
 Using TestNetwork10gNet1 (pair of 10 Gbit direct fiber, times ×2 sockets in each computer).
+
+# Results
+
+NetModel (with fixes) can use entire 9400 Mbit/s (asio async minimal 9600 Mbit/s, asio bocking minimal 9700 Mbit/s) with few fixes and options.
+
+* use -O3 (around 5% ?)
+* use mutex, not strand (at least for this type of workflow)
+* fixed bug (in crypto, for other tests) with crypto packet size
+
+# Data
 
 9000m UDP = 8972 UDP datagram
 
-Using git rev b718c98fcac242b52eddb07c302b1fef7006f74f
+Using git rev b718c98fcac242b52eddb07c302b1fef7006f74f...
+but fixed to be50ba7d1d209d42bf9f18768587eefcfe27e912
 
 AsioRBlock = our src-tools/netutils/asio_send_block - asio, blocking, single-thread minimal program
 
@@ -22,6 +32,7 @@ NetModel = our netmodel in src-tools/netmodel/netmodel.cpp , run as tunserver.el
 | |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] AsioRAsync 2×🎲 |9,600    |
 | |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] AsioRAsync 5×🎲 |9,600    |
 | |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 2×🎲 |8,200 (why slower when MT?!)    |
+| |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] AsioRAsync 5×🎲 buf/wf=64 ⛳ |9,600 ^fix   |
 | |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 3×🎲 |6,990 (why slower when MT?!)    |
 | |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 4×🎲 |6,400 (why slower when MT?!)    |
 | |[[CompWolf]] 2 × 9000m-UDP AsioRBlock    |[[CompDragon]] NetMod 6×🎲 |6,400 (why slower when MT?!)    |
