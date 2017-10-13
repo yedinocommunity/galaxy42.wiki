@@ -12,6 +12,7 @@ Computers
 
 * Computer [[CompDragon]] has [[TestDevicesNX3031_HP]]
 * * **192.168.113.16**/24 on cable "2" is eth3, PHYAD: 1
+* * **192.168.114.16**/24 on cable "1" is eth2, PHYAD: 0
 
 * Computer [[CompWolf]] has [[TestDevicesNX3031_HP]]
 * * **192.168.113.32**/24 on cable "2" is enp1s0f1, PHYAD: 1
@@ -19,9 +20,14 @@ Computers
 
 Commands
 
+Dragon
+
 ```
 ip address add 192.168.113.16 dev eth3
 ip route add 192.168.113.0/24 dev eth3
+
+ip address add 192.168.114.16 dev eth2
+ip route add 192.168.114.0/24 dev eth2
 ```
 
 
