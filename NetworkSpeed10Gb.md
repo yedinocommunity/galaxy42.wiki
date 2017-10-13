@@ -3,7 +3,7 @@ Using setup [[TestNetwork10gNet1]] (pair of 10 Gbit direct fiber, times ×2 sock
 
 # Results
 
-NetModel (with fixes) can use entire 9700 Mbit/s (asio **async trivial 9700 Mbit/s, asio **bocking trivial 9850** Mbit/s) with few fixes and options.
+NetModel (with fixes) can use entire **9700 Mbit/s** (asio **async trivial 9700** Mbit/s, asio **bocking trivial 9850** Mbit/s) with few fixes and options.
 
 * simple blocking is 1% faster then any async, for this workload. (we can ignore this)
 
