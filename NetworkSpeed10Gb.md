@@ -15,7 +15,7 @@ NetModel (with fixes) can use entire **9700 Mbit/s** (asio **async trivial 9700*
 
 * fixed bug (in crypto, for other tests) with crypto packet size
 
-* TODO: why AsioRAsync is a bit faster (is it.. confirm...............) 🏗️🏗️
+* TODO: AsioRAsync is 1% slower @ 9000 blocks
 * TODO: why AsioRAsync is keeps speed when sending via fiber+eth vs just fiber, while NetMode drops speed (is it.. confirm...............) 🏗️🏗️
 
 # Data
