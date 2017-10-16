@@ -23,6 +23,8 @@
 
 ![main window of new nicer gui](https://github.com/yedinocommunity/pictures/blob/master/mainWindowNice.PNG)
 
+![recv speed test wire](https://raw.githubusercontent.com/yedinocommunity/pictures/master/testnetwork_rev_20171016.png)
+
 
 * Tools for Multi-Threading
 ** TSAN, ASAN sanitizers more integrated
