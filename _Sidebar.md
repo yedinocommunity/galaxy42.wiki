@@ -1,7 +1,7 @@
 [[Home]]  
 [[Contact]]
 
-Progress:
+Progress:  
 [[Report]] (blog)
 
 Research:  
