@@ -21,7 +21,7 @@
 
 ## Done 2017-10-16
 
-![](https://raw.githubusercontent.com/yedinocommunity/pictures/master/aqnv-gui-screenshot.PNG)
+![ MainWindow of official gui]https://github.com/yedinocommunity/pictures/blob/master/mainWindowNice.PNG
 
 * Tools for Multi-Threading
 ** TSAN, ASAN sanitizers more integrated
