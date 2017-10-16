@@ -10,9 +10,9 @@ Research:
 Development:  
 [[GUI]]
 
-Yedino Users:
-[[YedinoServices]] - use this services
-[[YedinoPeers]] - peer to this
+Yedino Users:  
+[[YedinoServices]] - use this services  
+[[YedinoPeers]] - peer to this  
 
 Please help  
 [[Help]]  
