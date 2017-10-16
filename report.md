@@ -27,7 +27,10 @@
 
 
 * Tools for Multi-Threading
-** TSAN, ASAN sanitizers more integrated
+* * TSAN, ASAN sanitizers more integrated
+* * Debugged few MT mistakes/UBs, created utils to work on them (e.g. to trigger tsan - socket + variable; socket+strand)
+* * mutex vs strand tests
+* * threads count, affinity, tests
 
 * GUI
 * * Can connect RPC, change RPC target
