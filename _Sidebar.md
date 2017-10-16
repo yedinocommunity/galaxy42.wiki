@@ -1,6 +1,9 @@
 [[Home]]  
 [[Contact]]
 
+Progress:
+[[Report]] (blog)
+
 Research:  
 [[NetworkSpeed]]
 
