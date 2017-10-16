@@ -32,6 +32,14 @@ AsioRAsync = our src-tools/netutils/asio_receive_async - asio, async, multi-thre
 NetModel = our netmodel in src-tools/netmodel/netmodel.cpp , run as tunserver.elf --mode-bench ... (or use ./menu to pick some template, or see this wiki below tests examples)
 
 
+
+Now in file:
+
+https://github.com/yedinocommunity/pictures/blob/master/data/yedino_speed_10g1.ods
+
+
+** OUTDATED TABLE (was from sending "just" 10 Gbps, not ~13). **
+
 |Test  |Send                                         |Recv                |Recv Mb/s|
 |------|---------------------------------------------|--------------------|---------|
 |test1 |[[CompWolf]] 1 × 9000m-UDP AsioRBlock         |[[CompDragon]] NetMod 1×🎲 |5,900    |
