@@ -21,7 +21,8 @@
 
 ## Done 2017-10-16
 
-![]https://github.com/yedinocommunity/pictures/blob/master/mainWindowNice.PNG
+![main window of new nicer gui](https://github.com/yedinocommunity/pictures/blob/master/mainWindowNice.PNG)
+
 
 * Tools for Multi-Threading
 ** TSAN, ASAN sanitizers more integrated
