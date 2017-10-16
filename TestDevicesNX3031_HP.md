@@ -2,7 +2,7 @@ Dual (2) sockets, card is **NetXen** model **NX3031** (brand is HP, **NC522SFP**
 
 Summary: the card works well, even from **Debian 8**, no driver install needed (default system drivers).
 
-* so far, card achieves max 10 Gbit/s in SUM, that is if you send through both sockets at once, the speed spreads across them and is NOT reaching twice as one module, stays as 1 module.
+* so far, card achieves max **13.5 Gbit/s in SUM**, that is if you send through both sockets at once, the speed spreads across them and is NOT reaching twice as one module, stays as 1 module - see experiment below
 * small problem, on [[CompWolf]] tested in [[TestNetwork10gNet1]] on IP .114 (so module PHYAD: 0) was turning itself off during sending, two times (was de-configuring IP address) - but after a while it fixed itself (bad default kernel/driver params for timer?) - `perf: interrupt took too long (3190 > 3187), lowering kernel.perf_event_max_sample_rate to 62500` . No such problem on [[CompDragon]]
 
 
@@ -102,3 +102,15 @@ Settings for eth2:
 [  874.475180] eth2: Device temperature 100 degrees C exceeds maximum allowed. Hardware has been shut down.
 [  874.543239] eth3: Device temperature 100 degrees C exceeds maximum allowed. Hardware has been shut down.
 ```
+
+
+# experiment
+
+## testing max speed when sending via both modules at once
+
+UDP sending:
+http://p.l/p/aqpx-netexpWolf10gbitBothModule.ogv
+
+TCP sending:
+http://p.l/p/aqoy-netexpWolf10gbitBothModule-tcp.ogv
+
