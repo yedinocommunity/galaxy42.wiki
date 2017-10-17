@@ -38,6 +38,47 @@ ifconfig eth2 mtu 9000
 ifconfig eth3 mtu 9000
 ```
 
+# Raw tests
+
+Some tests how much the card can send data.
+
+## TestDualSend1
+
+Result: when Dragon sends from CardA (CR1R) then he achieves speeds:
+
+* **2×5.36 Gbps** if Wolf is not running receiving program to listen on this UDP port and consume this data,
+* or **2×5.5 Gbps** when Wolf listens and receives the data.
+
+```
+galaxy42/src-tools/netutils/asio_send_block
+commit 984ff5eefed51779da087d619b7b428764e63363
+git@github.com:rfree-d/galaxy42.git
+
+Execute in parallel 4 commands:
+
+./asio_send_block 192.168.113.32 9000 99900 foo 8972 -1
+./asio_send_block 192.168.113.32 9000 99900 foo 8972 -1
+./asio_send_block 192.168.114.32 9000 99900 foo 8972 -1
+./asio_send_block 192.168.114.32 9000 99900 foo 8972 -1
+
+Result:
+In glances on sender (on Dragon)
+
+other computer (Wolf)
+is NOT yet receiving
+
+... starts now...
+a bit faster:
+
+2*6 = 12
+
+stops now.... stoped....
+drops to 5.5 * 2 again
+```
+
+
+
+
 
 
 
