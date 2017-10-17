@@ -31,7 +31,8 @@ AsioRAsync = our src-tools/netutils/asio_receive_async - asio, async, multi-thre
 
 NetModel = our netmodel in src-tools/netmodel/netmodel.cpp , run as tunserver.elf --mode-bench ... (or use ./menu to pick some template, or see this wiki below tests examples)
 
-
+Possible command:
+```THR=1 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1  tuntap_block mt_mutex mport```
 
 Now in file:
 
