@@ -17,8 +17,8 @@ Computers
 * * **192.168.114.16**/24 on cable "1" is eth5, PHYAD: 0
 
 * Computer [[CompWolf]] has [[TestDevicesNX3031_HP]]
-* * **192.168.113.32**/24 on cable "2" is enp1s0f1, PHYAD: 1
-* * cable "1" is enp1s0f0  - PHYAD: 0
+* * **192.168.113.32**/24 on cable "2"(yellow+white) is enp1s0f1, PHYAD: 1
+* * **192.168.114.32**/24 cable "1" is enp1s0f0  - PHYAD: 0
 
 Commands
 
