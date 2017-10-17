@@ -76,6 +76,15 @@ stops now.... stoped....
 drops to 5.5 * 2 again
 ```
 
+Same config (and card placement) but Wolf sends (after reboots between tests)
+```
+Wolf sends (via card ZQ...3R),
+Dragon receives
+2 * 4.6
+2 * 4.6 when received by Dragon (no change) 
+```
+
+
 
 
 
