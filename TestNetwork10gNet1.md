@@ -10,9 +10,11 @@ Cables (lc-lc 50/125, multimode), (orange)
 
 Computers
 
+(on 2017-10-17 cards were swapped due to testing after overheat)
+
 * Computer [[CompDragon]] has [[TestDevicesNX3031_HP]]
-* * **192.168.113.16**/24 on cable "2" is eth3, PHYAD: 1
-* * **192.168.114.16**/24 on cable "1" is eth2, PHYAD: 0
+* * **192.168.113.16**/24 on cable "2"(yellow+white) is eth4, PHYAD: 1
+* * **192.168.114.16**/24 on cable "1" is eth5, PHYAD: 0
 
 * Computer [[CompWolf]] has [[TestDevicesNX3031_HP]]
 * * **192.168.113.32**/24 on cable "2" is enp1s0f1, PHYAD: 1
