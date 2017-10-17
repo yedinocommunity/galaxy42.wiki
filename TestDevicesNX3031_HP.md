@@ -5,6 +5,7 @@ Summary: the card works well, even from **Debian 8**, no driver install needed (
 * so far, card achieves max **13.5 Gbit/s in SUM**, that is if you send through both sockets at once, the speed spreads across them and is NOT reaching twice as one module, stays as 1 module - see experiment below
 * small problem, on [[CompWolf]] tested in [[TestNetwork10gNet1]] on IP .114 (so module PHYAD: 0) was turning itself off during sending, two times (was de-configuring IP address) - but after a while it fixed itself (bad default kernel/driver params for timer?) - `perf: interrupt took too long (3190 > 3187), lowering kernel.perf_event_max_sample_rate to 62500` . No such problem on [[CompDragon]]
 
+See also [[TestNetwork10gNet1]] for more details, cables, MAC, and example use.
 
 ```
 01:00.0 Ethernet controller: NetXen Incorporated NX3031 Multifunction 1/10-Gigabit Server Adapter (rev 42)
