@@ -168,6 +168,16 @@ Protocol: UDP
 |5000       |373   |301 172 |
 |10000      |459   |325 797 |
 |65000      |639   |448 804 |
+## Linux(Wolf)
+### Sending udp packets from 2 threads, tun read 1 thread synchronous
+|Packet size|MB/s  |Pakets/s|
+|-----------|------|--------|
+|500        |183   |351 427 |
+|1000       |346   |347 071 |
+|2000       |565   |563 300 |
+|5000       |1134  |915 073 |
+|10000      |1760  |1 249 481 |
+|65000      |1978  |1 389 510 |
 
 # Links to other tests:
 [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
