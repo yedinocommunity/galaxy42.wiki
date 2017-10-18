@@ -1,9 +1,10 @@
 Dual (2) sockets, card is **NetXen** model **NX3031** (brand is HP, **NC522SFP**), both sockets have module by Intel (model: 🚧...?) rated at 10 Gbit/sec (entire card is rated at 20 Gbit/s)
 
-Summary: the card works well, even from **Debian 8**, no driver install needed (default system drivers).
+Summary: the card works **somewhat-well**, from **Debian 8**, Debian 9; Driver install not required (default system drivers) - but seems installing the non-free firmware makes it work better (debian 8 repo non-free, package **firmware-netxen**)
 
 * so far, card achieves max **13.5 Gbit/s in SUM**, that is if you send through both sockets at once, the speed spreads across them and is NOT reaching twice as one module, stays as 1 module - see experiment below
 * small problem, on [[CompWolf]] tested in [[TestNetwork10gNet1]] on IP .114 (so module PHYAD: 0) was turning itself off during sending, two times (was de-configuring IP address) - but after a while it fixed itself (bad default kernel/driver params for timer?) - `perf: interrupt took too long (3190 > 3187), lowering kernel.perf_event_max_sample_rate to 62500` . No such problem on [[CompDragon]]
+* It is picky (or kernel/BIOS fault) and sometimes it works only in certain PCIe port (e.g. on [[CompHarry]]-v1 only in the top PCIe port).
 
 See also [[TestNetwork10gNet1]] for more details, cables, MAC, and example use.
 
