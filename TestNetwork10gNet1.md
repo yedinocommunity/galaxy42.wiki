@@ -13,8 +13,8 @@ Computers
 
 * CardA in Computer [[CompDragon]], has [[TestDevicesNX3031_HP]]-CR1R-78:e3:b5:f5:23:44-78:e3:b5:f5:23:40)
 * * card itself has serial number CR...1R
-* * **192.168.113.16**/24 on cable "2"(yellow+white) is eth4, PHYAD: 1, MAC 78:e3:b5:f5:23:44
-* * **192.168.114.16**/24 on cable "1" is eth5, PHYAD: 0, MAC 78:e3:b5:f5:23:40
+* * **192.168.113.16**/24 on cable "2"(yellow+white) is eth3, PHYAD: 1, MAC 78:e3:b5:f5:23:44
+* * **192.168.114.16**/24 on cable "1" is eth2, PHYAD: 0, MAC 78:e3:b5:f5:23:40
 * seems this card can more easily achieve 6.5 + 6.5 Gbps when using both modules at once
 
 * CardB in Computer [[CompHarry]] (previously in [[CompWolf]]), has [[TestDevicesNX3031_HP-ZQ3R-80:c1:6e:a9:5d:58-80:c1:6e:a9:5d:5c]]
