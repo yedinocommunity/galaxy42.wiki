@@ -7,14 +7,15 @@ Installation:
 To prepare gui you need go into folder /src-gui/
 
 
-type <qmake> - to configure project,than
 
-type <make> - to build project
+type 'qmake' - to configure project,than
 
-binary file produced by this build is produced in <build/release/>
+type 'make' - to build project
+
+binary file produced by this build is produced in 'build/release/'
 
 
-go to <build/release> and run <./simpleGui>
+go to 'build/release' and run './simpleGui'
 
 if tunserver elf is on - GUI will login tunserver and will be ready to work
 
