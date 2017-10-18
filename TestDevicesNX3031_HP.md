@@ -1,4 +1,4 @@
-NX3031 is a network card that we use in testing.
+NX3031 is a network card that we use in testing, e.g. in [[TestNetwork10gNet1]].
 
 Dual-socket (module), card is **NetXen** model **NX3031** (brand is HP, **NC522SFP**), both sockets have module by Intel (model: 🚧...?) rated at 10 Gbit/sec (entire card is rated at 20 Gbit/s)
 
