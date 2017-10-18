@@ -4,15 +4,18 @@
 Progress:  
 [[Report]] (blog)
 
-Research:  
-[[NetworkSpeed]]
+Research / **Current topic**:  
+[[NetworkSpeed]]  
+[[TestNetwork10gNet1]] Network  
+[[TestDevicesNX3031_HP]] NIC Device  
+[[NetworkSpeed10Gb]] 10 GB speed
 
 Development:  
 [[GUI]]
 
 Yedino Users:  
-[[YedinoServices]] - use this services  
-[[YedinoPeers]] - peer to this  
+[[YedinoServices]] - use this **services**  
+[[YedinoPeers]] - **peer** to this  
 
 Please help  
 [[Help]]  
