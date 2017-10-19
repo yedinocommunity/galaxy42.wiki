@@ -53,7 +53,7 @@ Obtained 2017.10.13
         Kernel driver in use: netxen_nic
 ```
 
-# ethtool
+# ethtool (general)
 
 ```
 root@dragon:~# ethtool eth3
@@ -94,7 +94,42 @@ Settings for eth2:
         Link detected: yes
 ```
 
+## ethtool -c
 
+```
+# ethtool -c eth3
+Coalesce parameters for eth3:
+Adaptive RX: off  TX: off
+stats-block-usecs: 0
+sample-interval: 0
+pkt-rate-low: 0
+pkt-rate-high: 0
+
+rx-usecs: 3
+rx-frames: 256
+rx-usecs-irq: 0
+rx-frames-irq: 0
+
+tx-usecs: 4
+tx-frames: 64
+tx-usecs-irq: 0
+tx-frames-irq: 0
+
+rx-usecs-low: 0
+rx-frame-low: 0
+tx-usecs-low: 0
+tx-frame-low: 0
+
+rx-usecs-high: 0
+rx-frame-high: 0
+tx-usecs-high: 0
+tx-frame-high: 0
+```
+Following settings seem to reduce interrupts count (from ~95,000 to ~40,000) while doing test like sending 2cards * 10Gbit (settings on [[Dragon]], sending from [[Harry]].
+
+```
+for NIC in eth2 eth3 ; do ethtool -C $NIC  rx-usecs 60 rx-frames 1024 ; done
+```
 
 # misc
 
