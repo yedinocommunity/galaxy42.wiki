@@ -125,7 +125,7 @@ rx-frame-high: 0
 tx-usecs-high: 0
 tx-frame-high: 0
 ```
-Following settings seem to reduce interrupts count (from ~95,000 to ~40,000) while doing test like sending 2cards * 10Gbit (settings on [[Dragon]], sending from [[Harry]].
+Following settings seem to reduce interrupts count (from ~95,000 to ~40,000) while doing test like sending 2cards * 10Gbit (settings on [[CompDragon]], sending from [[CompHarry]]).
 
 ```
 for NIC in eth2 eth3 ; do ethtool -C $NIC  rx-usecs 60 rx-frames 1024 ; done
