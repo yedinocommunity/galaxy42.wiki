@@ -18,6 +18,17 @@ Speed for routing of packets in network should be ..... Mb/s for jumbo, and ....
 
 This is currently **NOT yet** implemented.
 
+# Results / Hints
+
+* from testing 10GBit wire input (just input, or with crypto)
+* * simple blocking is 1% faster then any async, for this workload. (we can ignore this)
+* * use **-O3** (around 5% ?)
+* * run as **nice -n 18** for maximum times
+* * use **mutex, not strand** (at least for this type of workflow)
+* * use wire_buf=64 or more (this increases number of **workflow** in ASIO use)
+* * TODO: AsioRAsync is 1% slower @ 9000 blocks
+* * TODO: why AsioRAsync is keeps speed when sending via fiber+eth vs just fiber, while NetMode drops speed (is it.. confirm...............) 🏗️🏗️
+
 ## Conclusion details
 
 Max speed of sending local UDP data, from TUN to Wire, encrypt+auth, on 6-core Intel (like [[Dragon|CompDragon]]),
