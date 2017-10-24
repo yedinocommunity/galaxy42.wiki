@@ -171,3 +171,8 @@ http://p.l/p/aqpx-netexpWolf10gbitBothModule.ogv
 TCP sending:
 http://p.l/p/aqoy-netexpWolf10gbitBothModule-tcp.ogv
 
+
+
+#property drivers: 
+
+there is no property drivers for kernel > 2.6.32 (for RedHat 6). The only option is using netxen_nic drivers
