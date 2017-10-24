@@ -16,4 +16,6 @@ eth3 = CPU2  (sybl 3)
 |-|-|-|-|-|
 |Dragon_20171024_122030|6|10500| - |`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport`|
 |Dragon_20171024_122405|6|11200|2,4,2,4,2,4|`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=2,4,2,4,2,4`
+|Dragon_20171024_123630|6|12150|3,5,3,5,3,5|`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=3,5,3,5,3,5`
+
 
