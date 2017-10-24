@@ -1,1 +1,5 @@
-x
+```
+watch -d cat /proc/interrupts
+```
+
+
