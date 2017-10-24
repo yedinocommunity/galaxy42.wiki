@@ -172,8 +172,8 @@ TCP sending:
 http://p.l/p/aqoy-netexpWolf10gbitBothModule-tcp.ogv
 
 
-#property drivers: 
+# Property drivers: 
 
 ## RedHat linux server 7
 
-there is no property drivers for kernel > 2.6.32 (for RedHat 6). The only option is using netxen_nic drivers
+there is no property drivers for kernel > 2.6.32 (for RedHat 6). The only option seen to be is using netxen_nic drivers
