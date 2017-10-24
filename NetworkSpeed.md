@@ -28,6 +28,7 @@ This is currently **NOT yet** implemented.
 * * use wire_buf=64 or more (this increases number of **workflow** in ASIO use)
 * * TODO: AsioRAsync is 1% slower @ 9000 blocks
 * * TODO: why AsioRAsync is keeps speed when sending via fiber+eth vs just fiber, while NetMode drops speed (is it.. confirm...............) 🏗️🏗️
+* * 1500B packets sending is much more slower than 1472B packets sending
 
 ## Conclusion details
 
