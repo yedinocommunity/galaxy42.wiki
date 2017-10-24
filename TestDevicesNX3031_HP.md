@@ -21,7 +21,6 @@ See also [[TestNetwork10gNet1]] for more details, cables, MAC, and example use.
 
 Obtained 2017.10.13
 
-
 # lspci (in Dragon)
 
 ```
@@ -93,6 +92,25 @@ Settings for eth2:
         Wake-on: g
         Link detected: yes
 ```
+
+## firmware, versions
+
+Debian 8 default (free?) driver results in:
+
+```
+root@harry:~# ethtool -i eth2
+driver: netxen_nic
+version: 4.0.82
+firmware-version: 4.0.593
+bus-info: 0000:01:00.0
+supports-statistics: yes
+supports-test: yes
+supports-eeprom-access: yes
+supports-register-dump: yes
+supports-priv-flags: no
+```
+installing there `firmware-netxen` from non-free repository, seems to give same effect, same firmware 4.0.593 and version 4.0.82
+
 
 ## ethtool -c
 
