@@ -1,5 +1,10 @@
 # Tools
 
+# Results
+
+* (9K, no-crypto) 1 thread works best when on any PU, other than IRQ's PU
+
+
 ```
 watch -d cat /proc/interrupts
 ```
