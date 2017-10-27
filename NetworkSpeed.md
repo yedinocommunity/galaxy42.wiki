@@ -7,9 +7,7 @@ Run test on Linux/PC, Mac/Intel, Windows/PC, Linux/ARM (rpi), Linux+Android/Phon
 
 See old research: [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
 
-See: [[NetworkSpeedLoUdp]]
-
-See: [[NetworkSpeed10Gb]]
+See: [[NetworkSpeedLoUdp]] | [[NetworkSpeed10Gb]] | [[NetworkSpeedThreads]]
 
 # Conclusion
 
