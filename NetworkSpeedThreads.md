@@ -12,11 +12,11 @@ eth2 = CPU4  (sybl 5)
 eth3 = CPU2  (sybl 3)
 ```
 
-|[[testnr]]|threads|speed Mbps|thread-pin|info|details|
+|[[testnr]]|threads, PU-cores|speed Mbps|thread-pin|info|details|
 |-|-|-|-|-|-|
-|Dragon_20171024_122030|6|10500| - |bad: 3 sockets|`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport`|
-|Dragon_20171024_122405|6|11200|2,4,2,4,2,4|bad: 3 sockets|`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=2,4,2,4,2,4`
-|Dragon_20171024_123630|6|12150|3,5,3,5,3,5|bad: 3 sockets|`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=3,5,3,5,3,5`
+|Dragon_20171024_122030|6,2|10500| - |bad: 3 sockets|`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport`|
+|Dragon_20171024_122405|6,2|11200|2,4,2,4,2,4|bad: 3 sockets|`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=2,4,2,4,2,4`
+|Dragon_20171024_123630|6,2|12150|3,5,3,5,3,5|bad: 3 sockets|`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=3,5,3,5,3,5`
 
 ```
 eth2 = **CPU0**  (sybl CPU1)
@@ -27,11 +27,11 @@ eth3 = **CPU2**  (sybl CPU3)
 
 |[[testnr]]|threads|speed Mbps|thread-pin|info|details|
 |-|-|-|-|-|-|
-|Dragon_20171027_142716|6|10400|same as IRQ|bad: 3 sockets|`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=0,2,0,2,0,2`
-|Dragon_20171027_145322|6|10400|same as IRQ|ok 1 socket|`THR=6 WF=170 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=0,2,0,2,0,2`
-|Dragon_20171027_143800|6|10500|same as IRQ|less WF|`THR=6 WF=32 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=0,2,0,2,0,2`
-|Dragon_20171027_144017|6|11950|sybling to IRQ|less WF|`THR=6 WF=32 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=0,2,0,2,0,2`
-|Dragon_20171027_144445|6|12500|outside IRQ||`THR=6 WF=32 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=4,5,4,5,4,5`
+|Dragon_20171027_142716|6,2|10400|same as IRQ|bad: 3 sockets|`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=0,2,0,2,0,2`
+|Dragon_20171027_145322|6,2|10400|same as IRQ|ok 1 socket|`THR=6 WF=170 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=0,2,0,2,0,2`
+|Dragon_20171027_143800|6,2|10500|same as IRQ|less WF|`THR=6 WF=32 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=0,2,0,2,0,2`
+|Dragon_20171027_144017|6,2|11950|sybling to IRQ|less WF|`THR=6 WF=32 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=0,2,0,2,0,2`
+|Dragon_20171027_144445|6,2|12500|outside IRQ||`THR=6 WF=32 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=4,5,4,5,4,5`
 
 
 
