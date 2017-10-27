@@ -52,6 +52,8 @@ eth3 = **CPU2**  (sybl CPU3)
 |^ Harry_20171027_154127|6,2|12800 +-|outside IRQ||^
 |Dragon_20171027_145920|2,2|9100|outside IRQ|less THR|`THR=2 WF=32 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=4,5,4,5,4,5`
 |^ Harry_20171027_154600|2,2|10000 +-|outside IRQ||^
+|Harry_20171027_160300|8,4|10000 +-|outside IRQ|WF=64..128 optimal for 4 PU use| `THR=8 WF=64 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=4,5,6,7,4,5,6,7`
+
 
 
 
