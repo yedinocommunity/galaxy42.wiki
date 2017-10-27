@@ -18,4 +18,16 @@ eth3 = CPU2  (sybl 3)
 |Dragon_20171024_122405|6|11200|2,4,2,4,2,4|bad: 3 sockets|`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=2,4,2,4,2,4`
 |Dragon_20171024_123630|6|12150|3,5,3,5,3,5|bad: 3 sockets|`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=3,5,3,5,3,5`
 
+```
+eth2 = **CPU0**  (sybl CPU1)
+eth3 = **CPU2**  (sybl CPU3)
+```
+
+`while true ; do   for IRQ in 88 89 90 91 ; do echo 01 > /proc/irq/$IRQ/smp_affinity; done  ;   for IRQ in 92 93 94 95; do echo 04 > /proc/irq/$IRQ/smp_affinity; done  ; sleep 0.2 ; done`
+
+|[[testnr]]|threads|speed Mbps|thread-pin|info|details|
+|-|-|-|-|-|-|
+|Dragon_20171027_142716|6|?|3,5,3,5,3,5|bad: 3 sockets|`THR=6 WF=512 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=3 wire_ios=3 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=3,5,3,5,3,5`
+
+
 
