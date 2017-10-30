@@ -5,3 +5,11 @@ We number some tests like:
 format is
 
 `Computer_YYMMDD_HHMMSS`
+
+# aliased
+
+Some tests have shorter names, this list here is the list of them (should be assigned here, ofc it's centralized)
+
+|Fullname|Alias|Notes|
+|-|-|-|
+|Harry_20171027_154127|YT1|Good speed of wire input for MTU 9K LinuxHigh in 2017-11 sprint|
