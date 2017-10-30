@@ -49,7 +49,8 @@ eth3 = **CPU2**  (sybl CPU3)
 |Dragon_20171027_144017|6,2|11950|sybling to IRQ|less WF|`THR=6 WF=32 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=1,3,1,3,1,3`
 |^ Harry_20171027_153920|6,2|12500 +-|sybling to IRQ||^
 |Dragon_20171027_144445|6,2|12500|outside IRQ||`THR=6 WF=32 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=4,5,4,5,4,5`
-|^ Harry_20171027_154127|6,2|12800 +-|outside IRQ||^
+|^ Harry_20171027_154127 (YT1)|6,2|12800 +-|outside IRQ|same but on Harry|^
+|^ Harry_20171030_175700 (YT2)|6,2|4100 **@1500m**|outside IRQ|same but sender does @1500m; WF=128 best|`THR=6 WF=128 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=4,5,4,5,4,5`
 |Dragon_20171027_145920|2,2|9100|outside IRQ|less THR|`THR=2 WF=32 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=4,5,4,5,4,5`
 |^ Harry_20171027_154600|2,2|10000 +-|outside IRQ||^
 |Harry_20171027_160300|8,4|12400 +-|outside IRQ|WF=64..128 optimal for 4 PU use| `THR=8 WF=64 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=4,5,6,7,4,5,6,7`
