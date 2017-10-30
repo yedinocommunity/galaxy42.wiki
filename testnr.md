@@ -12,6 +12,6 @@ Some tests have shorter names, this list here is the list of them (should be ass
 
 "YT" stands for "Yedino Test".
 
-|Fullname|Alias|Notes|
-|-|-|-|
-|Harry_20171027_154127|YT1|Good speed of wire input for MTU 9K LinuxHigh in 2017-11 sprint|
+|Alias|Fullname|On page|Notes|
+|-|-|-|-|
+|YT1|Harry_20171027_154127|[[NetworkSpeedThreads]]|Good speed of wire input for MTU 9K LinuxHigh in 2017-11 sprint|
