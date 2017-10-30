@@ -8,7 +8,9 @@ format is
 
 # aliased
 
-Some tests have shorter names, this list here is the list of them (should be assigned here, ofc it's centralized)
+Some tests have shorter names, this list here is the list of them (should be assigned here, ofc it's centralized).
+
+"YT" stands for "Yedino Test".
 
 |Fullname|Alias|Notes|
 |-|-|-|
