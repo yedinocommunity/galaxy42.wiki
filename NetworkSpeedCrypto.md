@@ -20,6 +20,7 @@ Poly1305 Verify ([[https://download.libsodium.org/doc/advanced/poly1305.html]])
 
 
 # Experiment details
+Harry_20171102_203105  
 All [results](https://github.com/yedinocommunity/pictures/blob/master/data/crypto_bench/poly1305_st/Harry_v1/results.txt).
 ![chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/poly1305_st/Harry_v1/poly_auth.jpg)
 
