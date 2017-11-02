@@ -57,6 +57,12 @@ eth3 = **CPU2**  (sybl CPU3)
 |Harry_20171030_180902 (YT3)|8,4|0.3 **@100**|outside IRQ|^ like above but **@100**| `THR=8 WF=64 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=4,5,6,7,4,5,6,7`
 |Harry_20171027_160600|8,4|8400 +-|outside IRQ|strand is still slower| `THR=8 WF=64 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_strand mport wire_cpu=4,5,6,7,4,5,6,7
 |Harry_20171027_161700|8,4|6800 +-|outside IRQ|all cores| `THR=8 WF=64 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport wire_cpu=0,1,2,3,4,5,6,7
-|Harry_20171027_161900|8,4|6800 +-|outside IRQ|all cores without pinning| `THR=8 WF=64 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport
+|Harry_20171027_161900|8,4|6800 +- @9000m CRY=-1|outside IRQ|all cores without pinning| `THR=8 WF=64 CRY=0; ./tunserver.elf --mode-bench 192.168.1.107 2125 crypto=$CRY wire_buf=$WF wire_sock=1 wire_ios=1 wire_ios_thr=$THR tuntap_weld=1 tuntap_sock=1 tuntap_ios=1 tuntap_ios_thr=1 tuntap_weld_sleep=1 tuntap_block mt_mutex mport
+
+# Crypto
+
+CRY=-1 (crypto=-1, that is: Salsa20 encrypt).
+
+
 
 
