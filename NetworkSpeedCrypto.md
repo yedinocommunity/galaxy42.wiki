@@ -48,6 +48,17 @@ Speed veri_poly1305 msg_size: 35840 Gbit/s: 18.551
 Speed veri_poly1305 msg_size: 65536 Gbit/s: 17.9637
 ```
 
+More tests on WDeb9_20171103_051500 on gitrev 0619c8a005d92503cb3cb5decf04176b39136b7e
+```
+Speed decrypt_salsa20 msg_size: 64 Gbit/s: 2.87722
+Speed decrypt_salsa20 msg_size: 128 Gbit/s: 3.26636
+Speed decrypt_salsa20 msg_size: 512 Gbit/s: 6.43738
+Speed decrypt_salsa20 msg_size: 1472 Gbit/s: 6.09409
+Speed decrypt_salsa20 msg_size: 8960 Gbit/s: 6.93667
+Speed decrypt_salsa20 msg_size: 17920 Gbit/s: 6.94583
+Speed decrypt_salsa20 msg_size: 35840 Gbit/s: 6.9173
+Speed decrypt_salsa20 msg_size: 65536 Gbit/s: 7.036
+```
 
 # Experiment details
 Harry_20171102_203105  
