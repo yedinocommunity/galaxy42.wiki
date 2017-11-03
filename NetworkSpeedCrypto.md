@@ -7,6 +7,8 @@ Poly1305 Verify ([[https://download.libsodium.org/doc/advanced/poly1305.html]])
 * 1472 (ipv4) is a "round" (N×64) size
 * Best speed could be: 5.48 Gpps for 8960 messages (fitting into 9000m MTU).
 
+# HMAC Auth on AMD Harry 1 thread
+
 |[[TestNr]]           |     Operation        | Threads | Speed Gbps |  @msg_size    |  comp  | notes |
 |---------------------|----------------------|---------|------------|---------------|--------|--------|
 |Harry_20171102_203105|Auth (Poly1305 HMAC)  | no, ST  | 2.0 Gbps    | @64-1         | [[CompHarry]]-v1 | 
@@ -17,6 +19,21 @@ Poly1305 Verify ([[https://download.libsodium.org/doc/advanced/poly1305.html]])
 |Harry_20171102_203105|Auth (Poly1305 HMAC)  | no, ST  | 4.93 Gbps    | @1024+1      | [[CompHarry]]-v1 | 
 |Harry_20171102_203105|Auth (Poly1305 HMAC)  | no, ST  | 5.22 Gbps    | @1472        | [[CompHarry]]-v1 | 
 |Harry_20171102_203105|Auth (Poly1305 HMAC)  | no, ST  | 5.48 Gbps    | @8960        | [[CompHarry]]-v1 | max, bigger block size does not help
+
+# HMAC Auth on Intel (CompWDeb9)
+
+[[CompWDeb9]] gitrev 98f027de009d4a64347aa6443ccc93c24a16eb38 (cmake `Release`)
+
+```
+Speed auth_poly1305 msg_size: 64 Gbit/s: 2.84936
+Speed auth_poly1305 msg_size: 128 Gbit/s: 4.62815
+Speed auth_poly1305 msg_size: 512 Gbit/s: 10.9128
+Speed auth_poly1305 msg_size: 1472 Gbit/s: 14.5866
+Speed auth_poly1305 msg_size: 8960 Gbit/s: 18.635
+Speed auth_poly1305 msg_size: 17920 Gbit/s: 18.6769
+Speed auth_poly1305 msg_size: 35840 Gbit/s: 17.7177
+Speed auth_poly1305 msg_size: 65536 Gbit/s: 18.9067
+```
 
 
 # Experiment details
