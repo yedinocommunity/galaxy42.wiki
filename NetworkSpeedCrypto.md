@@ -65,6 +65,10 @@ Harry_20171102_203105
 All [results](https://github.com/yedinocommunity/pictures/blob/master/data/crypto_bench/poly1305_st/Harry_v1/results.txt).
 ![chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/poly1305_st/Harry_v1/poly_auth.jpg)
 
+Harry_20171106_172605  
+All [results](https://github.com/yedinocommunity/pictures/blob/master/data/crypto_bench/poly1305_mt/Harry_v1/poly_auth_results.txt).
+![chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/poly1305_mt/Harry_v1/poly_auth_46d6d1bbe22cd5e8d138af4047e9223d15631467.jpg)
+
 ## Harry_20171102_203202 "Bench Slowdown due to lambda?"
 
 Between git rev 7ff3a6ddd2ed9058215c476729e73d36aa77698b and 5346e8df52e54dc6b4e794a1ab67d4e23460b56a ([repo](https://github.com/rfree-d/galaxy42))
