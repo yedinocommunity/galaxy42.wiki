@@ -22,6 +22,7 @@
 
 !["chart all crypto ops, 1 thread"](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/all_crypto_st/Harry_v1/all_crypto_st.jpg)
 !["chart crypto vs threads"](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/poly1305_mt/Harry_v1/poly_auth_46d6d1bbe22cd5e8d138af4047e9223d15631467.jpg)
+!["chart all crypto best threads"](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/all_crypto_mt/Harry_v1/all_crypto_mt_max.jpg)
 !["gui 8.11"](https://raw.githubusercontent.com/yedinocommunity/pictures/master/gui-08.11.png)
 
 * More Multi-Threading tuning
