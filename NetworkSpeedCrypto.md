@@ -69,6 +69,10 @@ Harry_20171106_172605
 All [results](https://github.com/yedinocommunity/pictures/blob/master/data/crypto_bench/poly1305_mt/Harry_v1/poly_auth_results.txt).
 ![chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/poly1305_mt/Harry_v1/poly_auth_46d6d1bbe22cd5e8d138af4047e9223d15631467.jpg)
 
+Harry_20171108_114505  
+All [results](https://github.com/yedinocommunity/pictures/blob/master/data/crypto_bench/all_crypto_st/Harry_v1/results_all_crypto_all_threads.txt).
+![chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/all_crypto_st/Harry_v1/all_crypto_st.jpg)
+
 Test 20171107_034000 [[CompWDeb9]] VM 4 cpu on Intel, Poly1305 MT (code git 9b672a5b248de29511c36e226743054a529bcf2c)
 ```
 debian@debian:~/galaxy42/build$ make && sudo nice -n -18 ./tunserver.elf --mode-bench onlycrypto  range=1 samples=20   crypto=-11  thr=-2 vim ../src-tools/netmodel/netmodel.cpp 
