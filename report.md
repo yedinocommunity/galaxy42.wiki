@@ -4,7 +4,6 @@
 
 * Near future
 * * Finish fast performance research (with full end-to-end speeds, hopefully above 2Gbps)
-* * Release stable version (oldloop)
 * Next
 * * Finish newloop based on the new performance research
 * * Release stable fast version (newloop)
@@ -13,18 +12,30 @@
 * After that
 * * Score counting
 * * Route finding
-* * Various usecases re small or big mesh
+* * Various usecases regarding small or big mesh
 * * GUI official releases
 * Later
 * * Tokens
 * * Support in GUI for all this functions
+
+## Done 2017-11-08
+
+![chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/all_crypto_st/Harry_v1/all_crypto_st.jpg)
+
+* More Multi-Threading tuning
+* * Tests on affinity - results
+* * Tests on crypto - various automated tests re optimial threads / message size
+* * Keeping use of TSAN/ASAN sanitizers
+* 10 Gbps tests
+* * On Linux
+* * On Windows
+* GUI - peer menu, add peer window, icons, RPC works, stub of few command (add, del, ban; draft for: unban, discover)
 
 ## Done 2017-10-16
 
 ![main window of new nicer gui](https://github.com/yedinocommunity/pictures/blob/master/mainWindowNice.PNG)
 
 ![recv speed test wire](https://raw.githubusercontent.com/yedinocommunity/pictures/master/testnetwork_rev_20171016.png)
-
 
 * Tools for Multi-Threading
 * * TSAN, ASAN sanitizers more integrated
