@@ -21,11 +21,14 @@
 ## Done 2017-11-08
 
 ![chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/all_crypto_st/Harry_v1/all_crypto_st.jpg)
+!["gui 8.11"](https://raw.githubusercontent.com/yedinocommunity/pictures/master/gui-08.11.png)
 
 * More Multi-Threading tuning
 * * Tests on affinity - results
 * * Tests on crypto - various automated tests re optimial threads / message size
 * * Keeping use of TSAN/ASAN sanitizers
+* * RPC remote test, and python script to automate it (to tell other computer to spam us at given MTU size)
+* * scripting some graphs for crypto, crypto vs mtu, crypto vs threads
 * 10 Gbps tests
 * * On Linux
 * * On Windows
