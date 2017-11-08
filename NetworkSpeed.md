@@ -150,6 +150,7 @@ Protocol: UDP
 |5000       |350   |279 499 |
 |10000      |435   |306 083 |
 |65000      |358   |249 374 |
+![windows chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/tun_speed/windows_tun_chart.png)
 ## Linux(Mint 18.1, CPU Intel Celeron G1610 2.60GHz)
 ### Sending udp packets from 2 threads, tun read 1 thread synchronous
 |Packet size|MB/s  |Pakets/s|
@@ -178,6 +179,7 @@ Protocol: UDP
 |5000       |396   |319 938 |
 |10000      |533   |378 741 |
 |65000      |663   |465 953 |
+![rain chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/tun_speed/rain_tun_chart.png)
 ## Linux(Wolf)
 ### Sending udp packets from 2 threads, tun read 1 thread synchronous
 |Packet size|MB/s  |Pakets/s|
@@ -206,6 +208,7 @@ Protocol: UDP
 |5000       |512   |384 354 |
 |10000      |541   |381 615 |
 |65000      |542   |318 039 |
+![wolf chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/tun_speed/wolf_tun_chart.png)
 # Links to other tests:
 [trivial tests](https://github.com/rfree-d/antinet/tree/zzz_fastnet_dev/doc_and_drafts/net_trivial_tests/ipbench)
 
