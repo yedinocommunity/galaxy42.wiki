@@ -1,4 +1,4 @@
-new gui looks like:
+##new gui looks like 8.11.2017:
 !["gui #8.11.2017"](https://github.com/yedinocommunity/pictures/blob/master/gui-08.11.png)
 
 
