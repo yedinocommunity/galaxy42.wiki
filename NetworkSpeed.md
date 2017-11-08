@@ -163,21 +163,21 @@ Protocol: UDP
 ### Sending udp packets from 2 threads, tun read 1 thread asynchronous (ioservice.run() called 1 time)
 |Packet size|MB/s  |Pakets/s|
 |-----------|------|--------|
-|500        |107   |206 215 |
+|500        |101   |193 278 |
 |1000       |196   |196 698 |
-|2000       |280   |279 637 |
-|5000       |452   |364 773 |
-|10000      |634   |449 902 |
-|65000      |741   |520 098 |
+|2000       |244   |243 788 |
+|5000       |410   |330 694 |
+|10000      |566   |402 077 |
+|65000      |589   |413 512 |
 ### Sending udp packets from 2 threads, tun read 2 thread asynchronous (ioservice.run() called 2 times)
 |Packet size|MB/s  |Pakets/s|
 |-----------|------|--------|
-|500        |86    |165 648 |
-|1000       |166   |166 535 |
-|2000       |215   |214 620 |
-|5000       |373   |301 172 |
-|10000      |459   |325 797 |
-|65000      |639   |448 804 |
+|500        |83    |160 696 |
+|1000       |159   |159 434 |
+|2000       |227   |226 294 |
+|5000       |396   |319 938 |
+|10000      |533   |378 741 |
+|65000      |663   |465 953 |
 ## Linux(Wolf)
 ### Sending udp packets from 2 threads, tun read 1 thread synchronous
 |Packet size|MB/s  |Pakets/s|
