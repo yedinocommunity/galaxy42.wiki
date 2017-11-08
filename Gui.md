@@ -7,7 +7,7 @@ Gui is based on Qt Framewok .
 It is fully independent application and uses Tcp/Ip to communicate with galaxy node.
 Commands are based on json( List of commands soon).
 
-Installation:
+## Installation:
 
 To prepare gui you need go into folder /src-gui/
 
