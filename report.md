@@ -20,10 +20,12 @@
 
 ## Done 2017-11-08
 
-![chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/all_crypto_st/Harry_v1/all_crypto_st.jpg)
+!["chart all crypto ops, 1 thread"](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/all_crypto_st/Harry_v1/all_crypto_st.jpg)
+!["chart crypto vs threads"](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/poly1305_mt/Harry_v1/poly_auth_46d6d1bbe22cd5e8d138af4047e9223d15631467.jpg)
 !["gui 8.11"](https://raw.githubusercontent.com/yedinocommunity/pictures/master/gui-08.11.png)
 
 * More Multi-Threading tuning
+* * Written lots of current and older results on this Wiki, especially [[NetworkSpeedThreads]] [[NetworkSpeedCrypto]] and older [[NetworkSpeed10Gb]]
 * * Tests on affinity - results
 * * Tests on crypto - various automated tests re optimial threads / message size
 * * Keeping use of TSAN/ASAN sanitizers
@@ -32,7 +34,7 @@
 * 10 Gbps tests
 * * On Linux
 * * On Windows
-* GUI - peer menu, add peer window, icons, RPC works, stub of few command (add, del, ban; draft for: unban, discover)
+* [[GUI]] - peer menu, add peer window, icons, RPC works, stub of few command (add, del, ban; draft for: unban, discover)
 
 ## Done 2017-10-16
 
