@@ -32,3 +32,7 @@ now it is;
 
 setting of rpc connection betwen gui and node you can reach by clicking file/setting
 ![](https://raw.githubusercontent.com/yedinocommunity/pictures/master/dialog.png)
+
+
+new gui looks like:
+!["gui 8.11"](https://github.com/yedinocommunity/pictures/blob/master/gui-08.11.png)
