@@ -61,6 +61,11 @@ Speed decrypt_salsa20 msg_size: 65536 Gbit/s: 7.036
 ```
 
 # Experiment details
+
+**Most results: images, data and GNU-Plot scripts, are in this repo**
+
+https://github.com/yedinocommunity/pictures/blob/master/data/crypto_bench/
+
 ### Harry_20171102_203105  
 All [results](https://github.com/yedinocommunity/pictures/blob/master/data/crypto_bench/poly1305_st/Harry_v1/results.txt).
 ![chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/data/crypto_bench/poly1305_st/Harry_v1/poly_auth.jpg)
