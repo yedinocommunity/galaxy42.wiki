@@ -20,3 +20,6 @@ to make proper linking i've created symbolic links in /libs/arm-linux-gnueabi-hf
 
 cmake command : 
 cmake -DCMAKE_CXX_COMPILER=arm-linux-gnueabihf-g++-6 -DCMAKE_CXX_COMPILER=arm-linux-gnueabihf-gcc-6 -DBOOST_ROOT="path to boost for arm" -DBOOST_LIBRARYDIR="path to boost for arm"-DSODIUM_ROOT_DIR="path to boost for arm" .
+
+
+setting up wifi was wia nmcli dev wifi ssid "nazwasieci" password haslo
