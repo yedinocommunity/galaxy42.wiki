@@ -8,3 +8,11 @@ kernel 4.13.12
 
 tunserver was build via cross compilation with gcc/g++ 6.4
 
+installed by:
+ aptitude install gcc-6-arm-linux-gnueabihf g++-6-arm-linux-gnueabihf
+
+to cross compile you need libraries from device(i've using it from sd card - but beter idea is copy /lib/arm-linux-gnueabihf/ ,/usr/lib/arm-linux-gnueabihf/ and /usr/include to /opt/cross-arm and set path to /opt/corss-arm) 
+
+
+cmake command : 
+cmake -DCMAKE_CXX_COMPILER=arm-linux-gnueabihf-g++-6 -DCMAKE_CXX_COMPILER=arm-linux-gnueabihf-gcc-6 -DBOOST_ROOT=<path to boost for arm>-DBOOST_LIBRARYDIR=<path to boost for arm>-DSODIUM_ROOT_DIR=<path to boost for arm> .
