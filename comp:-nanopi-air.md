@@ -15,4 +15,4 @@ to cross compile you need libraries from device(i've using it from sd card - but
 
 
 cmake command : 
-cmake -DCMAKE_CXX_COMPILER=arm-linux-gnueabihf-g++-6 -DCMAKE_CXX_COMPILER=arm-linux-gnueabihf-gcc-6 -DBOOST_ROOT=<path to boost for arm>-DBOOST_LIBRARYDIR=<path to boost for arm>-DSODIUM_ROOT_DIR=<path to boost for arm> .
+cmake -DCMAKE_CXX_COMPILER=arm-linux-gnueabihf-g++-6 -DCMAKE_CXX_COMPILER=arm-linux-gnueabihf-gcc-6 -DBOOST_ROOT="path to boost for arm" -DBOOST_LIBRARYDIR="path to boost for arm"-DSODIUM_ROOT_DIR="path to boost for arm" .
