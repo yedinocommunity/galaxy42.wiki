@@ -5,6 +5,7 @@ Once you started up your Yedino/Galaxy42 program, you can use this services. The
 |service|Proto|DNS name|DNS Alt|Notes|IPv6-g42|
 |-------|-----|--------|-------|-----|--------|
 |Bitcoin (Core, NO2X)|def. TCP:8333|g.btc2.meshnet.pl (TODO)|g.junta.pl||fd42:7ee3:ca49:f2a0:46f2:580a:36ae:4c43|
+|Bitcoin (Core, NO2X)|def. TCP:8333||||fd42:e5ca:4e2a:cd13:5435:5e4e:45bf:e4da fd43:e5ce:b6af:3920:29d2:4cb4:a662:f6df|
 |Webchat Rocketchat|https TCP:443|https://g.chat.meshnet.pl (TODO)|https://g.junta.pl|[[Contact]] search junta.pl| 
 |Trivial Paste|http TCP:80|http://g.meshnet-users.tk/paste|http://g.meshnet-users.tk|[[Contact]] search pingwinek.net|fd42:f6c4:9d19:f128:30df:b289:aef0:25f5|
 |SpeedTest|http TCP:80|http://g.meshnet-users.tk/speedtest|http://g.meshnet-users.tk|[[Contact]] search pingwinek.net| 
