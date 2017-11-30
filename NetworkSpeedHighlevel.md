@@ -24,4 +24,4 @@ It is not exactly what we expected. Maybe test was not enough accurate. We shoul
 [All results](https://github.com/yedinocommunity/pictures/blob/master/data/tuntap-crypto-wire/Harry_v1/tuntap_results3.txt)
 
 ### Summary
-Test with more packet size samples gives more expected result.
+Test with more packet size samples gives more expected result. Perhaps because first was run without nice -n -17.
