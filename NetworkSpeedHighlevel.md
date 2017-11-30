@@ -20,5 +20,8 @@ It is not exactly what we expected. Maybe test was not enough accurate. We shoul
 ![harry tuntap -> crypto -> wire results](https://github.com/yedinocommunity/pictures/blob/master/data/tuntap-crypto-wire/Harry_v1/tuntap-crypto-wire2.jpg?raw=true)
 [All results](https://github.com/yedinocommunity/pictures/blob/master/data/tuntap-crypto-wire/Harry_v1/tuntap_results2.txt)
 
+![harry tuntap -> crypto -> wire results](https://github.com/yedinocommunity/pictures/blob/master/data/tuntap-crypto-wire/Harry_v1/tuntap-crypto-wire3.png?raw=true)
+[All results](https://github.com/yedinocommunity/pictures/blob/master/data/tuntap-crypto-wire/Harry_v1/tuntap_results3.txt)
+
 ### Summary
 Test with more packet size samples gives more expected result.
