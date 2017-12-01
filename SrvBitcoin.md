@@ -15,3 +15,5 @@ addnode=fd42:7ee3:ca49:f2a0:46f2:580a:36ae:4c43
 addnode=fd42:7609:d58d:8dbd:ff62:5dfb:4423:9e89
 addnode=fd42:2574:bcac:fc0f:b311:518d:45a8:6fea
 ```
+
+See details on [[YedinoServices]]
