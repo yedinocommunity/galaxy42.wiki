@@ -21,3 +21,9 @@ Proposed:
 |For P2P wire|TCP|9042|9142|9242|
 |For P2P wire|UDP|9042|9142|9242|
 |For RPC|TCP|9043|9143|9243|
+
+Using oldnet:
+
+```
+cd ~/work/galaxy42-oldnet/galaxy42/build ; HOME=~/.config/antinet-HOME/oldnet ./tunserver.elf --home-env --peer 192.168.1.108:9043-fd43:e5ce:b6af:3920:29d2:4cb4:a662:f6df 192.168.1.66:19043-fd43:3fec:9268:c5f0:924f:9250:3585:7172 --port 9043 --rpc-port 42001 --set-prefix fd43   --d  
+```
