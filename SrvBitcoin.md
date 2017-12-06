@@ -21,11 +21,11 @@ addnode=fd42:2574:bcac:fc0f:b311:518d:45a8:6fea
 Or this nodes for testnet (there is bitcoin testnet running there)
 
 ```
-fd42:c6b0:a906:8596:4f47:1112:ecff:f955
-fd42:9288:db10:f1a8:29ee:28bf:17bf:a630
-fd42:957b:41b3:8570:b270:ef27:627e:914c
-fd43:e255:3615:75ad:9cb0:d87a:2b58:3d75
-fd42:2574:bcac:fc0f:b311:518d:45a8:6fea
+addnode=fd42:c6b0:a906:8596:4f47:1112:ecff:f955
+addnode=fd42:9288:db10:f1a8:29ee:28bf:17bf:a630
+addnode=fd42:957b:41b3:8570:b270:ef27:627e:914c
+addnode=fd43:e255:3615:75ad:9cb0:d87a:2b58:3d75
+addnode=fd42:2574:bcac:fc0f:b311:518d:45a8:6fea
 ```
 
 See details on [[YedinoServices]]
