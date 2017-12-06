@@ -17,9 +17,13 @@ https://www.raspberrypi.org/documentation/remote-access/ssh/
 install packages : 
 aptitude install
 libboost-program_options1.62
-libboost-chrono1.62
-libboost-atomic1.62
-libboost-system1.62
+libboost_chrono1.62
+libboost_atomic1.62
+libboost_system1.62
+
+
+copy tunserver.elf(via ssh) -build for nanopi(search in wiki how to) and run on your raspberrypi
+
 
 
 
