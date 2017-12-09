@@ -8,24 +8,7 @@ Summary: the card works **somewhat-well**, from **Debian 8**, Debian 9; Driver i
 * small problem, on [[CompWolf]] tested in [[TestNetwork10gNet1]] on IP .114 (so module PHYAD: 0) was turning itself off during sending, two times (was de-configuring IP address) - but after a while it fixed itself (bad default kernel/driver params for timer?) - `perf: interrupt took too long (3190 > 3187), lowering kernel.perf_event_max_sample_rate to 62500` . No such problem on [[CompDragon]]
 * It is picky (or kernel/BIOS fault) and sometimes it works only in certain PCIe port (e.g. on [[CompHarry]]-v1 only in the top PCIe port).
 
-See also [[TestNetwork10gNet1]] for more details, cables, MAC, and example use.
-
-## Parts
-
-### Part "nx3031-1"
-Device S/N 59-69-46-61-6e-48-73-75 (in lspci) , also "CR...1R?" (on the device label?)
-* port1 MAC 78:e3:b5:f5:23:40
-* port2 MAC 78:e3:b5:f5:23:44
-
-[[ipartid]]=p17xND3K9
-
-### Part "nx3031-2"
-Device S/N ... (in lspci) , also "..." (on the device label?)
-* port1 MAC 
-* port2 MAC 
-
-[[ipartid]]=p17xYWNTA
-
+See also [[TestNetwork10gNet1]] for more details - and example use.
 
 ```
 01:00.0 Ethernet controller: NetXen Incorporated NX3031 Multifunction 1/10-Gigabit Server Adapter (rev 42)
@@ -33,6 +16,35 @@ Device S/N ... (in lspci) , also "..." (on the device label?)
 01:00.1 Ethernet controller: NetXen Incorporated NX3031 Multifunction 1/10-Gigabit Server Adapter (rev 42)
         Subsystem: Hewlett-Packard Company NC522SFP Dual Port 10GbE Server Adapter
 ```
+
+## Parts owned (by our community)
+
+### Part "nx3031-1"
+Since 2017-10  
+Device S/N 59-69-46-61-6e-48-73-75 (in lspci) , also "CR...1R?" (on the device label?)
+* port1 MAC 78:e3:b5:f5:23:40
+* port2 MAC 78:e3:b5:f5:23:44
+
+[[ipartid]]=p17xND3K9
+
+### Part "nx3031-2"
+Since 2017-10  
+Device S/N ... (in lspci) , also "..." (on the device label?)
+* port1 MAC 
+* port2 MAC 
+
+[[ipartid]]=p17xYWNTA
+
+### Part "nx3031-3"
+Since 2017-12  
+
+### Part "nx3031-4"
+Since 2017-12  
+Device S/N 59-69-46-61-6e-48-73-75 (in lspci).
+* port1 MAC e8:39:35:02:1d:20
+* port2 MAC e8:39:35:02:1d:24
+Last worked: [[CompDragon]] 2017-12-09 22:30 UTC (in 1st PCI-e slot, after reboots).
+
 
 # log
 
