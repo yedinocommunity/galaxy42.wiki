@@ -10,10 +10,21 @@ Summary: the card works **somewhat-well**, from **Debian 8**, Debian 9; Driver i
 
 See also [[TestNetwork10gNet1]] for more details, cables, MAC, and example use.
 
-## Part
+## Parts
 
-### nx3031-1 (part with device S/N CR1R, and "..." and with MAC 78:e3:b5:f5:23:44,78:e3:b5:f5:23:40)
+### Part "nx3031-1"
+Device S/N 59-69-46-61-6e-48-73-75 (in lspci) , also "CR...1R?" (on the device label?)
+* port1 MAC 78:e3:b5:f5:23:40
+* port2 MAC 78:e3:b5:f5:23:44
 
+[[ipartid]]=p17xND3K9
+
+### Part "nx3031-2"
+Device S/N ... (in lspci) , also "..." (on the device label?)
+* port1 MAC 
+* port2 MAC 
+
+[[ipartid]]=p17xYWNTA
 
 
 ```
