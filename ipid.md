@@ -1,0 +1,1 @@
+Internal part ID - is a number used internally in our (or other compatible) organizations to index parts in our possession (warranty, etc).
