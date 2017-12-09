@@ -10,6 +10,12 @@ Summary: the card works **somewhat-well**, from **Debian 8**, Debian 9; Driver i
 
 See also [[TestNetwork10gNet1]] for more details, cables, MAC, and example use.
 
+## Part
+
+### nx3031-1 (part with device S/N CR1R, and "..." and with MAC 78:e3:b5:f5:23:44,78:e3:b5:f5:23:40)
+
+
+
 ```
 01:00.0 Ethernet controller: NetXen Incorporated NX3031 Multifunction 1/10-Gigabit Server Adapter (rev 42)
         Subsystem: Hewlett-Packard Company NC522SFP Dual Port 10GbE Server Adapter
