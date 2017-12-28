@@ -1,17 +1,15 @@
-this is tp link router
-descibed:
-https://wiki.openwrt.org/toh/tp-link/tl-wdr4300
 
-using lede-wrt
+This is part [[ipartid]]=p17x3HX47
 
-flashing description
-https://wiki.openwrt.org/doc/howto/generic.flashing.tftp
+This is TP link router model MDR4300 - https://wiki.openwrt.org/toh/tp-link/tl-wdr4300
 
-downloaded from:
+# Using
 
-https://lede-project.org/toh/hwdata/tp-link/tp-link_tl-wdr4300
+We now run LEDE (OpenWrt fork) firmware, and we run our program on it (in progress).
 
-and finaly cross compilator enviroment geted from
+First install LEDE (see below).
+
+Then cross compilator enviroment from
 
 https://downloads.lede-project.org/snapshots/targets/ar71xx/generic/
 
@@ -19,4 +17,23 @@ https://downloads.lede-project.org/snapshots/targets/ar71xx/generic/openwrt-sdk-
 
 unzip package
 
+...
 
+
+# v0
+
+It used some vendor system.
+
+# v1
+
+It was flashed with OpenWRT.
+
+# v2 
+
+2017-12-28 moving to LEDE (to have modern toolkit).
+
+Flashing description:
+https://wiki.openwrt.org/doc/howto/generic.flashing.tftp
+
+Downloaded from:
+https://lede-project.org/toh/hwdata/tp-link/tp-link_tl-wdr4300
