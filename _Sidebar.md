@@ -16,6 +16,7 @@ Development:
 Yedino Users:  
 [[YedinoServices]] - use this **services**  
 [[YedinoPeers]] - **peer** to this  
+[[Cool]] - most popular services
 
 Please help  
 [[Help]]  
