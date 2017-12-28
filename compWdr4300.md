@@ -17,7 +17,21 @@ https://downloads.lede-project.org/snapshots/targets/ar71xx/generic/openwrt-sdk-
 
 unzip package
 
-...
+go in , make menuconfig , make- to prepare for working
+compilation was descripted:
+https://lede-project.org/docs/guide-developer/helloworld/chapter1(preparing enviroment)
+https://lede-project.org/docs/guide-developer/helloworld/chapter2(compiling)
+
+preparing router to work with usb-stik
+
+instaling modules via opkg
+https://medium.com/openwrt-iot/lede-openwrt-setting-up-usb-storage-support-adec9c0d484e
+
+and run a.out
+
+#Running improper version of software with qemu:
+LD_LIBRARY_PATH=./ ./tunserver.elf
+(so files in this directory - for test usage)
 
 # Changelog
 
@@ -30,7 +44,7 @@ It used some vendor system.
 It was flashed with OpenWRT.
 
 ## v2 
-
+2017-12-28 moving to dd-wrt(too old toolkit)
 2017-12-28 moving to LEDE (to have modern toolkit).
 
 Flashing description:
