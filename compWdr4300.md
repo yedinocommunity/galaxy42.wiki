@@ -1,7 +1,7 @@
 
 This is part [[ipartid]]=p17x3HX47
 
-This is TP link router model MDR4300 - https://wiki.openwrt.org/toh/tp-link/tl-wdr4300
+This is TP link router model WDR4300 - https://wiki.openwrt.org/toh/tp-link/tl-wdr4300
 
 # Using
 
@@ -19,16 +19,17 @@ unzip package
 
 ...
 
+# Changelog
 
-# v0
+## v0
 
 It used some vendor system.
 
-# v1
+## v1
 
 It was flashed with OpenWRT.
 
-# v2 
+## v2 
 
 2017-12-28 moving to LEDE (to have modern toolkit).
 
