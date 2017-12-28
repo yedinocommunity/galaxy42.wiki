@@ -11,6 +11,8 @@ Cool services run by us and friends
 |installing|fe1 games2016|Matrix Junta|[TX1683](UserTX1683)|||||
 |planned|?|Matrix Meshnet|[Rfree](UserRfree)|||||
 
+More: on old web forum post - http://h.forum.meshnet.pl/viewtopic.php?f=14&t=39
+
 # Popular P2P networks
 
 P2P networks we run:
