@@ -93,5 +93,10 @@ Downloaded from:
 https://lede-project.org/toh/hwdata/tp-link/tp-link_tl-wdr4300
 
 
+#summary
+
+We can compile galaxy for mips and use it with debian based systems(tested on qemu).
+Compilation for lede-wrt is not working
+
 
 
