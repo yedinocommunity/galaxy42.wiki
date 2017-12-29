@@ -24,6 +24,13 @@ libboost_system1.62
 
 copy tunserver.elf(via ssh) -build for nanopi(search in wiki how to) and run on your raspberrypi
 
+#gitian compability
+
+bitcon 0.15.1 from 
+ https://bitcoincore.org/bin/bitcoin-core-0.15.1/bitcoin-0.15.1-aarch64-linux-gnu.tar.gz
+https://bitcoincore.org/bin/bitcoin-core-0.15.1/bitcoin-0.15.1-arm-linux-gnueabihf.tar.gz 
+was downloaded
+version arm-linux-gnueabi is worked, aarch64- not.
 
 
 
