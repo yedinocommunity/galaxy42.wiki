@@ -14,6 +14,11 @@ Works by hand on linux host as crosscompile.
 
 Todo make it in on-root in Gitian.
 
+# CMake/Build options
+
+Use fully static builds?  Probably no.
+
+There is PR https://github.com/yedino/galaxy42/pull/477  to make some things more dynamic: libc, ... - because - we need to remove -static, because can not build libcurl when libc is fully static, it must be dynamic (or we would need to make special libc and link that one statically but it seems more complicated).
 
 # CMake/Build options
 
