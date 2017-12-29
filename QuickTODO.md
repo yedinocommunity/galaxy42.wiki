@@ -8,6 +8,13 @@ Would work on Debian MIPS.
 
 Build it for LEDE, problem is with other libc.
 
+* Make CMake more friendly for Native/MSVC regarding libcurl (is there a ready FindCurl.cmake ?) because it creates some invalid entries without a dir (see video-2017-12-29)
+
+Gitian:
+
+* we should build release. maybe without tests. cmake -D.....   (modify ./do or it's flage)
+
+
 * Build ARM
 
 Works by hand on linux host as crosscompile.
