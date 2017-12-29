@@ -29,7 +29,7 @@ https://medium.com/openwrt-iot/lede-openwrt-setting-up-usb-storage-support-adec9
 
 and run a.out
 
-# installing new packages to sdk
+## installing new packages to sdk
 
 ./scripts/feeds update -a
 ./scripts/feeds install boost
@@ -37,6 +37,7 @@ and run a.out
 make menuconfig 
 make -j4 - to add and compile new packages to sdk
 
+## compiling galaxy
 compilling: running script
 
 #!bin/bash
@@ -68,7 +69,7 @@ but produce error:
 /home/michal/galaxy42/depends/backward-cpp/backward.hpp:23:25: fatal error: bits/signum.h: No such file or directory
 compilation terminated.
 
-problem is produced becoulse of using glibc
+problem is produced by using glibc (lede uses uClib or musl libc)
 
 
 # Changelog
