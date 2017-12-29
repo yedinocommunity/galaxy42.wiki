@@ -15,7 +15,28 @@ Works by hand on linux host as crosscompile.
 Todo make it in on-root in Gitian.
 
 
+# CMake/Build options
 
+* opt to disable netmodel
+* opt to disable backwards
+
+
+Add comment
+
+
+- URL="https://swupdate.openvpn.org/community/releases/openvpn-install-2.4.2-I601.exe"                                            
+  + URL="https://swupdate.openvpn.org/community/releases/openvpn-install-2.4.4-I601.exe"                                            
+    wget "$URL" -P "${SCRIPT_DIR}" --no-check-certificate || fail "Can not download $URL"                                           
+
+that we need to also then modify:
+
+
+
+  -       ExecWait "$INSTDIR\share\openvpn-install-2.4.2-I601.exe"                                                                  
+  -       Delete "$INSTDIR\share\openvpn-install-2.4.2-I601.exe"                                                                    
+  +       File "bin/noarch/openvpn-install-2.4.4-I601.exe"                                                                          
+  +       ExecWait "$INSTDIR\share\openvpn-install-2.4.4-I601.exe"                                                                  
+  +       Delete "$INSTDIR\share\openvpn-install-2.4.4-I601.exe"                                                                    
 
 
 
