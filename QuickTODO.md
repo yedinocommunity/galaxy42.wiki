@@ -43,3 +43,7 @@ that we need to also then modify:
 
 
 
+
+
+Add readme? cjdns code?  cjdns copied code from other devel? (test?)  net platform?
+
