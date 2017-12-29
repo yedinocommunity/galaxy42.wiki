@@ -29,9 +29,47 @@ https://medium.com/openwrt-iot/lede-openwrt-setting-up-usb-storage-support-adec9
 
 and run a.out
 
+# installing new packages to sdk
+
+./scripts/feeds update -a
+./scripts/feeds install boost
+
+make menuconfig 
+make -j4 - to add and compile new packages to sdk
+
+compilling: running script
+
+#!bin/bash
+
+TOOLCHAIN_PATH="/home/michal/lede/openwrt-sdk-ar71xx-generic_gcc-5.5.0_musl.Linux-x86_64/staging_dir/toolchain-mips_24kc_gcc-5.5.0_musl"
+TOOLCHAIN_ROOT_PATH="/home/michal/lede/openwrt-sdk-ar71xx-generic_gcc-5.5.0_musl.Linux-x86_64/staging_dir/target-mips_24kc_musl"
+export TOOLCHAIN_PATH
+
+export MIPS_CXX="$TOOLCHAIN_PATH/bin/mips-openwrt-linux-g++"
+export MIPS_C="$TOOLCHAIN_PATH/bin/mips-openwrt-linux-gcc"
+export MIPS_LIB="$TOOLCHAIN_ROOT_PATH/usr/lib"
+export MIPS_INCLUDE="$TOOLCHAIN_ROOT_PATH/usr/include"
+export MIPS_SODIUM_ROOT="$TOOLCHAIN_ROOT_PATH/usr/"
+
+echo $MIPS_LIB
+echo $MIPS_INCLUDE
+
+ls $MIPS_LIB
+ls $MIPS_INCLUDE
+
+cmake -DCMAKE_CXX_COMPILER=$MIPS_CXX -DCMAKE_C_COMPILER=$MIPS_C -DBOOST_ROOT=$MIPS_INCLUDE -DBOOST_LIBRARYDIR=$MIPS_LIB  -DSODIUM_ROOT_DIR=$MIPS_SODIUM_ROOT .
+#/home/michal/lede/openwrt-sdk-ar71xx-generic_gcc-5.5.0_musl.Linux-x86_64/staging_dir/toolchain-mips_24kc_gcc-5.5.0_musl/bin/mips-openwrt-linux-gcc
+
 #Running improper version of software with qemu:
 LD_LIBRARY_PATH=./ ./tunserver.elf
 (so files in this directory - for test usage)
+
+but produce error:
+/home/michal/galaxy42/depends/backward-cpp/backward.hpp:23:25: fatal error: bits/signum.h: No such file or directory
+compilation terminated.
+
+problem is produced becoulse of using glibc
+
 
 # Changelog
 
@@ -52,3 +90,7 @@ https://wiki.openwrt.org/doc/howto/generic.flashing.tftp
 
 Downloaded from:
 https://lede-project.org/toh/hwdata/tp-link/tp-link_tl-wdr4300
+
+
+
+
