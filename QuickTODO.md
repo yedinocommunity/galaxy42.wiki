@@ -14,10 +14,25 @@ Gitian:
 
 * we should build release. maybe without tests. cmake -D.....   (modify ./do or it's flage)
 
+Read https://github.com/yedino/galaxy42/blob/master_proposed/doc/build-gitian-dev.md
+
+* UT
+
+Connect Python RPC tests.
+
+* TUN class
+
+testing all errors?  windows functions error codes...?
 
 * Build ARM
 
 Works by hand on linux host as crosscompile.
+
+platform.hpp
+
+
+JSON float fix - setlocale - as used in bitcoin, same bitcoin PR; report bug. - https://github.com/yedino/galaxy42/pull/477/files
+
 
 Todo make it in on-root in Gitian.
 
