@@ -10,6 +10,8 @@ For reach program (and most scripts) do:
 ** needed: programs, network setup  (and test it)
 ** generated: what info, file format, file location  (and test it)
 
-
+* Test:
+** write computer (+version) - link to Wiki
+** follow Results/Hints from 
 
 
