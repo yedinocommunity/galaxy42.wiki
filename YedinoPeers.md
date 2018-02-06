@@ -1,4 +1,3 @@
-test
 # TestNodes of Galaxy42/Yedino public research network
 
 You can connect to this peers.
