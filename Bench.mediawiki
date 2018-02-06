@@ -11,7 +11,17 @@ For reach program (and most scripts) do:
 ** generated: what info, file format, file location  (and test it)
 
 * Test:
-** write computer (+version) - link to Wiki
-** follow Results/Hints from 
+** write computer name (+version) - link to Wiki
+** follow "Results/Hints" from [[NetworkSpeed]] - use O3, run irq, etc - and see below
+
+# Lab
+
+* Run (e.g. on [[CompHarry]])
+* * `sudo /home/CMD/ip-fiber`
+* * `sudo /home/CMD/ip-fiber-irq-loop`  (leave in background)
+* * `watch -d=permanent -n 1  cat /proc/interrupts`
+
+TODO-ANYONE archive this scripts^
+
 
 
