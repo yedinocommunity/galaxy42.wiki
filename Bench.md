@@ -1,14 +1,16 @@
 New Benchmarks (2018)
 
+# Document code
+
 For each program (and most scripts) do:
 
 * Document (in-code, and print to user)
 * * main goal, in 1 sentence
-* * what CODE-PATH is tested (eg: UDP read -> p2p verify -> e2e decrypt+verify -> TUN write)
 * * author, maintainer
-* * bench level: low-level / medium-level / high-level
 * * needed: programs, network setup  (and test it)
-* * generated: what info, file format, file location  (and test it)
+* * program results. For bench - what is generated: what info, file format, file location  (and test it)
+* * what CODE-PATH is tested (eg: UDP read -> p2p verify -> e2e decrypt+verify -> TUN write)
+* * bench level: low-level / medium-level / high-level
 
 * Test:
 * * write computer name (+version) - link to Wiki
