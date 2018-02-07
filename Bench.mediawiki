@@ -1,6 +1,6 @@
 New Benchmarks (2018)
 
-For reach program (and most scripts) do:
+For each program (and most scripts) do:
 
 * Document (in-code, and print to user)
 ** main goal, in 1 sentence
