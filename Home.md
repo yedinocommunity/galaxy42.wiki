@@ -1,4 +1,4 @@
-**Welcome** - to the galaxy42/yedino **research** community **wiki**!
+**Welcome** - to the galaxy42/yedino **research** community **wiki**!!
 
 **Unofficial** - this is run by open source community (NOT officially endorsed by Yedino). Regular users please instead use official version only: https://github.com/yedino/galaxy42 .
 
