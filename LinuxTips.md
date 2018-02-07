@@ -1,3 +1,11 @@
+
+# Cheat sheet
+
+```
+ps aux | grep tunserver
+ip a   ;   ip r 
+```
+
 # System ownership
 
 ## Reset root password
