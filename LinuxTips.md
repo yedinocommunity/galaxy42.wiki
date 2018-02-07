@@ -2,7 +2,7 @@ Here we note usable commands, tricks, on Linux - for general use and for Yedino.
 
 # Compiler
 
-See doc/hacking.md to set **compiler** and **ccache**, e.g. https://github.com/rfree-d/galaxy42/blob/dev/doc/hacking.md (search ccache), config your .bashrc.
+See doc/hacking.md to set **compiler** and **ccache**, e.g. https://github.com/rfree-d/galaxy42/blob/dev/doc/hacking.md (search ccache), config your [[.bashrc|https://github.com/yedinocommunity/galaxy42/wiki/Linux-.bashrc]].
 
 As result of ccache programs will build much faster even older versions and even after clean. Configure disk space allowed `ccache -M 2000M` for 2000Megabytes, build e.g. Yedino (`./do`), and
 with `ccache -s` see used space; `git clean -xdf` (**careful**, kills uncommitted files!), build again - much faster.
