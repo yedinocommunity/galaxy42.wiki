@@ -22,5 +22,6 @@ For reach program (and most scripts) do:
 * * `watch -d=permanent -n 1  cat /proc/interrupts`
 
 TODO-ANYONE archive this scripts^
+test edit
 
 
