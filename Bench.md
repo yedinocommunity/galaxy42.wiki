@@ -19,8 +19,8 @@ For each program (and most scripts) do:
 # Lab
 
 * Run (e.g. on [[CompHarry]])
-* * `sudo /home/CMD/ip-fiber`
-* * `sudo /home/CMD/ip-fiber-irq-loop`  (leave in background)
+* * `sudo /home/CMD/ip-fiber` (Download from [[Ip-fiber|https://github.com/neodr/ip-fiber]])
+* * `sudo /home/CMD/ip-fiber-irq-loop`  (leave in background) (Download from [[Ip-fiber|https://github.com/neodr/ip-fiber]])
 * * `watch -d=permanent -n 1  cat /proc/interrupts`
 
 TODO-ANYONE archive this scripts^
