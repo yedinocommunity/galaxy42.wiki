@@ -15,7 +15,7 @@ Create key (once per ID), configure git to use it (once per repo, or globally)
 * you can use --global to `git config --global ...` to set it as default for all repo not just current repo.
 
 For each commit:
-* use option **-S now**, `git commit -S ...`.
+* use option **-S** now, `git commit -S ...`.
 
 After downloading/switching to code from others, always check signatures now in log, like:
 * `git log --show-signature`
