@@ -21,6 +21,10 @@ After downloading/switching to code from others, always check signatures now in 
 * `git log --show-signature`
 * or we recommend using alias `GLOG` after configuring .bashrc as in https://github.com/rfree-d/galaxy42/blob/dev/doc/hacking.md (search there `GLOG`)
 
+Configuration git diff whitespace color:
+* ` git config color.diff.whitespace "red reverse"`
+* you can check this change in `config` in your local git folder `[your_git_folder]/.git`
+
 # Compiler
 
 See doc/hacking.md to set **compiler** and **ccache**, e.g. https://github.com/rfree-d/galaxy42/blob/dev/doc/hacking.md (search ccache), config your [[.bashrc|https://github.com/yedinocommunity/galaxy42/wiki/Linux-.bashrc]].
