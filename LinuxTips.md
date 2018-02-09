@@ -43,6 +43,20 @@ ip a   ;   ip r
 
 # System ownership
 
+## Software selection
+
+Software trust/preference from worst to best:
+
+* closed source, payable
+* closed source
+* open source
+* open source (and we build it)
+* OS (debian) official non-free repo, closed source (binary blobs - firmware, downloaders etc)
+* OS (debian) official non-free repo, but open source
+* OS (debian) official (free) backports
+* OS (debian) official (normal official repository)
+* gitian deterministic build (and we repeat it)
+
 ## Reset root password
 
 * While booting up, in GRUB boot selection use key "e" or other to EDIT an entry,  
