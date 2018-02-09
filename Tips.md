@@ -1,4 +1,16 @@
-Here we note usable commands, tricks, on Linux - for general use and for Yedino.
+Here we note various Tips for using programs, using OS (incl. Linux) - for Yedino and for general use.
+
+# C++ Standard
+
+In Yedino we use C++14;
+Check language and functions in:
+
+* https://timsong-cpp.github.io/cppwp/n4140/ - C++14 draft
+* "ISO/IEC 14882" - "Reference number ISO/IEC 14882:2014(E)" C++14 official (use newest edit/release)
+* http://www.cplusplus.com/reference/
+* http://en.cppreference.com
+
+Also interesting: http://eel.is/c++draft/ (but this is OTHER VERSION, e.g. C++17/20).
 
 # Using GIT
 
