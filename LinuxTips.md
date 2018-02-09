@@ -47,11 +47,12 @@ ip a   ;   ip r
 
 Software trust/preference from worst to best:
 
+* anything from Adobe
 * closed source, payable
 * closed source
+* OS (debian) official non-free repo, closed source (binary blobs - firmware, downloaders of binary, etc)
 * open source
 * open source (and we build it)
-* OS (debian) official non-free repo, closed source (binary blobs - firmware, downloaders etc)
 * OS (debian) official non-free repo, but open source
 * OS (debian) official (free) backports
 * OS (debian) official (normal official repository)
