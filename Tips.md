@@ -20,7 +20,7 @@ Preferences:
 
 ```
 Enable Auto Away = no
-Idle Time Limit = 600
+Idle Time Limit = 600000   (since this seems to be in milliseconds for some reason...)
 
 Notifications -> on
 (duratin) -> 900
