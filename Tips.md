@@ -12,6 +12,25 @@ Check language and functions in:
 
 Also interesting: http://eel.is/c++draft/ (but this is OTHER VERSION, e.g. C++17/20).
 
+# Communication
+
+## Rocketchat
+
+Preferences:
+
+```
+Enable Auto Away = no
+Idle Time Limit = 600
+
+Notifications -> on
+(duratin) -> 900
+
+sound...
+notication in room -> Door
+Notification new message -> Highbell
+volume 100
+```
+
 # Using GIT
 
 ## Use Git PGP signature
