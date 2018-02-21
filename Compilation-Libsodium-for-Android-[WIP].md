@@ -17,7 +17,7 @@
 ## In QT
 ### if you have problem `undefined reference to 'std::logic_error::logic_error(char const*)'` 
 * in **QT** in *.pro file add line:
-`LIBS += -L/(NDK_ROOT)/sources/cxx-stl/llvm-libc++/libs/armeabi-v7a -lc++  /*example for armeabi-v7a*/`
+`LIBS += -L/(NDK_ROOT)/sources/cxx-stl/llvm-libc++/libs/armeabi-v7a -lc++_shared  /*example for armeabi-v7a*/`
 
 ### if you have problem with run apk, propably miss **libc++_shared.so**:
 (you can check problem in `./adb logcat`)
