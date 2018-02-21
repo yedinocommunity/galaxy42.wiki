@@ -1,7 +1,7 @@
 # Compilation
 * Go to https://github.com/moritz-wundke/Boost-for-Android and go step by step.
-* If use QT, you have other including process:
-* * open .pro file
+* If use **QT**, you have other including process:
+* * open *.pro file
 * * add 
 ```
 android:
