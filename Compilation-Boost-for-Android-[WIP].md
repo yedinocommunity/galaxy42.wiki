@@ -2,7 +2,7 @@
 * Go to https://github.com/moritz-wundke/Boost-for-Android and go step by step.
 * If use **QT**, you have other including process:
 * * open *.pro file
-* * add 
+* * add next lines:
 ```
 android:
 {
@@ -17,7 +17,7 @@ android:
 # Problems
 ### if you have problem `undefined reference to 'std::logic_error::logic_error(char const*)'` 
 * you must add line to above script:
-`LIBS += -L/(NDK_ROOT)/sources/cxx-stl/llvm-libc++/libs/armeabi-v7a -lc++  /*example for armeabi-v7a*/`
+`LIBS += -L/(NDK_ROOT)/sources/cxx-stl/llvm-libc++/libs/armeabi-v7a -lc++_shared  /*example for armeabi-v7a*/`
 
 ### if you have problem with run apk, propably miss **libc++_shared.so**:
 (you can check problem in `./adb logcat`)
