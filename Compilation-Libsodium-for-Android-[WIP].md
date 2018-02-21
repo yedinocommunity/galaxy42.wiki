@@ -11,7 +11,7 @@
 ### with compilation (Propably you dont have set compilator in android-armv7-a.sh)
 (Example for android-armv7-a)
 * Open **dist-build/android-armv7-a.sh** in editor e.g `vim dist-build/android-armv7-a.sh`
-* Add compiler compatible with the version (You find this in (NDK_ROOT/toolchains)) e.g `CC="arm-linux-androideabi-gcc"`
+* Add compiler compatible with the version (You find this in (NDK_ROOT)/toolchains) e.g `CC="arm-linux-androideabi-gcc"`
 * Edit file **HOST_COMPILER** e.g `HOST_COMPILER=arm-linux-androideabi` as above
 * Now you can run `./dist-build/android-armv7-a.sh`
 ## In QT
