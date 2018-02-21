@@ -20,4 +20,5 @@
 `LIBS += -L/(NDK_ROOT)/sources/cxx-stl/llvm-libc++/libs/armeabi-v7a -lc++  /*example for armeabi-v7a*/`
 
 ### if you have problem with run apk, propably miss **libc++_shared.so**:
+(you can check problem in `./adb logcat`)
 * in **QT** in *.pro file add line: `ANDROID_EXTRA_LIBS *= (NDK_ROOT)/sources/cxx-stl/llvm-libc++/libs/armeabi-v7a/libc++_shared.so  /*example for armeabi-v7a*/` 
