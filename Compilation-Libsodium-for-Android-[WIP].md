@@ -16,7 +16,7 @@
 * Now you can run `./dist-build/android-armv7-a.sh`
 ## In QT
 ### if you have problem `undefined reference to 'std::logic_error::logic_error(char const*)'` 
-* you must add line to above script:
+* in **QT** in *.pro file add line:
 `LIBS += -L/(NDK_ROOT)/sources/cxx-stl/llvm-libc++/libs/armeabi-v7a -lc++  /*example for armeabi-v7a*/`
 
 ### if you have problem with run apk, propably miss **libc++_shared.so**:
