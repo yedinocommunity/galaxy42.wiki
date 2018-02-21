@@ -1,3 +1,4 @@
+# Compilation
 * Go to https://github.com/moritz-wundke/Boost-for-Android and go step by step.
 * If use QT, you have other including process:
 * * open .pro file
@@ -13,10 +14,10 @@ android:
     }
 }
 ```
-* * if you have problem `undefined reference to 'std::logic_error::logic_error(char const*)'` you must add line to above script:
+# Problems
+### if you have problem `undefined reference to 'std::logic_error::logic_error(char const*)'` 
+* you must add line to above script:
 `LIBS += -L/(NDK_ROOT)/sources/cxx-stl/llvm-libc++/libs/armeabi-v7a -lc++  /*example for armeabi-v7a*/`
 
-* if you have problem with run apk, maybe you must copy **libc++_shared.so** to folder with apk on device with Android(you must have connected device to PC(developer mode) or emulator must be run):
-* * Use `./adb` (you find this in android_sdk_folder/platform-tools)
-* * Run with `/adb push (YOUR_BOOST_ANDROID_FOLDER)/sources/cxx-stl/llvm-libc++/libs/armeabi-v7a/libc++_shared.so /data/data/org.qtproject.example.(Application_Name)/lib
-`
+### if you have problem with run apk, propably miss **libc++_shared.so**:
+* in **QT** in *.pro file add line: `ANDROID_EXTRA_LIBS *= (NDK_ROOT)/sources/cxx-stl/llvm-libc++/libs/armeabi-v7a/libc++_shared.so  /*example for armeabi-v7a*/`
