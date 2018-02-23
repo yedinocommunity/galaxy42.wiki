@@ -108,3 +108,16 @@ and boot that (e.g. key F10).
 
 * Do a `sync` and then reboot, e.g. with `reboot` or ctrl+alt+del. It might hang at very end, it's ok. (reboot e.g. SysRq+S,U,B reboot).
 
+## Record desktop
+
+run gtk-recordmydesktop
+
+set Video Quality
+
+click on Advanced button
+
+check Performance -> Encode On the Fly
+
+click on Select Window button
+
+click Record button
