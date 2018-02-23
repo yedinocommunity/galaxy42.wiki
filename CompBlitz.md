@@ -8,14 +8,15 @@ Hp ProLiant Dl580 Gen7 server
 
 Test: Build Galaxy:
 
-```export THREADS=4____ ; ccache -C ; rm -rf testtask ; git clone --branch=v0.3.3a https://github.com/yedino/galaxy42 testtask && cd testtask && time ./do ; echo "compiler=$CC" ;```  
+Edit THREADS and CC/CXX/CPP env variables and run:
+```export THREADS=4____ ; ccache -C ; rm -rf testtask ; git clone --branch=v0.3.3a https://github.com/yedino/galaxy42 testtask && cd testtask && time ./do ; echo "compiler=$CC" ; $CC --version  ;```  
 Setup this test by first clonning same repo/tag, and doing ./install as root.  
 Write down THREADS used, and compiler used.  
 
 Task      |Detail|Threads| Computer Host | Guest VM | Time |
 |---------|------|-------|---------------|-------------------|------|
-|Build Galaxy|gcc|48??| CompBlitz, Debian 10 | (on host)  | ??? seconds |
-|Build Galaxy|gcc|48??| CompBlitz, Debian 10 | VM Debian 10 | ??? seconds |
-|Build Galaxy|clang|6| CompWiedz-v1, Windows | CompWDeb9, Debian 9 | ??? seconds |
-|Build Galaxy|clang|4| CompFenix, Debian 9 | Game2016, Debian 9 | ??? second |
-|Build Galaxy|clang|4| CompWolf, Debian 9 | (on host) | ??? second |
+|Build Galaxy|gcc v??|48??| CompBlitz, Debian 10 | (on host)  | ??? seconds |
+|Build Galaxy|gcc v??|48??| CompBlitz, Debian 10 | VM Debian 10 | ??? seconds |
+|Build Galaxy|clang 3.8|6| CompWiedz-v1, Windows | CompWDeb9, Debian 9 | 244 seconds |
+|Build Galaxy|clang v??|4| CompFenix, Debian 9 | Game2016, Debian 9 | ??? second |
+|Build Galaxy|clang v??|4| CompWolf, Debian 9 | (on host) | ??? second |
