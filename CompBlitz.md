@@ -15,7 +15,7 @@ Write down THREADS used, and compiler used.
 
 Task      |Detail|Threads| Computer Host | Guest VM | Time |
 |---------|------|-------|---------------|-------------------|------|
-|Build Galaxy|gcc v7.3|48??| CompBlitz, Debian 10 | (on host)  | 48.7 seconds |
+|Build Galaxy|gcc v7.3|48| CompBlitz, Debian 10 | (on host)  | 48.7 seconds |
 |Build Galaxy|gcc v7.3|32| CompBlitz, Debian 10 | VM Debian 10 | 310 seconds |
 |Build Galaxy|gcc v7.3|32| CompBlitz, Debian 10 | (on host)| 63 seconds |
 |Build Galaxy|clang 3.8|6| CompWiedz-v1, Windows | CompWDeb9, Debian 9 | 244 seconds |
