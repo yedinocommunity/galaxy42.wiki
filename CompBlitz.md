@@ -18,6 +18,7 @@ Task      |Detail|Threads| Computer Host | Guest VM | Time |
 |Build Galaxy|gcc v7.3|48| CompBlitz, Debian 10 | (on host)  | 48.7 seconds |
 |Build Galaxy|gcc v7.3|32| CompBlitz, Debian 10 | VM Debian 10 | 310 seconds |
 |Build Galaxy|gcc v7.3|32| CompBlitz, Debian 10 | (on host)| 63 seconds |
+|Build Galaxy|gcc v7.3|24| CompBlitz, Debian 10 | qemu Debian| 63 seconds |
 |Build Galaxy|clang 3.8|6| CompWiedz-v1, Windows | CompWDeb9, Debian 9 | 244 seconds |
 |Build Galaxy|gcc v6.3.0|8| CompFenix, Debian 9 | Game2016, Debian 9 | 316 second |
 |Build Galaxy|clang v3.8.1|4| CompWolf, Debian 9 | (on host) | 351 second |
