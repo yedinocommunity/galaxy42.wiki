@@ -16,31 +16,40 @@ If you want to use a release source, use this:
 (Verify the release name on Github.)
 
 
-2. Go to openwrt directory
+
+
+2. Download Galaxy packages:
+
+`git clone https://github.com/sdf5/OpenWrt-packages packages`
+
+
+
+
+3. Go to openwrt directory
 
 `cd openwrt/`
 
 
 
-3. Update feeds:
+
+4. Update feeds:
 
 `./scripts/feeds update -a`
 
 
 
-4. Download Galaxy packages from [packages](https://github.com/sdf5/OpenWrt-packages.git)
-
-
 
 5. Copy Galaxy packages to feeds
 
-`cp path/to/downloaded/packages/* feeds/packages/libs/ -r`
+`cp ../packages/* feeds/packages/libs/ -r`
+
 
 
 
 6. Update feeds:
 
 `./scripts/feeds update -a`
+
 
 
 
@@ -69,9 +78,12 @@ If you want to use a release source, use this:
  and save config
 
 
+
+
 10. download sources (optional to download before build)
 
 `make download`
+
 
 
 
