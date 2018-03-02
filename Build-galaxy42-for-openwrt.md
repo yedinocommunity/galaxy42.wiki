@@ -72,8 +72,8 @@ If you want to use a release source, use this:
 * check "Galaxy42"
 * check "LuCI/Collections/luci" (optional for GUI)
 * check "Utilities/schadow-utils" (optional for add user)
-* check "Utilities/shells/bash"
-* check "Administration/sudo"
+* check "Utilities/shells/bash" (optional)
+* check "Administration/sudo" (optional)
 
  and save config
 
