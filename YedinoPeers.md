@@ -12,9 +12,13 @@ You can connect to this peers.
 
 # Oldnet fd43
 
+|Owner|Peer reference/invite|Info|
+|-----|---------------------|----|
 |[[UserMeshnetpl]] [Mars](http://mars.meshnet.pl)|--peer 172.86.120.144:9042-fd43:33bd:7af8:2214:8bf2:1d71:504e:1665|DNS [yold.]mars.meshnet.pl
 
 # Testnet fd44
 
+|Owner|Peer reference/invite|Info|
+|-----|---------------------|----|
 
 
