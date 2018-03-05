@@ -8,19 +8,18 @@ Ports
 
 Current:
 
-|Item|Proto|mainnet|oldnet|testnet|
-|-|-|-|-|-|
-|For P2P wire|TCP|9042|9043|?|
-|For RPC|TCP|42000|42001|?|
+|Item        |Proto  |mainnet port|oldnet port|testnet port|
+|------------|-----|-------|------|-------|
+|For P2P wire|TCP  |   9042|  9043|   9041|
+|For RPC     |TCP  |  42000| 42001|  42002|
 
 Proposed:
 
+|Item        |Proto  |mainnet port|oldnet port|testnet port|
+|------------|-------|-------|------|-------|
+|For P2P wire|TCP/UDP|   9042|  9043|   9044|
+|For RPC     |TCP    |   9142|  9143|   9144|
 
-|Item|Proto|mainnet|oldnet|testnet|
-|-|-|-|-|-|
-|For P2P wire|TCP|9042|9142|9242|
-|For P2P wire|UDP|9042|9142|9242|
-|For RPC|TCP|9043|9143|9243|
 
 Using oldnet:
 
