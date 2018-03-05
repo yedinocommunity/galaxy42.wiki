@@ -4,7 +4,7 @@ Summary of main data and names:
 * oldnet - stable version, fd43/16
 * testnet - experiments, fd44/16
 
-Ports
+Ports (watch out for taken ports when editing this ideas - see [[https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers]])
 
 Current:
 
