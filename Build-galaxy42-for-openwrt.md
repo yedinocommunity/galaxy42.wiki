@@ -153,7 +153,7 @@ And then add a line allowing your user, under comment "## User privilege specifi
 
 6. Run galaxy
 
-'/usr/bin/tunserver.elf'
+sudo '/usr/bin/tunserver.elf'
 
 
 
