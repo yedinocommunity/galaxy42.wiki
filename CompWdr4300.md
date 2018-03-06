@@ -5,7 +5,7 @@ This is TP link router model WDR4300 - https://wiki.openwrt.org/toh/tp-link/tl-w
 
 # Using
 
-We now run LEDE (OpenWrt fork) firmware, and we run our program on it (in progress).
+We now run LEDE (OpenWrt fork) firmware, and we run our program on it (see - [[Build_openwrt]] guide).
 
 First install LEDE (see below).
 
