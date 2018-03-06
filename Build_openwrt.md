@@ -1,3 +1,6 @@
+
+Yedino/Galaxy42 should work on OpenWrt/LEDE platform, tested on CompWdr4300.
+
 # Build galaxy
 
 1. Checking out source
