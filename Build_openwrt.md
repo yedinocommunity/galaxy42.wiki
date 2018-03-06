@@ -23,7 +23,10 @@ If you want to use a release source, use this:
 
 2. Download Galaxy packages:
 
+**update** this URL in future will be https://github.com/yedino/OpenWrt-packages
+
 `git clone https://github.com/sdf5/OpenWrt-packages packages`
+
 
 
 
