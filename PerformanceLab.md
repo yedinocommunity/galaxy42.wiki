@@ -7,6 +7,8 @@ This is the main article (as of 2018-03) superseding e.g. [[NetworkSpeed]] - and
 
 ## Sender -> Wire
 
+This test is run from `./menu ball`
+
 * automated
 * * on remote machine you setup UDP sender in remote mode, e.g. `sudo nice -n -18 ./asio_send_block remote 192.168.1.100 9011  0.0.0.0  $((60*24*10)) SOME_PASSWORD_HERE`
 * * on the test machine that will receive data, run python `test_speed_packet_size.py`
