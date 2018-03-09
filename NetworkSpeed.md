@@ -1,3 +1,7 @@
+# 🚚 Old article
+
+This is old - for updates see [[PerformanceLab]] instead.
+
 # Goal/TODO
 
 Measure network speed on each step of data processing, using various tools and tiny example programs,
