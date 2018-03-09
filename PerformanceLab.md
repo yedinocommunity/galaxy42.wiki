@@ -3,6 +3,7 @@ Here are methods to run some (half-)automated tests for performance.
 # 🚚 Main article 
 
 This is the main article (as of 2018-03) superseding e.g. [[NetworkSpeed]] - and  [[NetworkSpeedLoUdp]] | [[NetworkSpeed10Gb]] | [[NetworkSpeedThreads]] | [[NetworkSpeedCrypto]] - etc.
+(though still this older articles might contain more details, we'll consolidate knowledge from them here).
 
 ## Sender -> Wire
 
