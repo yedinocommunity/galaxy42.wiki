@@ -1,3 +1,7 @@
+# 🚚 Old article
+
+This is old - for updates see [[PerformanceLab]] instead.
+
 This tests - part of [[NetworkSpeed]] - aim to find optimal speed of: **localhost UDP transfer** on given platforms.
 
 # Tests: lo-lo C-socket vs Netmodel (as now/instead blocking/with O3)
