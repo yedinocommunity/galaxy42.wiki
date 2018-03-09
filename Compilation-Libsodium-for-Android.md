@@ -1,3 +1,5 @@
+[WIP] work in progress.
+
 # Compilation
 (Example for android-armv7-a)
 * Download **libsodium** `git clone https://github.com/jedisct1/libsodium.git`
