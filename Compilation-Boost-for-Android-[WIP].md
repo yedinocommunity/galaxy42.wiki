@@ -5,8 +5,8 @@
 * * add next lines:
 ```
 
-    INCLUDEPATH += (YOUR_FOLDER)/Boost-for-Android/build/out/armeabi-v7a/include/boost-1_66/
-    LIBS += -L/(YOUR_BOOST_ANDROID_FOLDER)/build/out/armeabi-v7a/lib -lboost_system-clang-mt-a32-1_66 /*(this name can be other, you must check)*/
+INCLUDEPATH += (YOUR_FOLDER)/Boost-for-Android/build/out/armeabi-v7a/include/boost-1_66/
+LIBS += -L/(YOUR_BOOST_ANDROID_FOLDER)/build/out/armeabi-v7a/lib -lboost_system-clang-mt-a32-1_66 /*(this name can be other, you must check)*/
 
 ```
 # Problems
