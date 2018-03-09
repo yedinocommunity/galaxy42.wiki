@@ -1,12 +1,21 @@
+
+# If you are linked here
+
+You should be linked to this page: 
+* from tests long name like `Dragon_20171024_122030` - so that you can read about this tests format.
+* or from short test names like `YT1` so that you can find them in the **table below**
+
+# Info
+
 We number some tests like:
 
-`Dragon_20171024_122030`
+`Dragon_20171024_122030` or `Dragon_20171024_122030_rfree`
 
 format is
 
-`Computer_YYMMDD_HHMMSS`
+`Computer_YYMMDD_HHMMSS` or `Computer_YYMMDD_HHMMSS_author`
 
-# aliased
+# aliased - table of aliases
 
 Some tests have shorter names, this list here is the list of them (should be assigned here, ofc it's centralized).
 
