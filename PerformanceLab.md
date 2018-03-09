@@ -1,5 +1,9 @@
 Here are methods to run some (half-)automated tests for performance.
 
+# 🚚 Main article 
+
+This is the main article (as of 2018-03) superseding e.g. [[NetworkSpeed]] - and  [[NetworkSpeedLoUdp]] | [[NetworkSpeed10Gb]] | [[NetworkSpeedThreads]] | [[NetworkSpeedCrypto]] - etc.
+
 ## Sender -> Wire
 
 * automated
