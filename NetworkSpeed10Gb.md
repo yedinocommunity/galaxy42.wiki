@@ -1,3 +1,9 @@
+# 🚚 Old article
+
+This is old - for updates see [[PerformanceLab]] instead.
+
+# Testing
+
 Testing MTU 9000 on LAN cards;
 Using setup [[TestNetwork10gNet1]] (pair of 10 Gbit direct fiber, times ×2 sockets in each computer).
 
