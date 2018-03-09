@@ -1,3 +1,5 @@
+[WIP] work in progress.
+
 # Compilation
 * Go to https://github.com/moritz-wundke/Boost-for-Android and go step by step.
 * If use **QT**, you have other including process:
