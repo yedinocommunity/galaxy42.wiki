@@ -6,6 +6,35 @@ As if some limiting factor applies to both modules on card.
 
 # Tests on Blitz 4 modules
 
+## Attempts to improve
+
+### IRQ affinity of driver
+
+Previous tests used for example (also used other setting with 4 cores AFAIR, maybe before irqbalance)
+
+```
+for i in $(seq 59 75) ; do cat /proc/irq/$i/smp_affinity ; done
+0000,00000000,10000000
+0000,00000000,00000020
+0000,00000000,00000008
+0000,00000000,04000000
+0000,00000000,01000000
+0000,00000000,04000000
+0000,00000000,00000020
+0000,00000000,00000008
+cat: /proc/irq/67/smp_affinity: No such file or directory
+0000,00000000,00000010
+0000,00000000,01000000
+0000,00000000,00000002
+0000,00000000,20000000
+0000,00000000,00000020
+0000,00000000,00000008
+0000,00000000,04000000
+0000,00000000,10000000
+```
+
+
+
 ## Tests on both cards in fast PCIe
 
 Same as below, just changed cards:
