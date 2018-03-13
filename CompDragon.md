@@ -1,6 +1,10 @@
 
 # Hardware/Software
 
+## v2
+
+2018.01 (around) - patch to SPECTRE/MELTDOWN was applied; Possible performance loss.
+
 ## v1
 
 ```
@@ -47,6 +51,3 @@ Machine (12GB)
         Net L#8 "eth1"
 ```
 
-## v2
-
-2018.01 (around) - patch to SPECTRE/MELTDOWN was applied; Possible performance loss.
