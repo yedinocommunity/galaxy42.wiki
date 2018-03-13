@@ -4,3 +4,4 @@ When sending through 10 Gbps card like [[TestDevicesNX3031_HP]], UDP 8972 (MTU 9
 
 As if some limiting factor applies to both modules on card.
 
+|Sending processes|card0mod0|card0mod1|card1mod0|card1mod1|
