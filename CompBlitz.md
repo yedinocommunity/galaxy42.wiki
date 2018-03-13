@@ -6,6 +6,10 @@ Hp ProLiant Dl580 Gen7 server
 
 Since around 2018.02.01
 
+# Used in tests
+
+Used in interesting tests, including: [[effect-multi-module-slowdown]] | [[effect-multi-process-send-blocking]]
+
 # Hardware/Software
 
 ## v1
