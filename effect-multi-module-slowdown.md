@@ -29,8 +29,42 @@ No irqbalance, no optimizations on sender.
 |x6 x6 x6 x6                    |  2.0  | 2.0   | 2.6   | 2.6   | partially slow PCIe    |
 |x6 x6 x6 x6                    |  2.0  | 2.0   | 2.6   | 2.6   | with irqbalance (no change)   |
 
+## Tests on both cards in fast PCIe
 
+Same as above, just changed cards:
+
+* modA is card **ens9f0** [[NX3031-2|TestDevicesNX3031_HP]](in PCIe **slot 4**) on [[CompBlitz]] with ip 192.168.113.200 that goes into [[CompHarry]] ip .32 [[NX3031-1|TestDevicesNX3031_HP]]
+* modB is card **ens9f1** [[NX3031-2|TestDevicesNX3031_HP]](in PCIe **slot 4**) on [[CompBlitz]] with ip 192.168.114.200 that goes into [[CompHarry]] ip .32 [[NX3031-1|TestDevicesNX3031_HP]]
+* modC is card ens11f0 [[NX3031-3|TestDevicesNX3031_HP]](in PCIe slot 6) on [[CompBlitz]] with ip 192.168.120.200 that goes into [[CompDragon]] ip .16 [[NX3031-4|TestDevicesNX3031_HP]]
+* modD is card ens11f1 [[NX3031-3|TestDevicesNX3031_HP]](in PCIe slot 6) on [[CompBlitz]] with ip 192.168.121.200 that goes into [[CompDragon]] ip .16 [[NX3031-4|TestDevicesNX3031_HP]]
+
+|Sending processes to given card| modA  | modB  | modC  | modD  |notes|
+|-------------------------------|-------|-------|-------|-------|-----|
+|x6 x0 x0 x0                    | 6.6   |       |       |       |     |
+|x6 x6 x0 x0                    | 3.3   | 3.3   |       |       | Second module of given part: -50% speed |
+|x0 x0 x6 x6                    |       |       |  3.3  | 3.3   |     |
+|x6 x0 x6 x0                    | 5.3   |       |  5.3  |       | Second card, just 1 module per card: -20% speed |
+|x6 x6 x6 x6                    | 2.85  | 2.85  |  2.85 |  2.85 |     |
 |x0 x0 x0 x0                    |       |       |       |       |     |
+
+
+
+```
+6: ens11f0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9000 qdisc pfifo_fast state UP group default qlen 1000
+    inet 192.168.120.200/32 scope global ens11f0
+--
+7: ens11f1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9000 qdisc pfifo_fast state UP group default qlen 1000
+    inet 192.168.121.200/32 scope global ens11f1
+--
+8: ens9f0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9000 qdisc pfifo_fast state UP group default qlen 1000
+    inet 192.168.113.200/32 scope global ens9f0
+--
+9: ens9f1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9000 qdisc pfifo_fast state UP group default qlen 1000
+    inet 192.168.114.200/32 scope global ens9f1
+```
+
+
+
 
 
 
