@@ -1,5 +1,9 @@
 # Hardware/Software
 
+## v2
+
+2018.01 (around) - patch to SPECTRE/MELTDOWN was applied; Possible performance loss.
+
 ## v1
 
 (normally on Linux Debian 8)
@@ -121,3 +125,4 @@ Memory Device
 	Rank: Unknown
 	Configured Clock Speed: 533 MHz
 ```
+
