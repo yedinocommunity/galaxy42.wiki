@@ -24,6 +24,8 @@ This is the main article (as of 2018-03) superseding e.g. [[NetworkSpeed]] - and
 
 [[effect-multi-process-send-blocking]]: When sending through 10 Gbps card like [[NX3031|TestDevicesNX3031_HP]], UDP 8972 (MTU 9000), from 1-thread program ([[asio_send_block]] git=b39804e) then to get max performance, you need to run more then 1 instance of the program. E.g. speeds for increasing number of processes: 
 
+[[effect-multi-module-slowdown]]: When sending through 10 Gbps card like [[NX3031|TestDevicesNX3031_HP]], UDP 8972 (MTU 9000), then if we send through 2 modules instead of 1 module, then the total summarized speed across modules does not increase much.
+
 
 #### Testing now
 
