@@ -20,6 +20,8 @@ So, optimal speed here is achieved at 3 processes.
 Tests (on 2018-03-13) : [[CompBlitz]] sends using ([[asio_send_block]] git=d7cd9c) to [[CompDragon]] (testing incomming speed via `glances`).
 We observe speed on sender using `glances`.
 
+Optimize: none besides MTU=9000 (no IRQ settings, no other special settings).
+
 Command on Blitz: `./asio_send_block 192.168.113.16 9000 999000 foo 8972 -1` (and identical command for more other instances, just running in other shells).
 
 |Processes|Sending speed on Harry|Receiving speed on Dragon on the card|remarks|
