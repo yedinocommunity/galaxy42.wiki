@@ -6,32 +6,9 @@ As if some limiting factor applies to both modules on card.
 
 # Tests on Blitz 4 modules
 
-## Test from slower PCIe
-
-Tested (on 2018-03-13) sending from [[CompBlitz]] to [[CompDragon]] on 192.168.200.16 and .201.16 , and to [[CompHarry] on 192.168.113.32 and .114.32,
-sending via multiple processes of [[asio_send_block]] as of git=d7cd9 ; testing speed in glances (usually same on sender and receiver, noted if otherwise).
-
-No irqbalance, no optimizations on sender.
-
-* modA is card ens7f0 [[NX3031-2|TestDevicesNX3031_HP]](in [[PCIe slot 2|CompBlitz#slots-expansions]]!) on [[CompBlitz]] with ip 192.168.113.200 that goes into [[CompHarry]] ip .32 [[NX3031-1|TestDevicesNX3031_HP]]
-* modB is card ens7f1 [[NX3031-2|TestDevicesNX3031_HP]](in PCIe slot 2!) on [[CompBlitz]] with ip 192.168.114.200 that goes into [[CompHarry]] ip .32 [[NX3031-1|TestDevicesNX3031_HP]]
-* modC is card ens11f0 [[NX3031-3|TestDevicesNX3031_HP]](in PCIe slot 6) on [[CompBlitz]] with ip 192.168.120.200 that goes into [[CompDragon]] ip .16 [[NX3031-4|TestDevicesNX3031_HP]]
-* modD is card ens11f1 [[NX3031-3|TestDevicesNX3031_HP]](in PCIe slot 6) on [[CompBlitz]] with ip 192.168.121.200 that goes into [[CompDragon]] ip .16 [[NX3031-4|TestDevicesNX3031_HP]]
-
-|Sending processes to given card| modA  | modB  | modC  | modD  |notes|
-|-------------------------------|-------|-------|-------|-------|-----|
-|x6 x0 x0 x0                    |  5.2  |       |       |       | slow PCIe x4  |
-|x0 x6 x0 x0                    |       | 5.2   |       |       | slow PCIe x4  |
-|x0 x0 x6 x0                    |       |       | 6.5   |       |     |
-|x0 x0 x0 x6                    |       |       |       | 6.5   |     |
-|x6 x6 x0 x0                    |  2.55 | 2.55  |       |       | slow PCIe x4  |
-|x6 x0 x6 x0                    |  3.0  |       | 3.6   |       | partially slow PCIe |
-|x6 x6 x6 x6                    |  2.0  | 2.0   | 2.6   | 2.6   | partially slow PCIe    |
-|x6 x6 x6 x6                    |  2.0  | 2.0   | 2.6   | 2.6   | with irqbalance (no change)   |
-
 ## Tests on both cards in fast PCIe
 
-Same as above, just changed cards:
+Same as below, just changed cards:
 
 * modA is card **ens9f0** [[NX3031-2|TestDevicesNX3031_HP]](in PCIe **slot 4**) on [[CompBlitz]] with ip 192.168.113.200 that goes into [[CompHarry]] ip .32 [[NX3031-1|TestDevicesNX3031_HP]]
 * modB is card **ens9f1** [[NX3031-2|TestDevicesNX3031_HP]](in PCIe **slot 4**) on [[CompBlitz]] with ip 192.168.114.200 that goes into [[CompHarry]] ip .32 [[NX3031-1|TestDevicesNX3031_HP]]
@@ -45,7 +22,8 @@ Same as above, just changed cards:
 |x0 x0 x6 x6                    |       |       |  3.3  | 3.3   |     |
 |x6 x0 x6 x0                    | 5.3   |       |  5.3  |       | Second card, just 1 module per card: -20% speed |
 |x6 x6 x6 x6                    | 2.85  | 2.85  |  2.85 |  2.85 |     |
-|x12 x12 x12 x12                    | 2.97  | 2.97  |  2.97 |  2.97 |     |
+|x12 x12 x12 x12                | 2.97  | 2.97  |  2.97 |  2.97 |     |
+|x20 x20 x20 x20                | 3.05  | 3.05  |  3.05 |  3.05 |     |
 |x0 x0 x0 x0                    |       |       |       |       |     |
 
 
@@ -63,6 +41,31 @@ Same as above, just changed cards:
 9: ens9f1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9000 qdisc pfifo_fast state UP group default qlen 1000
     inet 192.168.114.200/32 scope global ens9f1
 ```
+
+## Test from slower PCIe
+
+Deprecated (was using 1 card in wrong, slower PCIe).
+
+Tested (on 2018-03-13) sending from [[CompBlitz]] to [[CompDragon]] on 192.168.200.16 and .201.16 , and to [[CompHarry] on 192.168.113.32 and .114.32,
+sending via multiple processes of [[asio_send_block]] as of git=d7cd9 ; testing speed in glances (usually same on sender and receiver, noted if otherwise).
+
+No optimizations on sender. Irqbalance seems to have no effect. No other IRQ setup.
+
+* modA is card ens7f0 [[NX3031-2|TestDevicesNX3031_HP]](in [[PCIe slot 2|CompBlitz#slots-expansions]]!) on [[CompBlitz]] with ip 192.168.113.200 that goes into [[CompHarry]] ip .32 [[NX3031-1|TestDevicesNX3031_HP]]
+* modB is card ens7f1 [[NX3031-2|TestDevicesNX3031_HP]](in PCIe slot 2!) on [[CompBlitz]] with ip 192.168.114.200 that goes into [[CompHarry]] ip .32 [[NX3031-1|TestDevicesNX3031_HP]]
+* modC is card ens11f0 [[NX3031-3|TestDevicesNX3031_HP]](in PCIe slot 6) on [[CompBlitz]] with ip 192.168.120.200 that goes into [[CompDragon]] ip .16 [[NX3031-4|TestDevicesNX3031_HP]]
+* modD is card ens11f1 [[NX3031-3|TestDevicesNX3031_HP]](in PCIe slot 6) on [[CompBlitz]] with ip 192.168.121.200 that goes into [[CompDragon]] ip .16 [[NX3031-4|TestDevicesNX3031_HP]]
+
+|Sending processes to given card| modA  | modB  | modC  | modD  |notes|
+|-------------------------------|-------|-------|-------|-------|-----|
+|x6 x0 x0 x0                    |  5.2  |       |       |       | slow PCIe x4  |
+|x0 x6 x0 x0                    |       | 5.2   |       |       | slow PCIe x4  |
+|x0 x0 x6 x0                    |       |       | 6.5   |       |     |
+|x0 x0 x0 x6                    |       |       |       | 6.5   |     |
+|x6 x6 x0 x0                    |  2.55 | 2.55  |       |       | slow PCIe x4  |
+|x6 x0 x6 x0                    |  3.0  |       | 3.6   |       | partially slow PCIe |
+|x6 x6 x6 x6                    |  2.0  | 2.0   | 2.6   | 2.6   | partially slow PCIe    |
+|x6 x6 x6 x6                    |  2.0  | 2.0   | 2.6   | 2.6   | with irqbalance (no change)   |
 
 
 
