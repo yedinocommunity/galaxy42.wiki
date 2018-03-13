@@ -2,7 +2,15 @@ Hp ProLiant Dl580 Gen7 server
 
 4* Intel Xenon E7-4807
 64Gb RAM
-4*NX3031 network adapter (1Gb) 
+4*NX3031 network adapter (1Gb)
+
+Since around 2018.02.01
+
+# Hardware/Software
+
+## v1
+
+Since start was using SPECTRA/MELTDOWN patched kernel.
 
 # Speed compare
 
