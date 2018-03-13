@@ -18,7 +18,7 @@ This is the main article (as of 2018-03) superseding e.g. [[NetworkSpeed]] - and
 * * you run local netmodel (./tunserver)
 * * you run on remote sender machine command to spam e.g. UDP
 
-Result:
+### Result
 
 [[CompBlitz]] to [[CompDragon]] so far dissapointing 6500 Mbps @8972 in [[Dragon_20171024_122030_rfree|testnr]]
 
