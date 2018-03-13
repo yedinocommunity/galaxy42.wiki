@@ -33,9 +33,24 @@ cat: /proc/irq/67/smp_affinity: No such file or directory
 0000,00000000,10000000
 ```
 
+... no change so far...  TODO?
 
 
-## Tests on both cards in fast PCIe
+## Tests on both cards in fast PCIe, TCP
+
+Same as below, but **TCP protocol** from `iperf`.
+
+* Server (Dragon, Harry) - `iperf -s -p 5050` (or other ports).
+* Client (Blitz) - `iperf -c 192.168.113.200 -p 5001 -l 65000 -t 30` (or other ports, IPs).
+
+|Sender -> Receiver                               | Speed |
+|-------------------------------------------------|-------|
+|**TCP** iperf x2 -> iperf x2 (ports) CompHarry   | 2 × 5.0 Gbps
+|**TCP** iperf x1 -> iperf x1 CompHarry   | 1 × 8.8 Gbps
+|**TCP** iperf x1 -> iperf x1 CompHarry   | 1 × 8.8 Gbps
+
+
+## Tests on both cards in fast PCIe, UDP
 
 Same as below, just changed cards:
 
@@ -71,7 +86,7 @@ Same as below, just changed cards:
     inet 192.168.114.200/32 scope global ens9f1
 ```
 
-## Test from slower PCIe
+## Test from slower PCIe, UDP
 
 Deprecated (was using 1 card in wrong, slower PCIe).
 
