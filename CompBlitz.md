@@ -37,5 +37,6 @@ Slots (PCIe etc) as numbered according to doc. on the metal cover of computer.
 
 * Main expansion card
 * * "Slot 2" - most far away (from PSU) - PCIe2, x4 (short!)
+* * "Slot 4" - the other wide PCIe - PCIe2, x8
 * * "Slot 6" - most close (to PSU) - PCIe2, x8
 
