@@ -7,7 +7,7 @@ This is the main article (as of 2018-03) superseding e.g. [[NetworkSpeed]] - and
 
 ## Sender -> Wire
 
-"How fast we can at all read data from Wire TCP at given MTU".
+"How fast we can at all read data from Wire UDP at given MTU".
 
 * automated - from `./menu ball`
 * * on remote machine you setup UDP sender in remote mode, e.g. `sudo nice -n -18 ./asio_send_block remote 192.168.1.100 9011  0.0.0.0  $((60*24*10)) SOME_PASSWORD_HERE`
