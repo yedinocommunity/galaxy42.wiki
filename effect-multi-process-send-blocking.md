@@ -1,5 +1,5 @@
 
-When sending through 10 Gbps card like [[NX3031|TestDevicesNX3031_HP]], from 1-thread program ([[asio_send_block]] git=b39804e) then to get max performance, you need to run more then 1 instance of the program.
+When sending through 10 Gbps card like [[NX3031|TestDevicesNX3031_HP]], UDP 8972 (MTU 9000), from 1-thread program ([[asio_send_block]] git=b39804e) then to get max performance, you need to run more then 1 instance of the program.
 
 # Tested on CompHarry as sender
 
