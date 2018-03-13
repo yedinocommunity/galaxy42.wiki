@@ -10,7 +10,7 @@ Since around 2018.02.01
 
 ## v1
 
-Since start was using SPECTRA/MELTDOWN patched kernel.
+Since start was using SPECTRE/MELTDOWN patched kernel.
 
 # Speed compare
 
