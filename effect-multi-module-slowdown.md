@@ -48,6 +48,7 @@ Same as below, but **TCP protocol** from `iperf`.
 |**TCP** iperf x1 -> iperf x1 CompHarry   | 1 × 8.8 Gbps
 |**TCP** iperf x2 -> iperf x2 (ports/mods) CompHarry   | 2 × 5.0 Gbps
 |**TCP** iperf x2 -> iperf Harry, iperf Dragon   | 2 × 6.6 Gbps
+|**TCP** iperf x2 -> iperf Harry, iperf Dragon   | 2 × 8.8 Gbps **improved** (after some changes? sysctl, ethtool -k tx- rx, and txqueuelen?)
 
 
 ## Tests on both cards in fast PCIe, UDP
