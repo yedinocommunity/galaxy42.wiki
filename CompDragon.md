@@ -46,3 +46,7 @@ Machine (12GB)
       PCI 10ec:8168
         Net L#8 "eth1"
 ```
+
+## v2
+
+2018.01 (around) - patch to SPECTRE/MELTDOWN was applied; Possible performance loss.
