@@ -7,7 +7,7 @@ We observe speed on sender using `glances`.
 |Processes|Sending speed on Harry|Receiving speed on Dragon on the card|remarks|
 |--------|------------|------------|---|
 |1       |6.52 Gbit/s (in Glances)|6.42 Gbit/s (in Glances)||
-|2       |8.69 Gbit/s (in Glances)|6.65 Gbit/s (in Glances)||
+|2       |8.69 Gbit/s (in Glances)|8.69 Gbit/s (in Glances)||
 |3       |9.27 Gbit/s (in Glances)|9.27 Gbit/s (in Glances)||
 |4       |9.27 Gbit/s (in Glances)|9.27 Gbit/s (in Glances)|(same as above)
 
