@@ -45,9 +45,9 @@ Same as below, but **TCP protocol** from `iperf`.
 
 |Sender -> Receiver                               | Speed |
 |-------------------------------------------------|-------|
-|**TCP** iperf x2 -> iperf x2 (ports) CompHarry   | 2 × 5.0 Gbps
 |**TCP** iperf x1 -> iperf x1 CompHarry   | 1 × 8.8 Gbps
-|**TCP** iperf x1 -> iperf x1 CompHarry   | 1 × 8.8 Gbps
+|**TCP** iperf x2 -> iperf x2 (ports/mods) CompHarry   | 2 × 5.0 Gbps
+|**TCP** iperf x2 -> iperf Harry, iperf Dragon   | 2 × 6.6 Gbps
 
 
 ## Tests on both cards in fast PCIe, UDP
