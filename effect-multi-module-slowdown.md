@@ -13,7 +13,7 @@ sending via multiple processes of [[asio_send_block]] as of git=d7cd9 ; testing 
 
 No irqbalance, no optimizations on sender.
 
-* modA is card ens7f0 [[NX3031-2|TestDevicesNX3031_HP]](in PCIe slot 2!) on [[CompBlitz]] with ip 192.168.113.200 that goes into [[CompHarry]] ip .32 [[NX3031-1|TestDevicesNX3031_HP]]
+* modA is card ens7f0 [[NX3031-2|TestDevicesNX3031_HP]](in [[PCIe slot 2|CompBlitz#slots-expansions]]!) on [[CompBlitz]] with ip 192.168.113.200 that goes into [[CompHarry]] ip .32 [[NX3031-1|TestDevicesNX3031_HP]]
 * modB is card ens7f1 [[NX3031-2|TestDevicesNX3031_HP]](in PCIe slot 2!) on [[CompBlitz]] with ip 192.168.114.200 that goes into [[CompHarry]] ip .32 [[NX3031-1|TestDevicesNX3031_HP]]
 * modC is card ens11f0 [[NX3031-3|TestDevicesNX3031_HP]](in PCIe slot 6) on [[CompBlitz]] with ip 192.168.120.200 that goes into [[CompDragon]] ip .16 [[NX3031-4|TestDevicesNX3031_HP]]
 * modD is card ens11f1 [[NX3031-3|TestDevicesNX3031_HP]](in PCIe slot 6) on [[CompBlitz]] with ip 192.168.121.200 that goes into [[CompDragon]] ip .16 [[NX3031-4|TestDevicesNX3031_HP]]
