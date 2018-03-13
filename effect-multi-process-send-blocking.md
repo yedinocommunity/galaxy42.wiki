@@ -30,6 +30,9 @@ Command on Blitz: `./asio_send_block 192.168.113.16 9000 999000 foo 8972 -1` (an
 |2       | 3.84 Gbit/s (in Glances)| 3.87 Gbit/s (in Glances)||
 |3       | 5.27 Gbit/s (in Glances)| 5.30 Gbit/s (in Glances)||
 |4       | 6.13 Gbit/s (in Glances)| 6.13 Gbit/s (in Glances)||
+|6       | 6.68 Gbit/s (in Glances)| 6.68 Gbit/s (in Glances)|This is optimal|
 |20       | 6.68 Gbit/s (in Glances)| 6.68 Gbit/s (in Glances)||
 |48       | 6.40 Gbit/s (in Glances)| 6.40 Gbit/s (in Glances)|a bit worse. 48 is the number of hw-threads on Blitz|
+
+Optimal speed at 6 processes.
 
