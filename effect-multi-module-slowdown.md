@@ -63,7 +63,7 @@ Same as below, just changed cards:
 |x6 x0 x0 x0                    | 6.6   |       |       |       |     |
 |x6 x6 x0 x0                    | 3.3   | 3.3   |       |       | Second module of given part: -50% speed |
 |x0 x0 x6 x6                    |       |       |  3.3  | 3.3   |     |
-|x6 x0 x6 x0                    | 5.3   |       |  5.3  |       | Second card, just 1 module per card: -20% speed |
+|x6 x0 x6 x0                    | 5.3   |       |  5.3  |       | Second card, just 1 module per card: -20% speed **but** it can be mitigated, e.g. goes away with TCP on multithreaded iperf -P mostly|
 |x6 x6 x6 x6                    | 2.85  | 2.85  |  2.85 |  2.85 |     |
 |x12 x12 x12 x12                | 2.97  | 2.97  |  2.97 |  2.97 |     |
 |x20 x20 x20 x20                | 3.05  | 3.05  |  3.05 |  3.05 |     |
