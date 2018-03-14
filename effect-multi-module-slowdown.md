@@ -1,6 +1,4 @@
-effect multi module slowdown
-
-When sending through 10 Gbps card like [[TestDevicesNX3031_HP]], UDP 8972 (MTU 9000), then if we send through 2 modules instead of 1 module, then the total summarized speed across modules does not increase much.
+When sending UDP (or TCP) data in any way through 10 Gbps NIC card like [[TestDevicesNX3031_HP]], UDP 8972 (MTU 9000), then if we send through 2 modules instead of 1 module, then the total summarized speed across modules does not increase much.
 
 As if some limiting factor applies to both modules on card.
 
