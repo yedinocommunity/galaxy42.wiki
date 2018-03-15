@@ -10,6 +10,10 @@ Summary: the card works **somewhat-well**, from **Debian 8**, Debian 9; Driver i
 
 See also [[TestNetwork10gNet1]] for more details - and example use.
 
+References/materials:
+* https://wiki.pdl.cmu.edu/pub/OpenCloud/CloudManuals/NetXen_Users_Guide_rev40_01-07-09.pdf
+
+
 ```
 01:00.0 Ethernet controller: NetXen Incorporated NX3031 Multifunction 1/10-Gigabit Server Adapter (rev 42)
         Subsystem: Hewlett-Packard Company NC522SFP Dual Port 10GbE Server Adapter
