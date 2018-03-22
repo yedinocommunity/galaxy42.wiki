@@ -10,6 +10,10 @@ Since around 2018.02.01
 
 Used in interesting tests, including: [[effect-multi-module-slowdown]] | [[effect-multi-process-send-blocking]]
 
+# Supported
+* Red Hat Enterprise Linux 7 (and older) [[check this|http://h17007.www1.hpe.com/us/en/enterprise/servers/supportmatrix/redhat_linux.aspx#footnotes]]
+
+
 # Hardware/Software
 
 ## v1
