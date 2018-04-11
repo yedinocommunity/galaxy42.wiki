@@ -121,3 +121,11 @@ check Performance -> Encode On the Fly
 click on Select Window button
 
 click Record button
+
+# vim editor
+
+Make mouse work normally (copy/paste in a terminal)
+```
+set mouse-=a
+```
+
