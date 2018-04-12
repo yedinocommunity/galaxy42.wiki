@@ -130,5 +130,7 @@ set mouse-=a
 ```
 
 # Android
-* F-Droid [[Download|https://f-droid.org/en/]] (You must turn on option Setting > Security > Unknown Sources)
+* from Google Store (Play Store) get [Hash Droid](https://play.google.com/store/apps/details?id=com.hobbyone.HashDroid) and/or "Hash It" 
+
+
 
