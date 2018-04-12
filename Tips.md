@@ -130,4 +130,5 @@ set mouse-=a
 ```
 
 # Android
+* F-Droid [[Download|https://f-droid.org/en/]] (You must turn on option Setting > Security > Unknown Sources)
 
