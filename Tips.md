@@ -131,7 +131,7 @@ set mouse-=a
 
 # Android
 
-* from Google Store (Play Store) get [Hash Droid](https://play.google.com/store/apps/details?id=com.hobbyone.HashDroid) and/or "Hash It" 
+* from Google Store (Play Store) get Hash Calc, or [Hash Droid](https://play.google.com/store/apps/details?id=com.hobbyone.HashDroid) [is broken as of 2018.04]
 * get **F-Droid** e.g. install from .apk file from web page  [[Download|https://f-droid.org/en/]] (You must turn on option Setting > Security > Unknown Sources) and write down / check with someone the .apk checksum. Or if you have a trusted aplication for that then check the PGP signature on file (and verify with someone what is their public key fingerprint!)
 
 * (from F-Droid) install [OpenKeychain](https://f-droid.org/packages/org.sufficientlysecure.keychain/)
