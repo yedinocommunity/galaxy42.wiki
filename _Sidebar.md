@@ -1,5 +1,4 @@
-[[Home]]  
-[[Contact]]
+[[Home]]  || [[Contact]] || [[Tips]]❤️
 
 Progress:  
 [[Report]] (blog)
