@@ -129,3 +129,5 @@ Make mouse work normally (copy/paste in a terminal)
 set mouse-=a
 ```
 
+# Android
+
