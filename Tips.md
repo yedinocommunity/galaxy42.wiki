@@ -16,9 +16,10 @@ Also interesting: http://eel.is/c++draft/ (but this is OTHER VERSION, e.g. C++17
 
 ## XMPP chat
 
-Install client `Gajim` + `Gajim-omemo` , start, setup account (e.g. register on https://jabb.imm go to plugins, enable `OMEMO plugin`.
-
+Linux: Install client `Gajim` + `Gajim-omemo` , start, setup account (e.g. register on https://jabb.imm go to plugins, enable `OMEMO plugin`.
 Previously we used Pidgin + OTR plugin, but OMEMO seems better.
+
+Android: Install "Conversations" from F-droid (see below), it supports OMEMO too.
 
 ## Rocketchat
 
