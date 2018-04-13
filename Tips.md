@@ -18,7 +18,7 @@ On system we recommend to have Tor (from repo / from F-droid after enabling addi
 
 ## XMPP chat
 
-Linux: Install client `Gajim` + `Gajim-omemo` , start, setup account (e.g. register on https://jabb.imm go to plugins, enable `OMEMO plugin`. Enable Tor in options.
+Linux: Install client `Gajim` + `Gajim-omemo` , start, setup account (e.g. register on https://jabb.im go to plugins, enable `OMEMO plugin`. Enable Tor in options.
 Previously we used Pidgin + OTR plugin, but OMEMO seems better.
 
 Android: Install `Conversations` from F-droid (see below), it supports OMEMO too. Enable Tor in options.
