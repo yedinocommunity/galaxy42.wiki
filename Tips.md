@@ -144,3 +144,8 @@ set mouse-=a
 
 * use F-droid app "Ghost Commander" to navigate files, and to compress/zip files/dirs
 * GPG encrypt above files with OpenKeychain
+
+* WhatsApp for encrypted calls and text chats (more popular)
+* Signal for encrypted calls and text chats (more secure?)
+* Linphone for self-hosted end2end secure person2person phone and text chat
+* Plumble for Mumble group chat
