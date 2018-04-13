@@ -14,12 +14,14 @@ Also interesting: http://eel.is/c++draft/ (but this is OTHER VERSION, e.g. C++17
 
 # Communication
 
+On system we recommend to have Tor (from repo / from F-droid after enabling additional repo).
+
 ## XMPP chat
 
-Linux: Install client `Gajim` + `Gajim-omemo` , start, setup account (e.g. register on https://jabb.imm go to plugins, enable `OMEMO plugin`.
+Linux: Install client `Gajim` + `Gajim-omemo` , start, setup account (e.g. register on https://jabb.imm go to plugins, enable `OMEMO plugin`. Enable Tor in options.
 Previously we used Pidgin + OTR plugin, but OMEMO seems better.
 
-Android: Install "Conversations" from F-droid (see below), it supports OMEMO too.
+Android: Install `Conversations` from F-droid (see below), it supports OMEMO too. Enable Tor in options.
 
 ## Rocketchat
 
