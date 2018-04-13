@@ -14,6 +14,12 @@ Also interesting: http://eel.is/c++draft/ (but this is OTHER VERSION, e.g. C++17
 
 # Communication
 
+## XMPP chat
+
+Install client `Gajim` + `Gajim-omemo` , start, setup account (e.g. register on https://jabb.imm go to plugins, enable `OMEMO plugin`.
+
+Previously we used Pidgin + OTR plugin, but OMEMO seems better.
+
 ## Rocketchat
 
 Preferences:
