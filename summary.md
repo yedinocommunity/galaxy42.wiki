@@ -28,6 +28,21 @@ Proposed:
 
 Using oldnet:
 
+Either create new separate user, e.g. `srv_galaxyold`, or take your normal user that runs Yedino e.g. `bob` or `srv_galaxy` and tell it to use other home-directory to use other configuration-directory to hold separate keys.
+
+Use other HOME method:
 ```
-cd ~/work/galaxy42-oldnet/galaxy42/build ; HOME=~/.config/antinet-HOME/oldnet ./tunserver.elf --home-env --peer 192.168.1.108:9043-fd43:e5ce:b6af:3920:29d2:4cb4:a662:f6df 192.168.1.66:19043-fd43:3fec:9268:c5f0:924f:9250:3585:7172 --port 9043 --rpc-port 42001 --set-prefix fd43   --d  
+cd ~/work/galaxy42-oldnet/galaxy42/build ; HOME=~/.config/antinet-HOME/oldnet ./tunserver.elf --home-env --peer 172.86.120.144:9043-fd43:33bd:7af8:2214:8bf2:1d71:504e:1665
+ --peer 192.168.1.108:9043-fd43:e5ce:b6af:3920:29d2:4cb4:a662:f6df 192.168.1.66:19043-fd43:3fec:9268:c5f0:924f:9250:3585:7172 --port 9043 --rpc-port 42001 --set-prefix fd43   --d  
 ```
+
+or skip the HOME= part and get:
+
+```
+cd ~/work/galaxy42-oldnet/galaxy42/build ; ./tunserver.elf --home-env --peer 172.86.120.144:9043-fd43:33bd:7af8:2214:8bf2:1d71:504e:1665
+ --peer 192.168.1.108:9043-fd43:e5ce:b6af:3920:29d2:4cb4:a662:f6df 192.168.1.66:19043-fd43:3fec:9268:c5f0:924f:9250:3585:7172 --port 9043 --rpc-port 42001 --set-prefix fd43   --d  
+```
+
+Of course use `cd` to proper `build` directory where you builded Yedino (or use system-wide program without a cd command).
+
+Also select proper peers from [[YedinoPeers#oldnet-fd43]]
