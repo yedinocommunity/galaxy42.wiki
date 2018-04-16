@@ -1,8 +1,12 @@
+# Network types
+
 Summary of main data and names:
 
-* mainnet - the normal network, fd42/16
-* oldnet - stable version, fd43/16
-* testnet - experiments, fd44/16
+* mainnet - the normal network, fd42/16 - users should use this
+* oldnet - stable version, fd43/16 - for long-term infrastructure, admins etc (see below **Using oldnet**)
+* testnet - experiments, fd4400/24 - only for experiments (work in progress)
+
+# Ports
 
 Ports (watch out for taken ports when editing this ideas - see [[https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers]])
 
@@ -20,6 +24,7 @@ Proposed:
 |For P2P wire|TCP/UDP|   9042|  9043|   9044|
 |For RPC     |TCP    |   9142|  9143|   9144|
 
+# Using oldnet
 
 Using oldnet:
 
