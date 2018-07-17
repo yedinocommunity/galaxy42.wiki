@@ -5,6 +5,7 @@ Setup:
 Dragon: ipref -s
 
 Case 1)
+With 4 threads
 Blitz: iperf -c 192.168.113.16 -P 4                 
 ------------------------------------------------------------
 Client connecting to 192.168.113.16, TCP port 5001
