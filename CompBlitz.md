@@ -18,10 +18,10 @@ Used in interesting tests, including: [[effect-multi-module-slowdown]] | [[effec
 
 ## v1
 
-Since start was using SPECTRE/MELTDOWN patched kernel.
+* v1a3 2018.07.15 various setup changes (and a firewall etc)
+* v1a2 Around 2018.05, new admin
 
-v1a2 Around 2018.05, new admin
-v1a3 2018.07.15 various setup changes (and a firewall etc)
+Since start was using SPECTRE/MELTDOWN patched kernel.
 
 # Speed compare
 
