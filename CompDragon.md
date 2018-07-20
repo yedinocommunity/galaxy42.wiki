@@ -1,6 +1,10 @@
 
 # Hardware/Software
 
+## v3
+
+* v3a1 starting more detailed setup logging. 1 fiber card (with fan)
+
 ## v2
 
 2018.01 (around) - patch to SPECTRE/MELTDOWN was applied; Possible performance loss.
