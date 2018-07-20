@@ -1,4 +1,4 @@
-[[Home]]  || [[Contact]] || [[Tips]]❤️ || [TestNr]]🔬 
+[[Home]]  || [[Contact]] || [[Tips]]❤️ || [[TestNr]]🔬 
 
 Progress:  
 [[Report]] (blog)
