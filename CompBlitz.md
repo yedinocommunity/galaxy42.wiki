@@ -16,6 +16,9 @@ Used in interesting tests, including: [[effect-multi-module-slowdown]] | [[effec
 
 # Hardware/Software
 
+## v2
+* 2018.08.08 added nx3031-1 network card in free PCI-E slot (partID p17xND3K9), removed Radeon graphic card to make enough space
+
 ## v1
 
 * v1a3 2018.07.15 various setup changes (and a firewall etc)
