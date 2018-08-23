@@ -1,6 +1,6 @@
 NX3031 is a network card that we use in testing, e.g. in [[TestNetwork10gNet1]].
 
-Dual-socket (module), card is **NetXen** model **NX3031** (brand is HP, **NC522SFP**, maybe **NC522**), both sockets have module by Intel, SPF+ model: "**FTLX8571D3BCV**(-IT)" [[[vendor manual]|http://www.epsglobal.com/downloads/Finisar/SFPplus/FTLX8571D3BCV%20Spec%20Sheet.pdf]] rated at 10 Gbit/sec (entire card is rated at 20 Gbit/s, but in reality can't get more than ~13Gpbps UDP @8972, nor TCP @8972 using both NICs in it at once).
+Dual-socket (module), card is **NetXen** model **NX3031** (brand is HP, **NC522SFP**, maybe **NC522**), both sockets have module by Intel, SPF+ model: "**FTLX8571D3BCV**(-IT)" [[[vendor manual]|http://www.epsglobal.com/downloads/Finisar/SFPplus/FTLX8571D3BCV%20Spec%20Sheet.pdf]] rated at 10 Gbit/sec (entire card is rated at 20 Gbit/s fullduplex, but in reality can't get more egress than ~13Gpbps UDP @8972, nor TCP @8972 using both NICs in it at once).
 
 Summary: the card works **somewhat-well**, from **Debian 8**, Debian 9; Driver install not required (default system drivers) - but seems installing the non-free firmware makes it work better (debian 8 repo non-free, package **firmware-netxen**)
 
