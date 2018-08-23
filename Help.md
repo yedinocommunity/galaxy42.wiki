@@ -3,7 +3,7 @@ We need your help.
 Topics marked 🏗️Help🏗️ need 
 * testers
 * developers
-* wiki editors
+* wiki editors - see [[EditWiki]]
 
 Look in the **sidebar on right --->** list of topics that need 🏗️Help🏗️ currently.
 
