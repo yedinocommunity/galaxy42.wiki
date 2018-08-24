@@ -130,6 +130,9 @@ Test program https://github.com/robertoleksy/tun_windows_test
 build for linux:
 `cmake .`
 `make main_linux_tun`
+run
+`sudo ./main_linux_tun`
+`iperf -V -t 1000 -u -c fc9d:0101:0101:0101:0101:0101:0101:1111 -l 1452 -P 2 -b 9000M`
 
 ## Windows (Windows 7, CPU Intel i5-4210H 2.9GHz)
 ### Sending udp packets from 2 threads, tun read 1 thread synchronous
