@@ -131,7 +131,7 @@ build for linux:
 `cmake .`
 `make main_linux_tun`
 run
-`sudo ./main_linux_tun`
+`sudo ./main_linux_tun` and in second console
 `iperf -V -t 1000 -u -c fc9d:0101:0101:0101:0101:0101:0101:1111 -l 1452 -P 2 -b 9000M`
 
 ## Windows (Windows 7, CPU Intel i5-4210H 2.9GHz)
