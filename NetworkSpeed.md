@@ -126,6 +126,10 @@ On d29a0ae2b1df47f03e8424304925c52d8fe39c06 with ./a.out 192.168.1.107 2345 cryp
 Test parameters:
 MTU = 1500
 Protocol: UDP
+Test program https://github.com/robertoleksy/tun_windows_test
+build for linux:
+cmake .
+make main_linux_tun
 ## Windows (Windows 7, CPU Intel i5-4210H 2.9GHz)
 ### Sending udp packets from 2 threads, tun read 1 thread synchronous
 |Packet size|MB/s  |Pakets/s|
