@@ -128,8 +128,9 @@ MTU = 1500
 Protocol: UDP
 Test program https://github.com/robertoleksy/tun_windows_test
 build for linux:
-cmake .
-make main_linux_tun
+`cmake .`
+`make main_linux_tun`
+
 ## Windows (Windows 7, CPU Intel i5-4210H 2.9GHz)
 ### Sending udp packets from 2 threads, tun read 1 thread synchronous
 |Packet size|MB/s  |Pakets/s|
