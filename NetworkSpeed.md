@@ -136,92 +136,92 @@ run
 
 ## Windows (Windows 7, CPU Intel i5-4210H 2.9GHz)
 ### Sending udp packets from 2 threads, tun read 1 thread synchronous
-|Packet size|MB/s  |Pakets/s|
+|Packet size|Mbit/s|Pakets/s|
 |-----------|------|--------|
-|500        |103   |197 376 |
-|1000       |200   |200 769 |
-|2000       |202   |201 856 |
-|5000       |242   |195 277 |
-|10000      |286   |203 291 |
-|65000      |276   |193 949 |
+|500        |824   |197 376 |
+|1000       |1600  |200 769 |
+|2000       |1616  |201 856 |
+|5000       |1936  |195 277 |
+|10000      |2288  |203 291 |
+|65000      |2208  |193 949 |
 ### Sending udp packets from 2 threads, tun read 1 thread asynchronous (ioservice.run() called 1 time)
-|Packet size|MB/s  |Pakets/s|
+|Packet size|Mbit/s|Pakets/s|
 |-----------|------|--------|
-|500        |141   |263 686 |
-|1000       |255   |252 141 |
-|2000       |259   |255 477 |
-|5000       |306   |245 720 |
-|10000      |328   |231 004 |
-|65000      |348   |242 271 |
+|500        |1128  |263 686 |
+|1000       |2040  |252 141 |
+|2000       |2072  |255 477 |
+|5000       |2448  |245 720 |
+|10000      |2624  |231 004 |
+|65000      |2784  |242 271 |
 ### Sending udp packets from 2 threads, tun read 2 thread asynchronous (ioservice.run() called 2 times)
-|Packet size|MB/s  |Pakets/s|
+|Packet size|Mbit/s|Pakets/s|
 |-----------|------|--------|
-|500        |117   |218 692 |
-|1000       |219   |217 143 |
-|2000       |298   |293 512 |
-|5000       |350   |279 499 |
-|10000      |435   |306 083 |
-|65000      |358   |249 374 |
+|500        |936   |218 692 |
+|1000       |1752  |217 143 |
+|2000       |2384  |293 512 |
+|5000       |2800  |279 499 |
+|10000      |3480  |306 083 |
+|65000      |2864  |249 374 |
 
 ![windows chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/tun_speed/windows_tun_chart.png)
 ## Linux(Mint 18.1, CPU Intel Celeron G1610 2.60GHz)
 ### Sending udp packets from 2 threads, tun read 1 thread synchronous
-|Packet size|MB/s  |Pakets/s|
+|Packet size|Mbit/s|Pakets/s|
 |-----------|------|--------|
-|500        |113   |217 067 |
-|1000       |219   |220 082 |
-|2000       |330   |329 072 |
-|5000       |524   |423 091 |
-|10000      |768   |545 000 |
-|65000      |962   |675 900 |
+|500        |904   |217 067 |
+|1000       |1752  |220 082 |
+|2000       |2640  |329 072 |
+|5000       |4192  |423 091 |
+|10000      |6144  |545 000 |
+|65000      |7696  |675 900 |
 ### Sending udp packets from 2 threads, tun read 1 thread asynchronous (ioservice.run() called 1 time)
-|Packet size|MB/s  |Pakets/s|
+|Packet size|Mbit/s|Pakets/s|
 |-----------|------|--------|
-|500        |101   |193 278 |
-|1000       |196   |196 698 |
-|2000       |244   |243 788 |
-|5000       |410   |330 694 |
-|10000      |566   |402 077 |
-|65000      |589   |413 512 |
+|500        |808   |193 278 |
+|1000       |1568  |196 698 |
+|2000       |1952  |243 788 |
+|5000       |3280  |330 694 |
+|10000      |4528  |402 077 |
+|65000      |4712  |413 512 |
 ### Sending udp packets from 2 threads, tun read 2 thread asynchronous (ioservice.run() called 2 times)
-|Packet size|MB/s  |Pakets/s|
+|Packet size|Mbit/s|Pakets/s|
 |-----------|------|--------|
-|500        |83    |160 696 |
-|1000       |159   |159 434 |
-|2000       |227   |226 294 |
-|5000       |396   |319 938 |
-|10000      |533   |378 741 |
-|65000      |663   |465 953 |
+|500        |664   |160 696 |
+|1000       |1272  |159 434 |
+|2000       |1816  |226 294 |
+|5000       |3168  |319 938 |
+|10000      |4264  |378 741 |
+|65000      |5304  |465 953 |
 
 ![rain chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/tun_speed/rain_tun_chart.png)
 ## Linux(Wolf)
 ### Sending udp packets from 2 threads, tun read 1 thread synchronous
-|Packet size|MB/s  |Pakets/s|
+|Packet size|Mbit/s|Pakets/s|
 |-----------|------|--------|
-|500        |183   |351 427 |
-|1000       |346   |347 071 |
-|2000       |565   |563 300 |
-|5000       |1134  |915 073 |
-|10000      |1760  |1 249 481 |
-|65000      |1978  |1 389 510 |
+|500        |1464  |351 427 |
+|1000       |2768  |347 071 |
+|2000       |4520  |563 300 |
+|5000       |9072  |915 073 |
+|10000      |14080 |1 249 481 |
+|65000      |15824 |1 389 510 |
 ### Sending udp packets from 2 threads, tun read 1 thread asynchronous (ioservice.run() called 1 time)
-|Packet size|MB/s  |Pakets/s|
+|Packet size|Mbit/s|Pakets/s|
 |-----------|------|--------|
-|500        |194   |372 188 |
-|1000       |371   |371 778 |
-|2000       |625   |623 786 |
-|5000       |913   |704 878 |
-|10000      |1116  |789 259 |
-|65000      |1123  |788 730 |
+|500        |1552  |372 188 |
+|1000       |2968  |371 778 |
+|2000       |5000  |623 786 |
+|5000       |7304  |704 878 |
+|10000      |8928  |789 259 |
+|65000      |8984  |788 730 |
 ### Sending udp packets from 2 threads, tun read 2 thread asynchronous (ioservice.run() called 2 times)
-|Packet size|MB/s  |Pakets/s|
+|Packet size|Mbit/s|Pakets/s|
 |-----------|------|--------|
-|500        |161   |308 901 |
-|1000       |310   |310 655 |
-|2000       |384   |351 187 |
-|5000       |512   |384 354 |
-|10000      |541   |381 615 |
-|65000      |542   |318 039 |
+|500        |1288  |308 901 |
+|1000       |2480  |310 655 |
+|2000       |3072  |351 187 |
+|5000       |4096  |384 354 |
+|10000      |4328  |381 615 |
+|65000      |4336  |318 039 |
 
 ![wolf chart](https://raw.githubusercontent.com/yedinocommunity/pictures/master/tun_speed/wolf_tun_chart.png)
 # Links to other tests:
