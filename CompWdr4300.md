@@ -71,6 +71,7 @@ compilation terminated.
 
 problem is produced by using glibc (lede uses uClib or musl libc)
 
+build not works on some computers (e.g. compHarry)
 
 # Changelog
 
@@ -98,5 +99,5 @@ https://lede-project.org/toh/hwdata/tp-link/tp-link_tl-wdr4300
 We can compile galaxy for mips and use it with debian based systems(tested on qemu).
 Compilation for lede-wrt is not working
 
-
+![](https://raw.githubusercontent.com/yedinocommunity/pictures/master/openwrt_galaxy_module.png)
 
