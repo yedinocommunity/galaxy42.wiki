@@ -6,13 +6,13 @@ Card:
 
 (img todo)
 
-Card SPF+ module that we use as default (recommended by re-seller) - **FTLX8571D3BCV-IT** SPF+
+Card SPF+ module that we use as default (recommended by re-seller) - **FTLX8571D3BCV-IT** SPF+ (850nm laser)
 
 (img todo)
 
 (img todo)
 
-Or instead we can use direct-attach cable with own SPF+ modules, cooper wire:
+Or instead we can use direct-attach cable with own SPF+ modules, coper wire:
 
 (img todo)
 
