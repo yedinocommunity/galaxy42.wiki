@@ -6,7 +6,7 @@ Card:
 
 (img todo)
 
-Card SPF+ module that we use as default (recommended by re-seller)
+Card SPF+ module that we use as default (recommended by re-seller) - **FTLX8571D3BCV-IT** SPF+
 
 (img todo)
 
