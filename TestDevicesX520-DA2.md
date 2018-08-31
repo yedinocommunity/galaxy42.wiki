@@ -6,7 +6,7 @@ Card:
 
 (img todo)
 
-Card SPF+ module:
+Card SPF+ module that we use as default (recommended by re-seller)
 
 (img todo)
 
