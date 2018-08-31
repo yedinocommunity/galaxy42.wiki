@@ -17,3 +17,8 @@ Or instead we can use direct-attach cable with own SPF+ modules, cooper wire:
 (img todo)
 
 (img todo)
+
+
+# Our testing
+
+Since 2018.08.31
