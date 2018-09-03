@@ -2,6 +2,13 @@ X520-DA2 is an 10Gbps dual-card NIC, for PCI-e 2.0 x8.
 
 Card:
 
+lspci shows it as (two NICs):
+
+```
+01:00.0 Ethernet controller: Intel Corporation 82599ES 10-Gigabit SFI/SFP+ Network Connection (rev 01)
+01:00.1 Ethernet controller: Intel Corporation 82599ES 10-Gigabit SFI/SFP+ Network Connection (rev 01)
+```
+
 (img todo)
 
 (img todo)
