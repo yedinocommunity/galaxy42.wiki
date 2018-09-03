@@ -4,5 +4,6 @@ Internal part ID - is a number used internally in our (or other compatible) orga
 
 |id|info|
 |---|---|
-|p18yRF03A|X520 card|
+|p18yRF03A|X520 card, X520-1|
+|p18yRF04A|X520 card, X520-2|
 
