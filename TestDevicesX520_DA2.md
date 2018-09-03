@@ -27,6 +27,26 @@ Or instead we can use direct-attach cable with own SPF+ modules, coper wire:
 
 ![cable2](https://raw.githubusercontent.com/yedinocommunity/pictures/master/X520-DA2-cable2.jpg)
 
+# Settings
+
+## ethtool -g (ring)
+
+Default values:
+
+```
+testfiber@Blitz:~$ sudo ethtool -g ens9f0 
+Ring parameters for ens9f0:
+Pre-set maximums:
+RX:             4096
+RX Mini:        0
+RX Jumbo:       0
+TX:             4096
+Current hardware settings:
+RX:             512
+RX Mini:        0
+RX Jumbo:       0
+TX:             512
+```
 
 # Our testing
 
