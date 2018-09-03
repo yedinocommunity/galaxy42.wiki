@@ -34,7 +34,10 @@ Since 2018.08.31 using [[ipartid]] p18yRF03A and p18yRF04A with SPF+ parts: p18y
 
 ## Lspci on Wolf2
 
-Lspci details, from Wolf2 (Debian 9) are:
+Lspci details, from Wolf2 (Debian 9) are following
+
+Note: it has only **Width x4** instead x8 on the PCIe, as in `LnkSta: Speed 5GT/s, Width x4`
+
 ```
 01:00.0 Ethernet controller: Intel Corporation 82599ES 10-Gigabit SFI/SFP+ Network Connection (rev 01)
         Subsystem: Intel Corporation Ethernet Server Adapter X520-2
@@ -104,7 +107,9 @@ and similar for 2nd NIC
 
 ## lspci details on Blitz
 
-On Blitz, Debian 10, as of 2018-09-03 lspci -vvv shows:
+On Blitz, Debian 10, as of 2018-09-03 lspci -vvv shows following.
+
+Note: it seems to have PCI-e 2.0 5GT with **width x8** while it was **width x4** on CompWolf, here it has: ` LnkSta: Speed 5GT/s, Width x8`
 
 ```
 0b:00.0 Ethernet controller: Intel Corporation 82599ES 10-Gigabit SFI/SFP+ Network Connection (rev 01)
