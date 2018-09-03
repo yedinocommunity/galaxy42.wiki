@@ -50,6 +50,39 @@ TX:             512
 
 Change to `ethtool -G ens9f0 tx 4096` had no effect, still 2*7.05 (Blitz sending 6 async-send-block per socket, sockets going one to sister X520 in Wolf other the NX3031 in Dragon).
 
+## Interrupts
+
+default:
+```
+ethtool -c ens9f0 
+Coalesce parameters for ens9f0:
+Adaptive RX: off  TX: off
+stats-block-usecs: 0
+sample-interval: 0
+pkt-rate-low: 0
+pkt-rate-high: 0
+
+rx-usecs: 1
+rx-frames: 0
+rx-usecs-irq: 0
+rx-frames-irq: 0
+
+tx-usecs: 0
+tx-frames: 0
+tx-usecs-irq: 0
+tx-frames-irq: 0
+
+rx-usecs-low: 0
+rx-frame-low: 0
+tx-usecs-low: 0
+tx-frame-low: 0
+
+rx-usecs-high: 0
+rx-frame-high: 0
+tx-usecs-high: 0
+tx-frame-high: 0
+```
+
 # Our testing
 
 Since 2018.08.31 using [[ipartid]] p18yRF03A and p18yRF04A with SPF+ parts: p18yRFI31 p18yRFI32 p18yRFI33 p18yRFI34 .
