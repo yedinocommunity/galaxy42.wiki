@@ -1,4 +1,6 @@
-X520-DA2 is an 10Gbps dual-card NIC, for PCI-e 2.0 x8.
+X520-DA2 is an 10Gbps dual-card NIC, for PCI-e 2.0 x8, based on **Intel 82599ES**.
+
+Note: all tests usually are done with the recommended FTLX8571D3BCV-IT SPF+ modules, unless noted otherwise.
 
 Card:
 
