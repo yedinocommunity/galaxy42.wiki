@@ -28,4 +28,4 @@ Or instead we can use direct-attach cable with own SPF+ modules, coper wire:
 
 # Our testing
 
-Since 2018.08.31
+Since 2018.08.31 using [[ipartid]] p18yRF03A and p18yRF04A with SPF+ parts: p18yRFI31 p18yRFI32 p18yRFI33 p18yRFI34 .
