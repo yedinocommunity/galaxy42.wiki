@@ -48,6 +48,8 @@ RX Jumbo:       0
 TX:             512
 ```
 
+Change to `ethtool -G ens9f0 tx 4096` had no effect, still 2*7.05 (Blitz sending 6 async-send-block per socket, sockets going one to sister X520 in Wolf other the NX3031 in Dragon).
+
 # Our testing
 
 Since 2018.08.31 using [[ipartid]] p18yRF03A and p18yRF04A with SPF+ parts: p18yRFI31 p18yRFI32 p18yRFI33 p18yRFI34 .
